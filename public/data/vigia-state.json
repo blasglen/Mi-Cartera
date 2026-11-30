@@ -13,7 +13,8 @@
   "BBAR:rsi_sobrevendido": "2026-11-27",
   "TSLA:en_resistencia_3m": "2026-11-30",
   "TSLA:cruce_dorado": "2026-11-30",
-  "TSLA:rompe_resistencia_3m": "2026-11-30"
+  "TSLA:rompe_resistencia_3m": "2026-11-30",
+  "MSFT:en_soporte_3m": "2026-11-30"
  },
  "log": [
   {
@@ -6481,6 +6482,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA pide prudencia técnica pese a que rompió resistencia por rumores de fusión con SpaceX. Plan: No tiene TSLA; mantener liquidez para este tramo y evaluar si consolida la ruptura. Riesgo: Volatilidad extrema por rumores no confirmados y riesgo de compra en techo. Confianza: baja",
    "radarTexto": "RADAR: TSLA vuela un 3,7 hoy y 15,6 en la semana por fuertes rumores y detalles de una posible fusión con SpaceX que consolide el imperio de Musk. Es probable que absorba Tesla, pero no hay nada confirmado aún.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-11-30T13:45:24.769Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 17.27,
+   "rsi14": 41.24,
+   "message_id": 525,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel toca soporte de tres meses con RSI en 41 y tendencia de fondo alcista, absorbiendo bien el ruido de Amazon. Plan: entrada US$ 17,27 · stop US$ 16,80 · objetivo US$ 19,60 Riesgo: Volatilidad de corto plazo por competencia en inteligencia artificial y rotación sectorial. Confianza: media",
+   "radarTexto": "Titulares: Amazon presiona a Microsoft con nuevas apps de oficina e inteligencia artificial, y hay ruido por ventas y compras de grandes accionistas tecnológicos. Confirmado: la competencia de Amazon en herramientas de oficina. Probable: que esto y l",
    "debatido": true
   }
  ]
