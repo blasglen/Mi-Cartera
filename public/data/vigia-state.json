@@ -15,7 +15,8 @@
   "YPFD:sube_fuerte": "2026-12-01",
   "BABA:stop_ppc_20": "2026-12-01",
   "CEPU:stop_ppc_20": "2026-12-01",
-  "MSFT:rompe_soporte_3m": "2026-12-01"
+  "MSFT:rompe_soporte_3m": "2026-12-01",
+  "BBAR:rsi_sobrevendido": "2026-12-01"
  },
  "log": [
   {
@@ -6660,6 +6661,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de tres meses con el RSI en 37 y presión regulatoria y de AWS. Plan: Vender todo ahora, liberar liquidez y recomprar en la zona de la media de 200 en 15,38 dólares. Riesgo: Profundización de la corrección tecnológica y mayor regulación en Europa. Confianza: baja",
    "radarTexto": "RADAR: MSFT en US$ 16,80 MEP (-3,4% hoy). Confirmado: Los titulares atribuyen la caída a presión por rivalidad con AWS y regulaciones de la UE. Probable: Consolidación y tomas de ganancia tras el impacto de la salida a bolsa de Anthropic.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-01T17:45:27.089Z",
+   "ticker": "BBAR",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rsi_sobrevendido"
+   ],
+   "precio": 3.26,
+   "rsi14": 29.74,
+   "message_id": 542,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: El papel rebota por buenos balances pero su tendencia es bajista y el riesgo país presiona. Plan: Mantener BBAR vigilando el soporte de 3.14 dólares; si lo pierde, se vende entero por la regla de simplificar. Riesgo: Alta exposición a volatilidad local y vulnerabilidad macroeconómica argentina. Confianza: baja",
+   "radarTexto": "Confirmado por titulares: las acciones argentinas y los bancos rebotan tras tocar mínimos y mejorar sus ganancias del tercer trimestre. Probable: la suba frena porque los bonos caen y el riesgo país supera los 1000 puntos.",
    "debatido": true
   }
  ]
