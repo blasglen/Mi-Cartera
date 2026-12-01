@@ -16,7 +16,8 @@
   "BABA:stop_ppc_20": "2026-12-01",
   "CEPU:stop_ppc_20": "2026-12-01",
   "MSFT:rompe_soporte_3m": "2026-12-01",
-  "BBAR:rsi_sobrevendido": "2026-12-01"
+  "BBAR:rsi_sobrevendido": "2026-12-01",
+  "BBAR:en_soporte_3m": "2026-12-01"
  },
  "log": [
   {
@@ -6677,6 +6678,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: El papel rebota por buenos balances pero su tendencia es bajista y el riesgo país presiona. Plan: Mantener BBAR vigilando el soporte de 3.14 dólares; si lo pierde, se vende entero por la regla de simplificar. Riesgo: Alta exposición a volatilidad local y vulnerabilidad macroeconómica argentina. Confianza: baja",
    "radarTexto": "Confirmado por titulares: las acciones argentinas y los bancos rebotan tras tocar mínimos y mejorar sus ganancias del tercer trimestre. Probable: la suba frena porque los bonos caen y el riesgo país supera los 1000 puntos.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-01T19:00:37.132Z",
+   "ticker": "BBAR",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 3.17,
+   "rsi14": 26.92,
+   "message_id": 543,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 3.14 con RSI sobrevendido y el sector bancario muestra mejores balances pese al riesgo país. Plan: Mantener BBAR; vender si pierde el soporte de 3.14 para sacar exposición a Argentina y simplificar cartera. Riesgo: Volatilidad cambiaria local y riesgo regulatorio argentino. Confianza: media",
+   "radarTexto": "RADAR reportando. Confirmado: las acciones bancarias y locales tocaron mínimos históricos y rebotaron más del 20 por ciento, con mejores ganancias y calidad de activos en el tercer trimestre, aunque operan con cautela por el riesgo país. Probable: qu",
    "debatido": true
   }
  ]
