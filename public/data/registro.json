@@ -11621,26 +11621,26 @@
   "2026-12-01": {
    "SPY": 12.89,
    "BBAR": 3.37,
-   "ORCL": 38.57,
+   "ORCL": 38.9,
    "PANW": 8.54,
    "MU": 146.11,
    "NVDA": 6.69,
    "AMD": 45.49,
-   "BMA": 5.73,
-   "COST": 23.62,
+   "BMA": 5.81,
+   "COST": 23.64,
    "MA": 21.18,
    "ABNB": 12.5,
    "MELI": 13.49,
    "META": 27.89,
    "YPFD": 3.51,
-   "CEPU": 1.16,
+   "CEPU": 1.17,
    "VIST": 18.28,
    "GGAL": 3.08,
    "AVGO": 8.83,
    "QQQ": 34.75,
    "TSM": 42.77,
    "AMZN": 1.9,
-   "LLY": 25.98,
+   "LLY": 26.36,
    "TSLA": 29.05,
    "AAPL": 18.66,
    "BABA": 10.33,
@@ -11650,13 +11650,13 @@
    "CRM": 11.37,
    "ADBE": 5.44,
    "UBER": 34.69,
-   "PFE": 7.46,
-   "MSFT": 17.08
+   "PFE": 7.55,
+   "MSFT": 17.07
   }
  },
  "ultimoResumen": "2026-11-27",
  "resumen": {
-  "actualizado": "2026-12-01T04:21:43.320Z",
+  "actualizado": "2026-12-01T13:00:39.626Z",
   "senales": 428,
   "porVeredicto": {
    "SEÑAL DE COMPRA": {
