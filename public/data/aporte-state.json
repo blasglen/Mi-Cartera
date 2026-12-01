@@ -2,7 +2,7 @@
  "mes": "2026-12",
  "spy": null,
  "libre": null,
- "resumenDia": null,
+ "resumenDia": "2026-12-01",
  "offset": 108194055,
  "cerrado": false,
  "sugeridoLibre": "PANW",
@@ -88,7 +88,9 @@
   }
  ],
  "regla": "Aporte base US$ 250 en 2026-11, +1.5% por mes compuesto; 40% a SPY, el resto solo ante una oportunidad excelente.",
- "verde": {},
+ "verde": {
+  "spy": true
+ },
  "ultimoAviso": {},
  "elegido": null
 }
