@@ -19,7 +19,8 @@
   "BBAR:rsi_sobrevendido": "2026-12-01",
   "BBAR:en_soporte_3m": "2026-12-01",
   "MSFT:en_soporte_3m": "2026-12-01",
-  "QQQ:cruza_arriba_sma200": "2026-12-01"
+  "QQQ:cruza_arriba_sma200": "2026-12-01",
+  "BBAR:minimo_6m": "2026-12-01"
  },
  "log": [
   {
@@ -6728,6 +6729,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebote técnico cruzando al alza la SMA200 impulsado por el sector de IA y la posible entrada de Anthropic al índice. Plan: entrada US$ 35.47 · stop US$ 32.90 · objetivo US$ 39.80 Riesgo: Volatilidad de corto plazo y ruptura del soporte de 3 meses. Confianza: media",
    "radarTexto": "RADAR: El rebote de las acciones de IA impulsa al Nasdaq, confirmado por los titulares. Además, J.P. Morgan proyecta como probable la incorporación de Anthropic al índice, lo que atraería fuertes compras.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-01T20:30:26.467Z",
+   "ticker": "BBAR",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "minimo_6m"
+   ],
+   "precio": 3.13,
+   "rsi14": 26.04,
+   "message_id": 546,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por tendencia bajista furiosa y mínimo de 6 meses, pese a dudas sobre si los bancos son piso. Plan: Vender todo ahora a 3,13 dólares y usar los fondos para comprar más SPY. Riesgo: Vender justo en el mínimo histórico del ciclo y perder un rebote técnico abrupto. Confianza: media",
+   "radarTexto": "Titulares. Confirmado: rebote general de acciones tras tocar mínimos y dudas por riesgo país arriba de 1000 puntos. Probable: cautela del mercado ante la volatilidad y debate sobre si los bancos en mínimos son oportunidad de compra.",
    "debatido": true
   }
  ]
