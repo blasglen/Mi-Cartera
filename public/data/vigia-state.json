@@ -13,7 +13,8 @@
   "NVDA:stop_ppc_20": "2026-11-30",
   "ADBE:en_soporte_3m": "2026-11-30",
   "YPFD:stop_ppc_20": "2026-12-01",
-  "YPFD:sube_fuerte": "2026-12-01"
+  "YPFD:sube_fuerte": "2026-12-01",
+  "BABA:stop_ppc_20": "2026-12-01"
  },
  "log": [
   {
@@ -6610,6 +6611,22 @@
    "analista": "VENTA PARCIAL",
    "analistaTexto": "VEREDICTO: VENTA PARCIAL Por qué: Vigía marca venta y el papel opera bajista bajo todas las medias, aunque rebotó 5,7% por el proyecto LNG. Plan: Vender la posición completa para simplificar la cartera y bajar exposición a Argentina, sin recomprar. Riesgo: Alta volatilidad local y tendencia bajista consolidada que destruye valor en dólares. Confianza: media",
    "radarTexto": "RADAR reportando. El rebote de hoy de YPF (5,7%) ocurre con bonos a la baja y la City analizando dónde invertir tras caídas previas de hasta 30%. Probable: impacta el anuncio de la megainversión para el proyecto Argentina LNG y el respaldo de Marín a",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-01T14:30:28.746Z",
+   "ticker": "BABA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 10.34,
+   "rsi14": 39.57,
+   "message_id": 535,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta técnica y el papel perforó soportes con una demanda colectiva vigente que castiga el precio. Plan: Vender todo ahora y recomprar al romper la resistencia de 13.74 o si toca el soporte de 9.74. Riesgo: Litigio legal pesado y tendencia bajista dura por debajo de todas las medias móviles. Confianza: media",
+   "radarTexto": "Titulares: Reuters y otros informan registros de US$ 13 mil millones en contratos de chips IA de Nvidia con una unidad de Alibaba, además de una demanda colectiva (class action) con vencimiento el 19 de enero. Confirmado: la publicación de los regist",
    "debatido": true
   }
  ]
