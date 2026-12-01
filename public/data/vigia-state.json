@@ -1,6 +1,6 @@
 {
- "fecha": "2026-11-30",
- "apertura": true,
+ "fecha": "2026-12-01",
+ "apertura": false,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -8,14 +8,12 @@
   "BMA:minimo_6m": "2026-11-11",
   "BMA:en_soporte_3m": "2026-11-11",
   "YPFD:stop_ppc_30": "2026-11-19",
-  "TSLA:en_resistencia_3m": "2026-11-30",
   "TSLA:cruce_dorado": "2026-11-30",
   "TSLA:rompe_resistencia_3m": "2026-11-30",
   "MSFT:en_soporte_3m": "2026-11-30",
   "BABA:stop_ppc_20": "2026-11-30",
   "YPFD:rsi_sobrevendido": "2026-11-30",
   "NVDA:stop_ppc_20": "2026-11-30",
-  "NVDA:stop_ppc_30": "2026-11-30",
   "CEPU:stop_ppc_20": "2026-11-30",
   "ADBE:en_soporte_3m": "2026-11-30"
  },

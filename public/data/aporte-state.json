@@ -1,28 +1,13 @@
 {
- "mes": "2026-11",
- "spy": {
-  "fecha": "2026-11-04",
-  "precio": 13.53,
-  "nota": "compra del 4/11 (14 SPY), marcada a mano"
- },
- "libre": {
-  "fecha": "2026-11",
-  "ticker": "AMZN",
-  "precio": 1.9,
-  "nota": "US$150 a AMZN (Blas, 7/11); nominales aprox."
- },
- "resumenDia": "2026-11-06",
+ "mes": "2026-12",
+ "spy": null,
+ "libre": null,
+ "resumenDia": null,
  "offset": 108194055,
- "cerrado": true,
+ "cerrado": false,
  "sugeridoLibre": "PANW",
  "privado": -5575931272,
  "plan": [
-  {
-   "mes": "2026-11",
-   "total": 250,
-   "spy": 100,
-   "libre": 150
-  },
   {
    "mes": "2026-12",
    "total": 253.75,
@@ -94,9 +79,16 @@
    "total": 298.9,
    "spy": 119.56,
    "libre": 179.34
+  },
+  {
+   "mes": "2027-12",
+   "total": 303.39,
+   "spy": 121.36,
+   "libre": 182.03
   }
  ],
  "regla": "Aporte base US$ 250 en 2026-11, +1.5% por mes compuesto; 40% a SPY, el resto solo ante una oportunidad excelente.",
  "verde": {},
- "ultimoAviso": {}
+ "ultimoAviso": {},
+ "elegido": null
 }
