@@ -18,7 +18,8 @@
   "MSFT:rompe_soporte_3m": "2026-12-01",
   "BBAR:rsi_sobrevendido": "2026-12-01",
   "BBAR:en_soporte_3m": "2026-12-01",
-  "MSFT:en_soporte_3m": "2026-12-01"
+  "MSFT:en_soporte_3m": "2026-12-01",
+  "QQQ:cruza_arriba_sma200": "2026-12-01"
  },
  "log": [
   {
@@ -6711,6 +6712,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte de tres meses con RSI en 37 y tendencia alcista de fondo intacta, a pesar del ruido regulatorio de la UE y AWS. Plan: entrada US$ 16,82 · stop US$ 15,30 · objetivo US$ 19,65 Riesgo: Volatilidad de las magnificas siete y presión bajista de corto plazo sin confirmación oficial de la empresa. Confianza: media",
    "radarTexto": "RADAR: MSFT cae 3,3% hoy. Probable por presión de rivalidad con AWS y nuevas reglas de la UE, y toma general en las Magnificent Seven. No hay causas confirmadas oficialmente por la empresa en los titulares.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-01T20:00:33.220Z",
+   "ticker": "QQQ",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 35.47,
+   "rsi14": 49.21,
+   "message_id": 545,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebote técnico cruzando al alza la SMA200 impulsado por el sector de IA y la posible entrada de Anthropic al índice. Plan: entrada US$ 35.47 · stop US$ 32.90 · objetivo US$ 39.80 Riesgo: Volatilidad de corto plazo y ruptura del soporte de 3 meses. Confianza: media",
+   "radarTexto": "RADAR: El rebote de las acciones de IA impulsa al Nasdaq, confirmado por los titulares. Además, J.P. Morgan proyecta como probable la incorporación de Anthropic al índice, lo que atraería fuertes compras.",
    "debatido": true
   }
  ]
