@@ -20,7 +20,8 @@
   "BBAR:en_soporte_3m": "2026-12-01",
   "MSFT:en_soporte_3m": "2026-12-01",
   "QQQ:cruza_arriba_sma200": "2026-12-01",
-  "BBAR:minimo_6m": "2026-12-01"
+  "BBAR:minimo_6m": "2026-12-01",
+  "YPFD:stop_ppc_30": "2026-12-01"
  },
  "log": [
   {
@@ -6745,6 +6746,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por tendencia bajista furiosa y mínimo de 6 meses, pese a dudas sobre si los bancos son piso. Plan: Vender todo ahora a 3,13 dólares y usar los fondos para comprar más SPY. Riesgo: Vender justo en el mínimo histórico del ciclo y perder un rebote técnico abrupto. Confianza: media",
    "radarTexto": "Titulares. Confirmado: rebote general de acciones tras tocar mínimos y dudas por riesgo país arriba de 1000 puntos. Probable: cautela del mercado ante la volatilidad y debate sobre si los bancos en mínimos son oportunidad de compra.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-01T20:45:23.001Z",
+   "ticker": "YPFD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_30"
+   ],
+   "precio": 3.67,
+   "rsi14": 35.92,
+   "message_id": 547,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Viga marca venta técnica con el papel debajo de todas las medias y un -30% mensual, invalidado el rebote por la noticia del acuerdo LNG. Plan: Vender toda la posición en YPFD para limpiar Argentina y simplificar cartera, sin recomra prevista. Riesgo: Riesgo país arriba de 1000 puntos y tendencia bajista estructural que puede barrer el soporte de 3.29. Confianza: media",
+   "radarTexto": "Confirmado por titulares: YPF salta fuerte en Wall Street y BYMA (+4,7% hoy) impulsada por el histórico acuerdo Argentina LNG. Probable: Acompaña un contexto macro tenso con el riesgo país arriba de los 1.000 puntos y presión sobre bonos.",
    "debatido": true
   }
  ]
