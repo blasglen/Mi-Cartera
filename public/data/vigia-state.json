@@ -17,7 +17,8 @@
   "CEPU:stop_ppc_20": "2026-12-01",
   "MSFT:rompe_soporte_3m": "2026-12-01",
   "BBAR:rsi_sobrevendido": "2026-12-01",
-  "BBAR:en_soporte_3m": "2026-12-01"
+  "BBAR:en_soporte_3m": "2026-12-01",
+  "MSFT:en_soporte_3m": "2026-12-01"
  },
  "log": [
   {
@@ -6694,6 +6695,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 3.14 con RSI sobrevendido y el sector bancario muestra mejores balances pese al riesgo país. Plan: Mantener BBAR; vender si pierde el soporte de 3.14 para sacar exposición a Argentina y simplificar cartera. Riesgo: Volatilidad cambiaria local y riesgo regulatorio argentino. Confianza: media",
    "radarTexto": "RADAR reportando. Confirmado: las acciones bancarias y locales tocaron mínimos históricos y rebotaron más del 20 por ciento, con mejores ganancias y calidad de activos en el tercer trimestre, aunque operan con cautela por el riesgo país. Probable: qu",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-01T19:30:27.757Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 16.82,
+   "rsi14": 37.14,
+   "message_id": 544,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte de tres meses con RSI en 37 y tendencia alcista de fondo intacta, a pesar del ruido regulatorio de la UE y AWS. Plan: entrada US$ 16,82 · stop US$ 15,30 · objetivo US$ 19,65 Riesgo: Volatilidad de las magnificas siete y presión bajista de corto plazo sin confirmación oficial de la empresa. Confianza: media",
+   "radarTexto": "RADAR: MSFT cae 3,3% hoy. Probable por presión de rivalidad con AWS y nuevas reglas de la UE, y toma general en las Magnificent Seven. No hay causas confirmadas oficialmente por la empresa en los titulares.",
    "debatido": true
   }
  ]
