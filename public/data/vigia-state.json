@@ -14,7 +14,8 @@
   "ADBE:en_soporte_3m": "2026-11-30",
   "YPFD:stop_ppc_20": "2026-12-01",
   "YPFD:sube_fuerte": "2026-12-01",
-  "BABA:stop_ppc_20": "2026-12-01"
+  "BABA:stop_ppc_20": "2026-12-01",
+  "CEPU:stop_ppc_20": "2026-12-01"
  },
  "log": [
   {
@@ -6627,6 +6628,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta técnica y el papel perforó soportes con una demanda colectiva vigente que castiga el precio. Plan: Vender todo ahora y recomprar al romper la resistencia de 13.74 o si toca el soporte de 9.74. Riesgo: Litigio legal pesado y tendencia bajista dura por debajo de todas las medias móviles. Confianza: media",
    "radarTexto": "Titulares: Reuters y otros informan registros de US$ 13 mil millones en contratos de chips IA de Nvidia con una unidad de Alibaba, además de una demanda colectiva (class action) con vencimiento el 19 de enero. Confirmado: la publicación de los regist",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-01T15:00:33.262Z",
+   "ticker": "CEPU",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 1.17,
+   "rsi14": 53.21,
+   "message_id": 540,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por tendencia bajista y cruce de medias, contradiciendo el rebote actual por baja del riesgo país. Plan: Vender toda la posición en CEPU y recomprar si consolida arriba de la SMA50 en US$ 1,22. Riesgo: Perder el rebote de corto plazo si el riesgo país sigue bajando con fuerza. Confianza: media",
+   "radarTexto": "Confirmado por titulares: rebote de acciones argentinas por baja del riesgo país y estabilidad cambiaria. Probable: alineación con el repunte general tras tocar pisos mensuales.",
    "debatido": true
   }
  ]
