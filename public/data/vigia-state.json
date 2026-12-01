@@ -9,13 +9,13 @@
   "BMA:en_soporte_3m": "2026-11-11",
   "TSLA:cruce_dorado": "2026-11-30",
   "TSLA:rompe_resistencia_3m": "2026-11-30",
-  "MSFT:en_soporte_3m": "2026-11-30",
   "NVDA:stop_ppc_20": "2026-11-30",
   "ADBE:en_soporte_3m": "2026-11-30",
   "YPFD:stop_ppc_20": "2026-12-01",
   "YPFD:sube_fuerte": "2026-12-01",
   "BABA:stop_ppc_20": "2026-12-01",
-  "CEPU:stop_ppc_20": "2026-12-01"
+  "CEPU:stop_ppc_20": "2026-12-01",
+  "MSFT:rompe_soporte_3m": "2026-12-01"
  },
  "log": [
   {
@@ -6644,6 +6644,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por tendencia bajista y cruce de medias, contradiciendo el rebote actual por baja del riesgo país. Plan: Vender toda la posición en CEPU y recomprar si consolida arriba de la SMA50 en US$ 1,22. Riesgo: Perder el rebote de corto plazo si el riesgo país sigue bajando con fuerza. Confianza: media",
    "radarTexto": "Confirmado por titulares: rebote de acciones argentinas por baja del riesgo país y estabilidad cambiaria. Probable: alineación con el repunte general tras tocar pisos mensuales.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-01T16:30:27.316Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 16.8,
+   "rsi14": 37.02,
+   "message_id": 541,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de tres meses con el RSI en 37 y presión regulatoria y de AWS. Plan: Vender todo ahora, liberar liquidez y recomprar en la zona de la media de 200 en 15,38 dólares. Riesgo: Profundización de la corrección tecnológica y mayor regulación en Europa. Confianza: baja",
+   "radarTexto": "RADAR: MSFT en US$ 16,80 MEP (-3,4% hoy). Confirmado: Los titulares atribuyen la caída a presión por rivalidad con AWS y regulaciones de la UE. Probable: Consolidación y tomas de ganancia tras el impacto de la salida a bolsa de Anthropic.",
    "debatido": true
   }
  ]
