@@ -20,7 +20,8 @@
   "BBAR:minimo_6m": "2026-12-02",
   "NVDA:stop_ppc_20": "2026-12-02",
   "BBAR:en_soporte_3m": "2026-12-02",
-  "MA:rompe_resistencia_3m": "2026-12-02"
+  "MA:rompe_resistencia_3m": "2026-12-02",
+  "ORCL:en_soporte_3m": "2026-12-02"
  },
  "log": [
   {
@@ -6907,6 +6908,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca esperar tras romper resistencia en 21,35 USD, pero RADAR confirma fuerte recompra y suba de dividendos que avalan el crecimiento. Plan: Mantener la posición actual y usar el remanente del aporte mensual para comprar SPY. Riesgo: Volatilidad de corto plazo tras el salto y posible sobrecompra por RSI en 63. Confianza: media",
    "radarTexto": "RADAR reportando. MA vuela a US$ 21,59 MEP (+2,4% hoy) y rompe resistencia tras confirmar un fuerte aumento de dividendos y recompra de acciones por 16 mil millones de dólares. Es probable que también impulse la suba el optimismo por el consumo tecno",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-02T15:30:27.312Z",
+   "ticker": "ORCL",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 36.93,
+   "rsi14": 37.88,
+   "message_id": 560,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte de tres meses con RSI en zona de sobreventa, a pesar de la presión bajista por venta de acciones del fundador. Plan: entrada US$ 36.93 · stop US$ 35.00 · objetivo US$ 45.00 Riesgo: Volatilidad alta por tendencia bajista y ruido corporativo. Confianza: media",
+   "radarTexto": "RADAR reportando. La caída de ORCL se explica de forma confirmada por el aumento en la cantidad de acciones empeñadas por Ellison y la expectativa por sus próximos resultados. Es probable que también influya la baja general previa a dicho balance, au",
    "debatido": true
   }
  ]
