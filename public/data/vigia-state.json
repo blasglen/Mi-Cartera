@@ -1,20 +1,23 @@
 {
  "fecha": "2026-12-02",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
   "BMA:rompe_soporte_3m": "2026-11-11",
   "BMA:minimo_6m": "2026-11-11",
   "BMA:en_soporte_3m": "2026-11-11",
-  "NVDA:stop_ppc_20": "2026-11-30",
   "ADBE:en_soporte_3m": "2026-11-30",
   "CEPU:stop_ppc_20": "2026-12-01",
-  "BBAR:en_soporte_3m": "2026-12-01",
   "MSFT:en_soporte_3m": "2026-12-01",
   "CRM:cruza_arriba_sma200": "2026-12-02",
   "YPFD:stop_ppc_20": "2026-12-02",
-  "BABA:stop_ppc_20": "2026-12-02"
+  "BABA:stop_ppc_20": "2026-12-02",
+  "YPFD:stop_ppc_30": "2026-12-02",
+  "NVDA:stop_ppc_30": "2026-12-02",
+  "BBAR:rompe_soporte_3m": "2026-12-02",
+  "BBAR:rsi_sobrevendido": "2026-12-02",
+  "BBAR:minimo_6m": "2026-12-02"
  },
  "log": [
   {
@@ -6803,6 +6806,56 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta y la restricción de EE.UU. a los chips de Nvidia presiona el precio a la baja. Plan: Vender todo por señal técnica y recortar exposición a emergentes; recomprar recién si rompe la resistencia de 13.49. Riesgo: Caída adicional hacia el soporte de 9.74 y continuación de la tendencia bajista de largo plazo. Confianza: media",
    "radarTexto": "RADAR: Lo confirmado por los titulares es que Alibaba, Tencent y ByteDance desvían presupuestos de chips Nvidia hacia semiconductores domésticos tras nuevas restricciones de EE.UU. Es probable que esto alimente la señal bajista y la presión sobre el ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-02T14:45:28.815Z",
+   "ticker": "YPFD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_30"
+   ],
+   "precio": 3.67,
+   "rsi14": 36.24,
+   "message_id": 552,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta técnica y el papel rompió medias, aunque el acuerdo LNG genera un rebote aislado por titulares. Plan: Vender todo por regla de simplificación de cartera y recortar exposición argentina; recomprar en zona de soporte de 3.29 dólares. Riesgo: Volatilidad local extrema y tendencia bajista de fondo que puede dejarte atrapado en el activo. Confianza: baja",
+   "radarTexto": "RADAR reporta: Confirmado por titulares, YPF salta en Wall Street impulsada por el histórico acuerdo Argentina LNG. Probable, este avance contrasta con la caída general de bonos, acciones y bancos por la suba del riesgo país.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-02T14:45:29.088Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_30"
+   ],
+   "precio": 6.62,
+   "rsi14": 35.75,
+   "message_id": 553,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta y el desplome mensual de 26,9% rompió todas las medias móviles por presión regulatoria de Washington. Plan: Vender toda la posición en NVDA para limpiar el ticker y recomprar si consolida arriba de la SMA50 en US$ 8,76. Riesgo: Volatilidad geopolítica extrema y profundización de la tendencia bajista actual. Confianza: media",
+   "radarTexto": "RADAR reporta: NVDA cae 3,5% (US$ 6,62 MEP) y acumula -26,9% mensual. Confirmado por titulares: la caída responde a la incertidumbre regulatoria y geopolítica en Washington, con la audiencia de Jensen Huang en el Congreso y la presión de la administr",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-02T14:45:29.653Z",
+   "ticker": "BBAR",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m",
+    "rsi_sobrevendido",
+    "minimo_6m"
+   ],
+   "precio": 3.08,
+   "rsi14": 29.3,
+   "message_id": 554,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de tres meses y tocó mínimo de seis meses en un contexto local adverso, con el sistema técnico dando venta directa. Plan: Vender toda la posición en BBAR al precio actual y reasignar esos fondos al SPY o tecnología. Riesgo: Volatilidad local y pérdida total de la tesis argentina si el riesgo país sigue presurizando los activos. Confianza: media",
+   "radarTexto": "Confirmado por titulares: caída de acciones argentinas y de la Bolsa porteña, con suba del dólar y volatilidad en el riesgo país (que osciló en torno a los 1.000 puntos). Probable: el desplome de BBAR responde a este contexto local adverso y a la cau",
    "debatido": true
   }
  ]
