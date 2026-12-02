@@ -13,7 +13,8 @@
   "BBAR:en_soporte_3m": "2026-12-01",
   "MSFT:en_soporte_3m": "2026-12-01",
   "CRM:cruza_arriba_sma200": "2026-12-02",
-  "YPFD:stop_ppc_20": "2026-12-02"
+  "YPFD:stop_ppc_20": "2026-12-02",
+  "BABA:stop_ppc_20": "2026-12-02"
  },
  "log": [
   {
@@ -6786,6 +6787,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía dio venta técnica y el papel rompió todas las medias móviles, neutralizando el anuncio del acuerdo LNG en un contexto bajista local. Plan: Vender toda la posición en YPFD, liberar el cupo menor al uno por ciento y reasignar esos dólares al SPY u otro activo global de crecimiento. Riesgo: Volatilidad local extrema, riesgo país al alza y presión bajista sobre los activos argentinos que afecten el valor de li",
    "radarTexto": "RADAR: El rebote de hoy (US$ 3,74, +2,7%) es probable que responda al impulso del histórico acuerdo Argentina LNG. Lo confirmado por los medios es un contexto general de caída para acciones y bonos argentinos, marcado por la suba del riesgo país y la",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-02T14:00:33.468Z",
+   "ticker": "BABA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 10.31,
+   "rsi14": 39.2,
+   "message_id": 550,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta y la restricción de EE.UU. a los chips de Nvidia presiona el precio a la baja. Plan: Vender todo por señal técnica y recortar exposición a emergentes; recomprar recién si rompe la resistencia de 13.49. Riesgo: Caída adicional hacia el soporte de 9.74 y continuación de la tendencia bajista de largo plazo. Confianza: media",
+   "radarTexto": "RADAR: Lo confirmado por los titulares es que Alibaba, Tencent y ByteDance desvían presupuestos de chips Nvidia hacia semiconductores domésticos tras nuevas restricciones de EE.UU. Es probable que esto alimente la señal bajista y la presión sobre el ",
    "debatido": true
   }
  ]
