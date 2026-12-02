@@ -17,7 +17,10 @@
   "NVDA:stop_ppc_30": "2026-12-02",
   "BBAR:rompe_soporte_3m": "2026-12-02",
   "BBAR:rsi_sobrevendido": "2026-12-02",
-  "BBAR:minimo_6m": "2026-12-02"
+  "BBAR:minimo_6m": "2026-12-02",
+  "NVDA:stop_ppc_20": "2026-12-02",
+  "BBAR:en_soporte_3m": "2026-12-02",
+  "MA:rompe_resistencia_3m": "2026-12-02"
  },
  "log": [
   {
@@ -6856,6 +6859,54 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de tres meses y tocó mínimo de seis meses en un contexto local adverso, con el sistema técnico dando venta directa. Plan: Vender toda la posición en BBAR al precio actual y reasignar esos fondos al SPY o tecnología. Riesgo: Volatilidad local y pérdida total de la tesis argentina si el riesgo país sigue presurizando los activos. Confianza: media",
    "radarTexto": "Confirmado por titulares: caída de acciones argentinas y de la Bolsa porteña, con suba del dólar y volatilidad en el riesgo país (que osciló en torno a los 1.000 puntos). Probable: el desplome de BBAR responde a este contexto local adverso y a la cau",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-02T15:15:34.098Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 6.65,
+   "rsi14": 36.08,
+   "message_id": 557,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta bajo medias móviles y la noticia de ruido político en Washington presiona al papel un 26,5% abajo en el mes. Plan: Vender todo por señal técnica bajista y regla de simplificación, recomprando al romper resistencia de US$ 10,47 o estabilizarse arriba de la SMA200. Riesgo: Volatilidad regulatoria en EE.UU. y pérdida temporal de capital si el mercado profundiza la corrección bajista. Confianza: ba",
+   "radarTexto": "RADAR ALERTA NVDA. El movimiento bajista encuentra probable explicación en el ruido político y regulatorio en Washington, incluyendo la audiencia del CEO Jensen Huang en el Senado y tensiones gubernamentales. No hay un hecho confirmado más allá de la",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-02T15:15:34.651Z",
+   "ticker": "BBAR",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 3.1,
+   "rsi14": 29.82,
+   "message_id": 558,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Cotiza en soporte duro de tres meses con RSI en zona de sobreventa extrema, desafiando el castigo local que marcan los diarios por la suba del riesgo país. Plan: Mantener la posición actual evaluando salida total si perfora los tres dólares, ya que no se sumará capital fresco al activo local. Riesgo: Volatilidad cambiaria y presión bajista generalizada sobre los activos argentinos que rompa el piso técnico actual. Con",
+   "radarTexto": "Radar alerta: Las acciones argentinas cayeron y el dólar subió en las últimas ruedas. Confirmado por titulares: el riesgo país osciló cerca de los 1.000 puntos y hubo cautela en la bolsa porteña. Probable: la suba del dólar y la tensión del riesgo pa",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-02T15:15:35.132Z",
+   "ticker": "MA",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 21.59,
+   "rsi14": 63.61,
+   "message_id": 559,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca esperar tras romper resistencia en 21,35 USD, pero RADAR confirma fuerte recompra y suba de dividendos que avalan el crecimiento. Plan: Mantener la posición actual y usar el remanente del aporte mensual para comprar SPY. Riesgo: Volatilidad de corto plazo tras el salto y posible sobrecompra por RSI en 63. Confianza: media",
+   "radarTexto": "RADAR reportando. MA vuela a US$ 21,59 MEP (+2,4% hoy) y rompe resistencia tras confirmar un fuerte aumento de dividendos y recompra de acciones por 16 mil millones de dólares. Es probable que también impulse la suba el optimismo por el consumo tecno",
    "debatido": true
   }
  ]
