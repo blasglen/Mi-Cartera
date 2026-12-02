@@ -12,8 +12,8 @@
   "CEPU:stop_ppc_20": "2026-12-01",
   "BBAR:en_soporte_3m": "2026-12-01",
   "MSFT:en_soporte_3m": "2026-12-01",
-  "YPFD:stop_ppc_30": "2026-12-01",
-  "CRM:cruza_arriba_sma200": "2026-12-02"
+  "CRM:cruza_arriba_sma200": "2026-12-02",
+  "YPFD:stop_ppc_20": "2026-12-02"
  },
  "log": [
   {
@@ -6770,6 +6770,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebota sobre la media de 200 ruedas tras caer 15% mensual, justo antes del balance de hoy enfocado en IA. Plan: entrada US$ 11,41 · stop US$ 10,80 · objetivo US$ 15,10 Riesgo: Volatilidad alta por resultados trimestrales y tendencia de corto plazo bajista. Confianza: media",
    "radarTexto": "RADAR: Cae 15% mensual pero sube 0,5% hoy con cruce alcista de SMA200 a US$ 11,41 MEP. Probable: expectativa y opciones inusuales por su próximo balance trimestral hoy post cierre, con Agentforce y la monetización de IA bajo la lupa. Confirmado: nada",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-02T13:30:33.976Z",
+   "ticker": "YPFD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 3.74,
+   "rsi14": 38.86,
+   "message_id": 549,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía dio venta técnica y el papel rompió todas las medias móviles, neutralizando el anuncio del acuerdo LNG en un contexto bajista local. Plan: Vender toda la posición en YPFD, liberar el cupo menor al uno por ciento y reasignar esos dólares al SPY u otro activo global de crecimiento. Riesgo: Volatilidad local extrema, riesgo país al alza y presión bajista sobre los activos argentinos que afecten el valor de li",
+   "radarTexto": "RADAR: El rebote de hoy (US$ 3,74, +2,7%) es probable que responda al impulso del histórico acuerdo Argentina LNG. Lo confirmado por los medios es un contexto general de caída para acciones y bonos argentinos, marcado por la suba del riesgo país y la",
    "debatido": true
   }
  ]
