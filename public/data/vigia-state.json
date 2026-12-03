@@ -24,7 +24,8 @@
   "CRM:cae_fuerte": "2026-12-03",
   "PANW:rompe_resistencia_3m": "2026-12-03",
   "PANW:sube_fuerte": "2026-12-03",
-  "BBAR:en_soporte_3m": "2026-12-03"
+  "BBAR:en_soporte_3m": "2026-12-03",
+  "MSFT:en_soporte_3m": "2026-12-03"
  },
  "log": [
   {
@@ -7107,6 +7108,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Está tocando soporte técnico en 3,02 dólares pero el riesgo país en 995 puntos mantiene la presión bajista. Plan: Mantener la posición actual evaluando salida si pierde los 3 dólares para limpiar rezagos menores al 1 por ciento. Riesgo: Exposición al sector financiero local en contexto de alta volatilidad macroeconómica y cambiaria. Confianza: baja",
    "radarTexto": "RADAR informando. La caída está confirmada por el desarme general de acciones locales ante la suba del riesgo país que ronda los 995 puntos. Es probable que el castigo al sector bancario responda a este contexto de cautela y presión cambiaria, aunque",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-03T14:15:24.391Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 16.54,
+   "rsi14": 35.43,
+   "message_id": 572,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte clave de tres meses con RSI en zona de sobreventa y nuevo acuerdo con Snowflake que valida su liderazgo en IA. Plan: entrada US$ 16,54 · stop US$ 15,30 · objetivo US$ 19,60 Riesgo: Volatilidad de corto plazo por ruido de mercado en sector tecnológico y posible ruptura del promedio de 200 ruedas. Confianza: media",
+   "radarTexto": "RADAR reportando. MSFT operando a 16,54 dólares MEP, abajo 1,8% hoy y tocando soporte de 3 meses. Confirmado por titulares: acuerdo ampliado con Snowflake tras buenos resultados de esta última. Probable: ruido de mercado por temores de invierno de IA",
    "debatido": true
   }
  ]
