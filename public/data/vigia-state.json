@@ -7138,7 +7138,11 @@
    ],
    "precio": 34.02,
    "rsi14": 40.42,
-   "message_id": 574
+   "message_id": 574,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza cerca del soporte de tres meses con tendencia bajista y ruido competitivo temporal de Waymo. Plan: entrada US$ 34.02 · stop US$ 32.50 · objetivo US$ 40.00 Riesgo: Volatilidad de corto plazo y ruptura del soporte clave de 33.47 dólares. Confianza: media",
+   "radarTexto": "RADAR informando. Los titulares no explican con precisión los motivos de la baja de hoy. Como probable, se menciona la presión competitiva frente a Waymo y cautela de analistas (StoneX), mientras que el acuerdo con Amazon y el avance de su asociada M",
+   "debatido": true
   },
   {
    "ts": "2026-12-03T14:45:24.172Z",
@@ -7150,7 +7154,11 @@
    ],
    "precio": 9.8,
    "rsi14": 71.72,
-   "message_id": 575
+   "message_id": 575,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: RSI en 72 sobrecomprado y directores vendiendo, a pesar del rally en ciberseguridad. Plan: Mantener lo que tiene y no comprar hoy por el riesgo de corrección de corto plazo. Riesgo: Volatilidad alta y toma de ganancias tras romper máximos históricos. Confianza: media",
+   "radarTexto": "Confirmado por titulares: Rally en ciberseguridad impulsado por compras por pánico y un nuevo máximo histórico de la acción. Probable: Director vendiendo el 30 por ciento de su participación directa y dudas de mercado sobre qué le falta demostrar a l",
+   "debatido": true
   }
  ]
 }
