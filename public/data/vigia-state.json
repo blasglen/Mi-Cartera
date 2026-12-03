@@ -23,7 +23,8 @@
   "CRM:cruza_abajo_sma200": "2026-12-03",
   "CRM:cae_fuerte": "2026-12-03",
   "PANW:rompe_resistencia_3m": "2026-12-03",
-  "PANW:sube_fuerte": "2026-12-03"
+  "PANW:sube_fuerte": "2026-12-03",
+  "BBAR:en_soporte_3m": "2026-12-03"
  },
  "log": [
   {
@@ -7090,6 +7091,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió resistencia con suba fuerte sin noticias recientes, operando con RSI alto en 68 y sin historial para estas señales. Plan: Mantener posición actual sin sumar nuevos fondos este mes por valuación exigida. Riesgo: Corrección técnica de corto plazo tras la suba vertical, operando cerca máximos de 6 meses. Confianza: baja",
    "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-03T14:00:38.395Z",
+   "ticker": "BBAR",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 3.02,
+   "rsi14": 28.17,
+   "message_id": 571,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Está tocando soporte técnico en 3,02 dólares pero el riesgo país en 995 puntos mantiene la presión bajista. Plan: Mantener la posición actual evaluando salida si pierde los 3 dólares para limpiar rezagos menores al 1 por ciento. Riesgo: Exposición al sector financiero local en contexto de alta volatilidad macroeconómica y cambiaria. Confianza: baja",
+   "radarTexto": "RADAR informando. La caída está confirmada por el desarme general de acciones locales ante la suba del riesgo país que ronda los 995 puntos. Es probable que el castigo al sector bancario responda a este contexto de cautela y presión cambiaria, aunque",
    "debatido": true
   }
  ]
