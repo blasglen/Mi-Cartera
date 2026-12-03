@@ -31,7 +31,8 @@
   "MU:cruza_arriba_sma200": "2026-12-03",
   "MU:sube_fuerte": "2026-12-03",
   "NVDA:stop_ppc_20": "2026-12-03",
-  "QQQ:cruza_arriba_sma200": "2026-12-03"
+  "QQQ:cruza_arriba_sma200": "2026-12-03",
+  "ADBE:en_soporte_3m": "2026-12-03"
  },
  "log": [
   {
@@ -7211,6 +7212,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra técnica cruzando la sma200 y el radar confirma que anthropic y spacex empujan al nasdaq. Plan: entrada US$ 35.57 · stop US$ 32.96 · objetivo US$ 39.81 Riesgo: Volatilidad por freno en papeles de chips y sin historial previo en esta señal exacta. Confianza: media",
    "radarTexto": "Confirmado: Anthropic apunta a entrar al Nasdaq 100 en el rebalanceo anual y SpaceX ya suma peso indirecto en el índice. Probable: la baja de los papeles de chips frena los futuros.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-03T18:45:22.759Z",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 5.26,
+   "rsi14": 38.06,
+   "message_id": 586,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte técnico clave de tres meses operando con descuento operativo por ruido de competencia en inteligencia artificial. Plan: entrada US$ 5,26 · stop US$ 4,95 · objetivo US$ 6,70 Riesgo: Profundización de la tendencia bajista si rompe mínimos recientes por malos resultados. Confianza: media",
+   "radarTexto": "RADAR reportando. ADBE cae a US$ 5,26 MEP y toca soporte de 3 meses. Confirmado por titulares: Oppenheimer reiteró su postura Perform antes de resultados y hay cautela por competencia de inteligencia artificial en su negocio principal. Probable: ajus",
    "debatido": true
   }
  ]
