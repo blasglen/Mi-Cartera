@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-03",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -25,7 +25,9 @@
   "PANW:rompe_resistencia_3m": "2026-12-03",
   "PANW:sube_fuerte": "2026-12-03",
   "BBAR:en_soporte_3m": "2026-12-03",
-  "MSFT:en_soporte_3m": "2026-12-03"
+  "MSFT:en_soporte_3m": "2026-12-03",
+  "UBER:en_soporte_3m": "2026-12-03",
+  "PANW:rsi_sobrecomprado": "2026-12-03"
  },
  "log": [
   {
@@ -7125,6 +7127,30 @@
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte clave de tres meses con RSI en zona de sobreventa y nuevo acuerdo con Snowflake que valida su liderazgo en IA. Plan: entrada US$ 16,54 · stop US$ 15,30 · objetivo US$ 19,60 Riesgo: Volatilidad de corto plazo por ruido de mercado en sector tecnológico y posible ruptura del promedio de 200 ruedas. Confianza: media",
    "radarTexto": "RADAR reportando. MSFT operando a 16,54 dólares MEP, abajo 1,8% hoy y tocando soporte de 3 meses. Confirmado por titulares: acuerdo ampliado con Snowflake tras buenos resultados de esta última. Probable: ruido de mercado por temores de invierno de IA",
    "debatido": true
+  },
+  {
+   "ts": "2026-12-03T14:45:23.921Z",
+   "ticker": "UBER",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 34.02,
+   "rsi14": 40.42,
+   "message_id": 574
+  },
+  {
+   "ts": "2026-12-03T14:45:24.172Z",
+   "ticker": "PANW",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rsi_sobrecomprado"
+   ],
+   "precio": 9.8,
+   "rsi14": 71.72,
+   "message_id": 575
   }
  ]
 }
