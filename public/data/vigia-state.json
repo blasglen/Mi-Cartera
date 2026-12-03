@@ -7,17 +7,23 @@
   "BMA:rompe_soporte_3m": "2026-11-11",
   "BMA:minimo_6m": "2026-11-11",
   "BMA:en_soporte_3m": "2026-11-11",
-  "ADBE:en_soporte_3m": "2026-11-30",
   "CEPU:stop_ppc_20": "2026-12-01",
   "YPFD:stop_ppc_30": "2026-12-02",
   "BBAR:rsi_sobrevendido": "2026-12-02",
   "BBAR:minimo_6m": "2026-12-02",
-  "BBAR:en_soporte_3m": "2026-12-02",
   "YPFD:cruce_muerte": "2026-12-03",
   "NVDA:cruce_muerte": "2026-12-03",
   "MSFT:rompe_soporte_3m": "2026-12-03",
   "NVDA:stop_ppc_30": "2026-12-03",
-  "BABA:stop_ppc_20": "2026-12-03"
+  "BABA:stop_ppc_20": "2026-12-03",
+  "BBAR:rompe_soporte_3m": "2026-12-03",
+  "ORCL:en_soporte_3m": "2026-12-03",
+  "CRM:rompe_soporte_3m": "2026-12-03",
+  "CRM:rsi_sobrevendido": "2026-12-03",
+  "CRM:cruza_abajo_sma200": "2026-12-03",
+  "CRM:cae_fuerte": "2026-12-03",
+  "PANW:rompe_resistencia_3m": "2026-12-03",
+  "PANW:sube_fuerte": "2026-12-03"
  },
  "log": [
   {
@@ -7016,6 +7022,74 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca salida y Alibaba rompió mínimos con presión regulatoria de EE.UU. sobre chips. Plan: Vender toda la posición en BABA ahora mismo y destinar el remanente de tu aporte a tecnología global. Riesgo: Caída adicional por tensiones geopolíticas y tendencia bajista consolidada abajo de las medias. Confianza: media",
    "radarTexto": "RADAR al habla. Titulares confirman controles de exportación a chips de IA y ventas millonarias de chips Nvidia a una unidad de Alibaba, además de mínimos anuales. Es probable que esto alimente la señal bajista y la cautela por regulaciones.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-03T13:45:29.762Z",
+   "ticker": "BBAR",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 3,
+   "rsi14": 27.72,
+   "message_id": 567,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de tres meses a tres dólares con volumen y el riesgo país rozando los mil puntos. Plan: Vender todo ahora, liberar ese capital y recomprar recién si consolida base sólida arriba de cuatro dólares. Riesgo: Volatilidad local extrema y pérdida total del escaso rendimiento que quedaba en pesos. Confianza: media",
+   "radarTexto": "RADAR informa. Confirmado: la caída de BBAR y las acciones argentinas acompaña el retroceso general del mercado local por la suba del riesgo país cerca de los 1.000 puntos y la suba del dólar. Probable: la acción busca soporte mientras analistas deba",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-03T13:45:30.385Z",
+   "ticker": "ORCL",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 37.12,
+   "rsi14": 38.14,
+   "message_id": 568,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte de tres meses con RSI en zona de sobreventa, aunque baja por ruido en contratos con OpenAI y demora en centros de datos. Plan: entrada US$ 37.12 · stop US$ 35.50 · objetivo US$ 44.66 Riesgo: Alta volatilidad sectorial y posible profundización de la tendencia bajista si rompe mínimos. Confianza: media",
+   "radarTexto": "RADAR al habla. La baja se explica por titulares sobre riesgos con bonistas por OpenAI y demoras en gasoductos de centros de datos (confirmado), mientras que predicciones estacionales y dudas sobre valuación frente a earnings figuran como probable.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-03T13:45:30.674Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "rompe_soporte_3m",
+    "rsi_sobrevendido",
+    "cruza_abajo_sma200",
+    "cae_fuerte"
+   ],
+   "precio": 10.24,
+   "rsi14": 27.5,
+   "message_id": 569,
+   "analista": "VENTA PARCIAL",
+   "analistaTexto": "VEREDICTO: VENTA PARCIAL Por qué: Rompió soporte y la media de 200 con desplome por mala guía y dudas sobre IA, aunque esté sobrevendida. Plan: entrada US$ 0 · stop US$ 0 · objetivo US$ 0 Riesgo: Como pesa menos del 1%, vendé todo ahora para achicar Argentina y simplificar. Confianza: media",
+   "radarTexto": "Confirmado por titanes: desplome de Salesforce por guía de ingresos y ganancias del Q4 peor a lo estimado. Probable: temor del mercado a la disrupción e IA, y el impacto del dólar fuerte en los resultados.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-03T13:45:30.967Z",
+   "ticker": "PANW",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m",
+    "sube_fuerte"
+   ],
+   "precio": 9.25,
+   "rsi14": 68.19,
+   "message_id": 570,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió resistencia con suba fuerte sin noticias recientes, operando con RSI alto en 68 y sin historial para estas señales. Plan: Mantener posición actual sin sumar nuevos fondos este mes por valuación exigida. Riesgo: Corrección técnica de corto plazo tras la suba vertical, operando cerca máximos de 6 meses. Confianza: baja",
+   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
    "debatido": true
   }
  ]
