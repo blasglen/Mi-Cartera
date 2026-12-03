@@ -90,15 +90,8 @@
  "regla": "Aporte base US$ 250 en 2026-11, +1.5% por mes compuesto; 40% a SPY, el resto solo ante una oportunidad excelente.",
  "verde": {
   "spy": true,
-  "libre": true
+  "libre": false
  },
  "ultimoAviso": {},
- "elegido": {
-  "ticker": "CRM",
-  "partes": [
-   "CRM"
-  ],
-  "nombre": "CRM",
-  "desde": "2026-12-03"
- }
+ "elegido": null
 }
