@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-03",
- "apertura": true,
+ "fecha": "2026-12-04",
+ "apertura": false,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -17,22 +17,13 @@
   "NVDA:stop_ppc_30": "2026-12-03",
   "BABA:stop_ppc_20": "2026-12-03",
   "BBAR:rompe_soporte_3m": "2026-12-03",
-  "ORCL:en_soporte_3m": "2026-12-03",
   "CRM:rompe_soporte_3m": "2026-12-03",
-  "CRM:rsi_sobrevendido": "2026-12-03",
   "CRM:cruza_abajo_sma200": "2026-12-03",
   "CRM:cae_fuerte": "2026-12-03",
   "PANW:rompe_resistencia_3m": "2026-12-03",
   "PANW:sube_fuerte": "2026-12-03",
-  "BBAR:en_soporte_3m": "2026-12-03",
-  "MSFT:en_soporte_3m": "2026-12-03",
-  "UBER:en_soporte_3m": "2026-12-03",
   "PANW:rsi_sobrecomprado": "2026-12-03",
-  "MU:cruza_arriba_sma200": "2026-12-03",
-  "MU:sube_fuerte": "2026-12-03",
-  "NVDA:stop_ppc_20": "2026-12-03",
-  "QQQ:cruza_arriba_sma200": "2026-12-03",
-  "ADBE:en_soporte_3m": "2026-12-03"
+  "MU:sube_fuerte": "2026-12-03"
  },
  "log": [
   {
