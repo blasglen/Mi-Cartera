@@ -7360,7 +7360,11 @@
    ],
    "precio": 9.86,
    "rsi14": 72.08,
-   "message_id": 597
+   "message_id": 597,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Viga marca pausa tras romper resistencia pero el RSI en 71.8 y la advertencia de Radar sobre fundamentos adelantados frenan la entrada. Plan: No operar por ahora; mantener liquidez para comprar si la cartera global cae 25%. Riesgo: Sobrecompra técnica de corto plazo y posible corrección tras la suba récord. Confianza: baja",
+   "radarTexto": "RADAR: PANW vuela por un boom de seguridad cuántica y alertas de encriptación e IA, rompiendo máximos. Confirmado: suba récord del 14% impulsada por Wall Street. Probable: que el rally esté adelantado a los fundamentos según analistas.",
+   "debatido": true
   }
  ]
 }
