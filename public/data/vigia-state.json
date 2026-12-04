@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-04",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -18,12 +18,12 @@
   "BABA:stop_ppc_20": "2026-12-03",
   "BBAR:rompe_soporte_3m": "2026-12-03",
   "CRM:cruza_abajo_sma200": "2026-12-03",
-  "CRM:cae_fuerte": "2026-12-03",
   "PANW:rompe_resistencia_3m": "2026-12-03",
   "PANW:sube_fuerte": "2026-12-03",
   "PANW:rsi_sobrecomprado": "2026-12-03",
   "LLY:en_resistencia_3m": "2026-12-04",
-  "CRM:en_soporte_3m": "2026-12-04"
+  "CRM:en_soporte_3m": "2026-12-04",
+  "ADBE:en_soporte_3m": "2026-12-04"
  },
  "log": [
   {
@@ -7251,6 +7251,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Está tocando soporte de tres meses con el RSI en zona de sobreventa y sin noticias bajistas propias que invaliden el movimiento. Plan: entrada US$ 10.78 · stop US$ 10.20 · objetivo US$ 13.00 Riesgo: Tendencia general bajista de corto plazo y posible arrastre del sector tecnológico. Confianza: media",
    "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-04T14:45:28.968Z",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 5.39,
+   "rsi14": 41.49,
+   "message_id": 590,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca soporte de tres meses pese a recortes de analistas y cautela previa al balance. Plan: entrada US$ 5,39 · stop US$ 5,10 · objetivo US$ 6,00 Riesgo: tendencia bajista general y presión por bajo rendimiento frente a competidores. Confianza: media",
+   "radarTexto": "RADAR. ADBE cotiza a US$ 5,39 MEP y está en soporte de 3 meses. Confirmado por titulares: recorte de precio objetivo a 280 dólares por RBC Capital y bajo rendimiento frente a competidores. Probable: cautela previa a los próximos balances.",
    "debatido": true
   }
  ]
