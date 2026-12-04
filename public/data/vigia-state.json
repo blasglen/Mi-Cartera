@@ -21,7 +21,8 @@
   "YPFD:rsi_sobrevendido": "2026-12-04",
   "YPFD:cae_fuerte": "2026-12-04",
   "BBAR:en_soporte_3m": "2026-12-04",
-  "BBAR:rompe_soporte_3m": "2026-12-04"
+  "BBAR:rompe_soporte_3m": "2026-12-04",
+  "MSFT:rsi_sobrevendido": "2026-12-04"
  },
  "log": [
   {
@@ -7330,6 +7331,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por rotura de soporte en 3,05 dólares y Radar confirma caída por riesgo país en 1000 puntos. Plan: Vender todo lo de BBAR ahora para bajar exposición a Argentina y simplificar cartera, sin recompra prevista. Riesgo: Volatilidad local y riesgo país al alza que sigan destruyendo el valor en dólares del banco. Confianza: media",
    "radarTexto": "RADAR reporta: Confirmado por titulares, la caída de BBAR responde a una jornada de volatilidad financiera y baja de acciones arrastradas por la suba del riesgo país que rozó los 1000 puntos y el incremento del dólar. Es probable que este clima adver",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-04T18:45:25.853Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "rsi_sobrevendido"
+   ],
+   "precio": 15.8,
+   "rsi14": 29.86,
+   "message_id": 596,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema rompió soporte por ruidos de mercado, manteniendo la tendencia alcista de fondo. Plan: entrada US$ 15.80 · stop US$ 14.20 · objetivo US$ 19.60 Riesgo: Volatilidad de corto plazo y desarme institucional en tecnológicas ligadas a IA. Confianza: media",
+   "radarTexto": "RADAR: Microsoft cae por temores a un invierno de IA y ventas del sector, sumado a la fuerte baja de posición del fondo de Paul Tudor Jones. Confirmado: recortes de tenencias institucionales y castigo generalizado a valores tecnológicos ligados a IA.",
    "debatido": true
   }
  ]
