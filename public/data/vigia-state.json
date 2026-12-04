@@ -17,12 +17,13 @@
   "NVDA:stop_ppc_30": "2026-12-03",
   "BABA:stop_ppc_20": "2026-12-03",
   "BBAR:rompe_soporte_3m": "2026-12-03",
-  "CRM:rompe_soporte_3m": "2026-12-03",
   "CRM:cruza_abajo_sma200": "2026-12-03",
   "CRM:cae_fuerte": "2026-12-03",
   "PANW:rompe_resistencia_3m": "2026-12-03",
   "PANW:sube_fuerte": "2026-12-03",
-  "PANW:rsi_sobrecomprado": "2026-12-03"
+  "PANW:rsi_sobrecomprado": "2026-12-03",
+  "LLY:en_resistencia_3m": "2026-12-04",
+  "CRM:en_soporte_3m": "2026-12-04"
  },
  "log": [
   {
@@ -7218,6 +7219,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte técnico clave de tres meses operando con descuento operativo por ruido de competencia en inteligencia artificial. Plan: entrada US$ 5,26 · stop US$ 4,95 · objetivo US$ 6,70 Riesgo: Profundización de la tendencia bajista si rompe mínimos recientes por malos resultados. Confianza: media",
    "radarTexto": "RADAR reportando. ADBE cae a US$ 5,26 MEP y toca soporte de 3 meses. Confirmado por titulares: Oppenheimer reiteró su postura Perform antes de resultados y hay cautela por competencia de inteligencia artificial en su negocio principal. Probable: ajus",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-04T14:30:26.292Z",
+   "ticker": "LLY",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 26.88,
+   "rsi14": 59.87,
+   "message_id": 587,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sigue en tendencia alcista firme sobre sus medias pero testeando la resistencia de tres meses, avalado por subas de precio objetivo y respaldo de BofA. Plan: Mantener lo que ya tiene sin sumar nuevo capital este mes y establecer stop loss si pierde la zona de su media de cincuenta ruedas. Riesgo: Volatilidad de corto plazo por toma de ganancias tras ajustar su guía de ingresos anuales. Confianza: media",
+   "radarTexto": "RADAR reporta: Los titulares confirman optimismo global con subas de precio objetivo (Guggenheim) y respaldo de BofA, mientras que la baja tras ajustar su guía a 91-92 mil millones queda en terreno probable como presión de toma de ganancias.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-04T14:30:26.756Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 10.78,
+   "rsi14": 31.44,
+   "message_id": 588,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Está tocando soporte de tres meses con el RSI en zona de sobreventa y sin noticias bajistas propias que invaliden el movimiento. Plan: entrada US$ 10.78 · stop US$ 10.20 · objetivo US$ 13.00 Riesgo: Tendencia general bajista de corto plazo y posible arrastre del sector tecnológico. Confianza: media",
+   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
    "debatido": true
   }
  ]
