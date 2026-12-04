@@ -24,7 +24,9 @@
   "BBAR:rompe_soporte_3m": "2026-12-04",
   "MSFT:rsi_sobrevendido": "2026-12-04",
   "PANW:rompe_resistencia_3m": "2026-12-04",
-  "CRM:rsi_sobrevendido": "2026-12-04"
+  "CRM:rsi_sobrevendido": "2026-12-04",
+  "NFLX:en_soporte_3m": "2026-12-04",
+  "CRM:rompe_soporte_3m": "2026-12-04"
  },
  "log": [
   {
@@ -7381,6 +7383,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en 29.9 marca sobreventa técnica aunque el balance flojo y las dudas sobre IA sigan pesando. Plan: entrada US$ 10.59 · stop US$ 8.50 · objetivo US$ 15.11 Riesgo: Volatilidad alta y castigo sectorial prolongado por proyecciones débiles en inteligencia artificial. Confianza: baja",
    "radarTexto": "Confirmado: la caída de Salesforce (CRM) responde al desplome del 10 por ciento tras presentar balances y proyecciones de ingresos flojos, lo que avivó temores en Wall Street sobre el crecimiento vinculado a la inteligencia artificial. Probable: que ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-04T20:30:36.732Z",
+   "ticker": "NFLX",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 1.28,
+   "rsi14": 37.68,
+   "message_id": 599,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte crítico de 1.26 con RSI en 37 y valuaciones mínimas de una década que atraen compras. Plan: entrada US$ 1,28 · stop US$ 1,20 · objetivo US$ 1,70 Riesgo: Tendencia bajista consolidada abajo de todas las medias móviles y sin catalizador fundamental confirmado. Confianza: baja",
+   "radarTexto": "RADAR al habla. Los titulares apuntan a una caída cercana al 45 por ciento y valuaciones de la última década. Es probable que esto despierte interés de compra y recompra de acciones, aunque no hay confirmación de un rebote impulsado por catalizadores",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-04T20:30:37.208Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 10.55,
+   "rsi14": 29.52,
+   "message_id": 600,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca no comprar tras romper soporte por balances flojos y dudas sobre IA, aunque el papel está sobrevendido. Plan: entrada US$ 10.55 · stop US$ 9.50 · objetivo US$ 13.00 Riesgo: tendencia bajista acelerada y castigo de Wall Street al sector tecnológico por IA. Confianza: baja",
+   "radarTexto": "Che, RADAR al habla. Confirmado: la caída se debe a balances flojos, pronósticos débiles de ingresos y temores de Wall Street sobre el crecimiento de la inteligencia artificial. Probable: la acción parece barata tras el desplome, aunque el mercado si",
    "debatido": true
   }
  ]

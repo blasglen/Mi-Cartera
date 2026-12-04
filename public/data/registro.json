@@ -12658,6 +12658,34 @@
    ],
    "precio": 10.59,
    "resultado": {}
+  },
+  {
+   "ts": "2026-12-04T20:30:36.732Z",
+   "fecha": "2026-12-04",
+   "ticker": "NFLX",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 1.28,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-04T20:30:37.208Z",
+   "fecha": "2026-12-04",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "sombra": false,
+   "analista": "ESPERAR",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 10.55,
+   "resultado": {}
   }
  ],
  "precios": {
@@ -13302,45 +13330,45 @@
    "MSFT": 16.39
   },
   "2026-12-04": {
-   "SPY": 12.84,
-   "BBAR": 3.01,
-   "ORCL": 34.35,
-   "PANW": 9.88,
-   "MU": 155.1,
-   "NVDA": 6.1,
-   "AMD": 47.77,
-   "BMA": 5.5,
+   "SPY": 12.83,
+   "BBAR": 3,
+   "ORCL": 34.15,
+   "PANW": 9.89,
+   "MU": 154.38,
+   "NVDA": 6.07,
+   "AMD": 47.74,
+   "BMA": 5.47,
    "COST": 24.32,
-   "MA": 21.31,
+   "MA": 21.38,
    "ABNB": 12.74,
-   "MELI": 12.95,
-   "META": 27.59,
+   "MELI": 12.9,
+   "META": 27.48,
    "YPFD": 3.51,
-   "CEPU": 1.11,
-   "VIST": 17.72,
-   "GGAL": 2.88,
-   "AVGO": 8.58,
-   "QQQ": 34.64,
-   "TSM": 42.17,
+   "CEPU": 1.1,
+   "VIST": 17.69,
+   "GGAL": 2.87,
+   "AVGO": 8.51,
+   "QQQ": 34.61,
+   "TSM": 42.08,
    "AMZN": 1.86,
-   "LLY": 26.78,
-   "TSLA": 28.89,
-   "AAPL": 18.25,
-   "BABA": 9.99,
-   "NFLX": 1.29,
-   "GOOGL": 5.19,
+   "LLY": 26.85,
+   "TSLA": 28.9,
+   "AAPL": 18.24,
+   "BABA": 9.94,
+   "NFLX": 1.28,
+   "GOOGL": 5.17,
    "SNOW": 10.25,
-   "CRM": 10.59,
+   "CRM": 10.55,
    "ADBE": 5.23,
-   "UBER": 34.26,
-   "PFE": 7.6,
-   "MSFT": 15.82
+   "UBER": 34.17,
+   "PFE": 7.62,
+   "MSFT": 15.79
   }
  },
  "ultimoResumen": "2026-11-27",
  "resumen": {
-  "actualizado": "2026-12-04T20:15:42.350Z",
-  "senales": 476,
+  "actualizado": "2026-12-04T20:31:12.828Z",
+  "senales": 478,
   "porVeredicto": {
    "SEÑAL DE COMPRA": {
     "1": {
