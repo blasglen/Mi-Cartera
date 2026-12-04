@@ -26,7 +26,8 @@
   "PANW:rompe_resistencia_3m": "2026-12-04",
   "CRM:rsi_sobrevendido": "2026-12-04",
   "NFLX:en_soporte_3m": "2026-12-04",
-  "CRM:rompe_soporte_3m": "2026-12-04"
+  "CRM:rompe_soporte_3m": "2026-12-04",
+  "UBER:en_soporte_3m": "2026-12-04"
  },
  "log": [
   {
@@ -7415,6 +7416,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca no comprar tras romper soporte por balances flojos y dudas sobre IA, aunque el papel está sobrevendido. Plan: entrada US$ 10.55 · stop US$ 9.50 · objetivo US$ 13.00 Riesgo: tendencia bajista acelerada y castigo de Wall Street al sector tecnológico por IA. Confianza: baja",
    "radarTexto": "Che, RADAR al habla. Confirmado: la caída se debe a balances flojos, pronósticos débiles de ingresos y temores de Wall Street sobre el crecimiento de la inteligencia artificial. Probable: la acción parece barata tras el desplome, aunque el mercado si",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-04T21:00:42.668Z",
+   "ticker": "UBER",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 34.05,
+   "rsi14": 40.41,
+   "message_id": 601,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte de tres meses con RSI en cuarenta y uno, absorbiendo castigo injustificado por temores a robotaxis. Plan: entrada US$ 34,05 · stop US$ 32,50 · objetivo US$ 40,20 Riesgo: Volatilidad alta por tendencia bajista de corto plazo y presión de competidores en delivery. Confianza: media",
+   "radarTexto": "RADAR ALERTA UBER. Probable: castigo por temores a robotaxis pese al crecimiento y dudas tras nuevas noticias de delivery. Confirmado: la acción baja arrastrada por el bajo rendimiento frente a competidores y el mercado.",
    "debatido": true
   }
  ]
