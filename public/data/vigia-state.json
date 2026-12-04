@@ -25,7 +25,9 @@
   "CRM:en_soporte_3m": "2026-12-04",
   "ADBE:en_soporte_3m": "2026-12-04",
   "VIST:en_soporte_3m": "2026-12-04",
-  "VIST:cae_fuerte": "2026-12-04"
+  "VIST:cae_fuerte": "2026-12-04",
+  "YPFD:rsi_sobrevendido": "2026-12-04",
+  "YPFD:cae_fuerte": "2026-12-04"
  },
  "log": [
   {
@@ -7285,6 +7287,23 @@
    "message_id": 592,
    "analistaTexto": "Hoy no pude pensar: la IA gratuita no respondió (cupo agotado o error). Vuelvo en la próxima corrida.",
    "radarTexto": "RADAR al habla. Los titulares no mencionan causas específicas para la caída de Vista. Es probable que acompañe el retroceso general del Merval que motivó recompras de acciones, pero no hay nada confirmado en las noticias para este papel.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-04T15:30:27.922Z",
+   "ticker": "YPFD",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rsi_sobrevendido",
+    "cae_fuerte"
+   ],
+   "precio": 3.36,
+   "rsi14": 29.45,
+   "message_id": 593,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: RSI en sobreventa extrema y soporte crítico en 3.29, aunque el riesgo país y juicios en EE.UU. pesan sobre el papel. Plan: Mantener la posición actual; vender toda si pierde el soporte de 3.29 para limpiar Argentina. Riesgo: Alto por litigios internacionales, volatilidad local y tendencia bajista de mediano plazo. Confianza: baja",
+   "radarTexto": "RADAR REPORTA: YPFD se hunde un 7,6% a US$ 3,36, golpeada por la caída general de activos argentinos y el riesgo país arriba de 1000 puntos. Probable: pesa la sombra del fallo por daños anticompetitivos y el litigio en EE.UU., pese al impulso previo ",
    "debatido": true
   }
  ]
