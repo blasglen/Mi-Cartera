@@ -22,7 +22,8 @@
   "YPFD:cae_fuerte": "2026-12-04",
   "BBAR:en_soporte_3m": "2026-12-04",
   "BBAR:rompe_soporte_3m": "2026-12-04",
-  "MSFT:rsi_sobrevendido": "2026-12-04"
+  "MSFT:rsi_sobrevendido": "2026-12-04",
+  "PANW:rompe_resistencia_3m": "2026-12-04"
  },
  "log": [
   {
@@ -7348,6 +7349,18 @@
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema rompió soporte por ruidos de mercado, manteniendo la tendencia alcista de fondo. Plan: entrada US$ 15.80 · stop US$ 14.20 · objetivo US$ 19.60 Riesgo: Volatilidad de corto plazo y desarme institucional en tecnológicas ligadas a IA. Confianza: media",
    "radarTexto": "RADAR: Microsoft cae por temores a un invierno de IA y ventas del sector, sumado a la fuerte baja de posición del fondo de Paul Tudor Jones. Confirmado: recortes de tenencias institucionales y castigo generalizado a valores tecnológicos ligados a IA.",
    "debatido": true
+  },
+  {
+   "ts": "2026-12-04T19:30:23.315Z",
+   "ticker": "PANW",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 9.86,
+   "rsi14": 72.08,
+   "message_id": 597
   }
  ]
 }
