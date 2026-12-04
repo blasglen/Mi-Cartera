@@ -16,7 +16,6 @@
   "MSFT:rompe_soporte_3m": "2026-12-03",
   "NVDA:stop_ppc_30": "2026-12-03",
   "BABA:stop_ppc_20": "2026-12-03",
-  "BBAR:rompe_soporte_3m": "2026-12-03",
   "CRM:cruza_abajo_sma200": "2026-12-03",
   "PANW:rompe_resistencia_3m": "2026-12-03",
   "PANW:sube_fuerte": "2026-12-03",
@@ -27,7 +26,8 @@
   "VIST:en_soporte_3m": "2026-12-04",
   "VIST:cae_fuerte": "2026-12-04",
   "YPFD:rsi_sobrevendido": "2026-12-04",
-  "YPFD:cae_fuerte": "2026-12-04"
+  "YPFD:cae_fuerte": "2026-12-04",
+  "BBAR:en_soporte_3m": "2026-12-04"
  },
  "log": [
   {
@@ -7304,6 +7304,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: RSI en sobreventa extrema y soporte crítico en 3.29, aunque el riesgo país y juicios en EE.UU. pesan sobre el papel. Plan: Mantener la posición actual; vender toda si pierde el soporte de 3.29 para limpiar Argentina. Riesgo: Alto por litigios internacionales, volatilidad local y tendencia bajista de mediano plazo. Confianza: baja",
    "radarTexto": "RADAR REPORTA: YPFD se hunde un 7,6% a US$ 3,36, golpeada por la caída general de activos argentinos y el riesgo país arriba de 1000 puntos. Probable: pesa la sombra del fallo por daños anticompetitivos y el litigio en EE.UU., pese al impulso previo ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-04T17:00:32.923Z",
+   "ticker": "BBAR",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 3.03,
+   "rsi14": 28.25,
+   "message_id": 594,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Cotiza en soporte crítico de tres meses con RSI en zona de sobreventa extrema, aguantando pese al ruido político y financiero local. Plan: Mantener lo que tiene en BBAR dado que ya está muy golpeado, pero no sumar nueva posición para ir bajando la exposición a Argentina. Riesgo: Hundimiento sistémico del riesgo país que rompa los mínimos actuales y invalide el soporte técnico. Confianza: baja",
+   "radarTexto": "RADAR informando. Los titulares confirman caída general de acciones argentinas y suba del dólar en un contexto de riesgo país volátil rondando los 1000 puntos. Es probable que la baja del papel también responda a informes de brókers sobre el sector b",
    "debatido": true
   }
  ]
