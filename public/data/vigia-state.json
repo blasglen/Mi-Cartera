@@ -23,7 +23,9 @@
   "PANW:rsi_sobrecomprado": "2026-12-03",
   "LLY:en_resistencia_3m": "2026-12-04",
   "CRM:en_soporte_3m": "2026-12-04",
-  "ADBE:en_soporte_3m": "2026-12-04"
+  "ADBE:en_soporte_3m": "2026-12-04",
+  "VIST:en_soporte_3m": "2026-12-04",
+  "VIST:cae_fuerte": "2026-12-04"
  },
  "log": [
   {
@@ -7267,6 +7269,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca soporte de tres meses pese a recortes de analistas y cautela previa al balance. Plan: entrada US$ 5,39 · stop US$ 5,10 · objetivo US$ 6,00 Riesgo: tendencia bajista general y presión por bajo rendimiento frente a competidores. Confianza: media",
    "radarTexto": "RADAR. ADBE cotiza a US$ 5,39 MEP y está en soporte de 3 meses. Confirmado por titulares: recorte de precio objetivo a 280 dólares por RBC Capital y bajo rendimiento frente a competidores. Probable: cautela previa a los próximos balances.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-04T15:00:34.424Z",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m",
+    "cae_fuerte"
+   ],
+   "precio": 17.53,
+   "rsi14": 34.24,
+   "message_id": 592,
+   "analistaTexto": "Hoy no pude pensar: la IA gratuita no respondió (cupo agotado o error). Vuelvo en la próxima corrida.",
+   "radarTexto": "RADAR al habla. Los titulares no mencionan causas específicas para la caída de Vista. Es probable que acompañe el retroceso general del Merval que motivó recompras de acciones, pero no hay nada confirmado en las noticias para este papel.",
    "debatido": true
   }
  ]
