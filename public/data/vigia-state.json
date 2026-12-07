@@ -12,7 +12,6 @@
   "NVDA:stop_ppc_30": "2026-12-03",
   "BABA:stop_ppc_20": "2026-12-03",
   "PANW:rsi_sobrecomprado": "2026-12-03",
-  "NFLX:en_soporte_3m": "2026-12-04",
   "MSFT:en_soporte_3m": "2026-12-07",
   "ORCL:en_soporte_3m": "2026-12-07",
   "NVDA:en_soporte_3m": "2026-12-07",
@@ -22,7 +21,8 @@
   "AMD:cae_fuerte": "2026-12-07",
   "PANW:rompe_resistencia_3m": "2026-12-07",
   "NVDA:rompe_soporte_3m": "2026-12-07",
-  "NVDA:minimo_6m": "2026-12-07"
+  "NVDA:minimo_6m": "2026-12-07",
+  "VIST:en_soporte_3m": "2026-12-07"
  },
  "log": [
   {
@@ -7528,6 +7528,18 @@
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta tras romper soporte de tres meses y tocar mínimo de seis meses sin noticias macro que justifiquen la caída sectorial. Plan: Vender todo por regla de simplificación de cartera y recortar exposición; recompraría si consolida arriba de la media de veinte en cinco con setenta y tres. Riesgo: Continuidad de la tendencia bajista perforando mínimos históricos recientes por fuerte presión vendedora. Co",
    "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
    "debatido": true
+  },
+  {
+   "ts": "2026-12-07T15:15:26.441Z",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 17.52,
+   "rsi14": 33.98,
+   "message_id": 611
   }
  ]
 }
