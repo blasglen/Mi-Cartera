@@ -22,7 +22,8 @@
   "PANW:rompe_resistencia_3m": "2026-12-07",
   "NVDA:rompe_soporte_3m": "2026-12-07",
   "NVDA:minimo_6m": "2026-12-07",
-  "VIST:en_soporte_3m": "2026-12-07"
+  "VIST:en_soporte_3m": "2026-12-07",
+  "LLY:en_resistencia_3m": "2026-12-07"
  },
  "log": [
   {
@@ -7539,7 +7540,27 @@
    ],
    "precio": 17.52,
    "rsi14": 33.98,
-   "message_id": 611
+   "message_id": 611,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 17.2 dólares con RSI en sobreventa, y la caída responde al clima electoral local sin fundamentos operativos negativos. Plan: Mantener lo que ya tiene y vender toda la posición si pierde el soporte de 17.2 dólares para simplificar y sacar riesgo argentino. Riesgo: Volatilidad política local y profundización de la tendencia bajista general del mercado argentino. Confianza: media",
+   "radarTexto": "RADAR: VIST cotiza a US$ 17,68 MEP y cae fuerte en el mes (-19,7%) por tendencia bajista bajo medias móviles. Confirmado por titulares: No hay noticias operativas ni de la empresa que expliquen el movimiento. Probable: Las caídas se alinean con la ca",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-07T15:30:30.642Z",
+   "ticker": "LLY",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 27.01,
+   "rsi14": 59.48,
+   "message_id": 612,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sube firme por obesidad y Alzheimer pero frena justo en resistencia de 27.39 dólares. Plan: Mantener lo que ya tiene en cartera sin sumar nuevos fondos este mes. Riesgo: Volatilidad alta si el mercado general corrige o si afloja el optimismo por obesidad. Confianza: media",
+   "radarTexto": "RADAR: El rally de LLY se explica confirmado por avances récord en pérdida de peso con retatrutide y optimismo de Wall Street en obesidad y Alzheimer, y probable por rumores de un posible split de acciones y la competencia con Novo Nordisk.",
+   "debatido": true
   }
  ]
 }
