@@ -29,7 +29,8 @@
   "CRM:en_soporte_3m": "2026-12-07",
   "ORCL:rompe_soporte_3m": "2026-12-07",
   "ORCL:rsi_sobrevendido": "2026-12-07",
-  "ORCL:cae_fuerte": "2026-12-07"
+  "ORCL:cae_fuerte": "2026-12-07",
+  "CRM:rsi_sobrevendido": "2026-12-07"
  },
  "log": [
   {
@@ -7648,6 +7649,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: El desplome diario rompe el soporte técnico y los fundamentals sufren por demandas de IA y ruido político. Plan: entrada US$ 28.00 · stop US$ 25.00 · objetivo US$ 45.00 Riesgo: Alta volatilidad y posible profundización de la corrección estructural en el corto plazo. Confianza: baja",
    "radarTexto": "RADAR al habla. Los titulares confirman demandas por bombear acciones con IA y recortes de precio objetivo por reset de valuación. Es probable que pesen dudas sobre altas ambiciones de IA con un problema financiero de 120 mil millones y ruido polític",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-07T19:34:09.970Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "rsi_sobrevendido"
+   ],
+   "precio": 10.53,
+   "rsi14": 29.42,
+   "message_id": 619,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA da compra por RSI sobrevendido tras el castigo por guía floja, aunque la tendencia es bajista. Plan: entrada US$ 10.53 · stop US$ 9.50 · objetivo US$ 15.11 Riesgo: Alta volatilidad por dudas en la tesis de Agentforce y soporte clave testeado. Confianza: baja",
+   "radarTexto": "RADAR: CRM se hunde un 11% post cierre por una guía floja para el cuarto trimestre a pesar de un trimestre récord. Es probable que esto, sumado a la falta de reportes sobre ingresos de Agentforce y dudas en su tesis de inversión, explique el desplome",
    "debatido": true
   }
  ]
