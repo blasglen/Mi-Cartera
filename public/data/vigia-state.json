@@ -7589,7 +7589,11 @@
    ],
    "precio": 5.25,
    "rsi14": 39.01,
-   "message_id": 615
+   "message_id": 615,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel cotiza en soporte de tres meses con el RSI en zona de compresión, mientras el mercado exagera el riesgo de la inteligencia artificial ignorando sus fundamentos. Plan: entrada US$ 5,27 · stop US$ 5,00 · objetivo US$ 6,50 Riesgo: Volatilidad elevada de corto plazo por próximos balances y persistencia del castigo al sector tecnológico. Confianza: media",
+   "radarTexto": "ADBE a US$ 5,27 MEP (+0,5% hoy, -31,3% anual). Confirmado: derrumbe de mercado por miedos a la inteligencia artificial, recompras de acciones por 25 mil millones y expectativa de gran volatilidad por próximos balances. Probable: sobrevaloración de ri",
+   "debatido": true
   }
  ]
 }
