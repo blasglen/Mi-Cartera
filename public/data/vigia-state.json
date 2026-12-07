@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-07",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -12,9 +12,7 @@
   "NVDA:stop_ppc_30": "2026-12-03",
   "BABA:stop_ppc_20": "2026-12-03",
   "PANW:rsi_sobrecomprado": "2026-12-03",
-  "LLY:en_resistencia_3m": "2026-12-04",
   "NFLX:en_soporte_3m": "2026-12-04",
-  "UBER:en_soporte_3m": "2026-12-04",
   "MSFT:en_soporte_3m": "2026-12-07",
   "ORCL:en_soporte_3m": "2026-12-07",
   "NVDA:en_soporte_3m": "2026-12-07",
@@ -22,7 +20,9 @@
   "NVDA:cae_fuerte": "2026-12-07",
   "AMD:cruza_abajo_sma200": "2026-12-07",
   "AMD:cae_fuerte": "2026-12-07",
-  "PANW:rompe_resistencia_3m": "2026-12-07"
+  "PANW:rompe_resistencia_3m": "2026-12-07",
+  "NVDA:rompe_soporte_3m": "2026-12-07",
+  "NVDA:minimo_6m": "2026-12-07"
  },
  "log": [
   {
@@ -7510,6 +7510,23 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió resistencia a 10.05 con balance sólido y suba de objetivos, pero el RSI en 73.24 exige cautela. Plan: No tiene posición, no entra ahora; espera un recorte al soporte de 8.50 para sumar con los 152.25 dólares libres. Riesgo: Sobrecompra técnica extrema de corto plazo que puede gatillar toma de ganancias en el Nasdaq. Confianza: media",
    "radarTexto": "RADAR informando. Confirmado: sube porque superó expectativas de Wall Street, Wedbush subió el precio objetivo a 525 dólares y hay alertas de encriptación que ponen el foco en ciberseguridad marcando máximos. Probable: inversores buscan refugio frent",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-07T14:45:33.626Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m",
+    "minimo_6m"
+   ],
+   "precio": 5.7,
+   "rsi14": 27.32,
+   "message_id": 609,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta tras romper soporte de tres meses y tocar mínimo de seis meses sin noticias macro que justifiquen la caída sectorial. Plan: Vender todo por regla de simplificación de cartera y recortar exposición; recompraría si consolida arriba de la media de veinte en cinco con setenta y tres. Riesgo: Continuidad de la tendencia bajista perforando mínimos históricos recientes por fuerte presión vendedora. Co",
+   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
    "debatido": true
   }
  ]
