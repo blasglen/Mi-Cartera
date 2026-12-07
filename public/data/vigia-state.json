@@ -26,7 +26,10 @@
   "UBER:en_soporte_3m": "2026-12-07",
   "ADBE:en_soporte_3m": "2026-12-07",
   "SPY:cruza_abajo_sma200": "2026-12-07",
-  "CRM:en_soporte_3m": "2026-12-07"
+  "CRM:en_soporte_3m": "2026-12-07",
+  "ORCL:rompe_soporte_3m": "2026-12-07",
+  "ORCL:rsi_sobrevendido": "2026-12-07",
+  "ORCL:cae_fuerte": "2026-12-07"
  },
  "log": [
   {
@@ -7627,6 +7630,24 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía marca soporte en 10.53 y el RSI está en 32, absorbiendo el golpe del 11 por ciento por la débil guía del Q4. Plan: entrada US$ 10.71 · stop US$ 10.00 · objetivo US$ 15.11 Riesgo: Volatilidad alta por cambio de confianza y falta de métricas claras de Agentforce. Confianza: baja",
    "radarTexto": "RADAR: Salesforce se hundió 11% post mercado por una guía débil para el Q4 que opacó sus resultados, según confirmaron los titulares. Como probable, se discute el impacto en la tesis de inversión tras dejar de reportar ingresos de Agentforce y un pos",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-07T17:30:29.299Z",
+   "ticker": "ORCL",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "rompe_soporte_3m",
+    "rsi_sobrevendido",
+    "cae_fuerte"
+   ],
+   "precio": 32.62,
+   "rsi14": 29.86,
+   "message_id": 618,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: El desplome diario rompe el soporte técnico y los fundamentals sufren por demandas de IA y ruido político. Plan: entrada US$ 28.00 · stop US$ 25.00 · objetivo US$ 45.00 Riesgo: Alta volatilidad y posible profundización de la corrección estructural en el corto plazo. Confianza: baja",
+   "radarTexto": "RADAR al habla. Los titulares confirman demandas por bombear acciones con IA y recortes de precio objetivo por reset de valuación. Es probable que pesen dudas sobre altas ambiciones de IA con un problema financiero de 120 mil millones y ruido polític",
    "debatido": true
   }
  ]
