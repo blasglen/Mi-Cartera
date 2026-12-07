@@ -30,7 +30,8 @@
   "ORCL:rompe_soporte_3m": "2026-12-07",
   "ORCL:rsi_sobrevendido": "2026-12-07",
   "ORCL:cae_fuerte": "2026-12-07",
-  "CRM:rsi_sobrevendido": "2026-12-07"
+  "CRM:rsi_sobrevendido": "2026-12-07",
+  "SPY:en_soporte_3m": "2026-12-07"
  },
  "log": [
   {
@@ -7665,6 +7666,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA da compra por RSI sobrevendido tras el castigo por guía floja, aunque la tendencia es bajista. Plan: entrada US$ 10.53 · stop US$ 9.50 · objetivo US$ 15.11 Riesgo: Alta volatilidad por dudas en la tesis de Agentforce y soporte clave testeado. Confianza: baja",
    "radarTexto": "RADAR: CRM se hunde un 11% post cierre por una guía floja para el cuarto trimestre a pesar de un trimestre récord. Es probable que esto, sumado a la falta de reportes sobre ingresos de Agentforce y dudas en su tesis de inversión, explique el desplome",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-07T20:30:24.720Z",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 12.63,
+   "rsi14": 40.13,
+   "message_id": 620,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El precio tocó el soporte trimestral de 12.39 en un contexto de caída por miedos a la IA y tasas, activando el plan de acumulación a largo plazo. Plan: entrada US$ 12.63 · stop US$ 12.00 · objetivo US$ 13.72 Riesgo: Alta volatilidad tecnológica de corto plazo y presión bajista general en Wall Street previa a la Fed. Confianza: media",
+   "radarTexto": "RADAR informando. Lo confirmado según titulares: Wall Street baja por temores al crecimiento de la inteligencia artificial, caída de Tesla y tensiones previas a la reunión de la Fed, con futuros mixtos tras el pedido de Trump de un recorte gigante de",
    "debatido": true
   }
  ]
