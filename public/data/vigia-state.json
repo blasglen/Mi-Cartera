@@ -32,7 +32,8 @@
   "ORCL:cae_fuerte": "2026-12-07",
   "CRM:rsi_sobrevendido": "2026-12-07",
   "SPY:en_soporte_3m": "2026-12-07",
-  "BBAR:en_soporte_3m": "2026-12-07"
+  "BBAR:en_soporte_3m": "2026-12-07",
+  "NFLX:en_soporte_3m": "2026-12-07"
  },
  "log": [
   {
@@ -7699,6 +7700,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 2,92 y RSI en 30 por castigo a riesgo país, sin invalidar técnicos que fuercen venta inmediata. Plan: Mantener lo que tiene y vender entero si perfora 2,90, cumpliendo la regla de simplificar si no rinde. Riesgo: Volatilidad política local y escalada del riesgo país que rompa el piso técnico. Confianza: baja",
    "radarTexto": "RADAR reporta: BBAR cotiza a US$ 2,97, cayendo 1,5% hoy y 24% mensual, tocando soporte de 3 meses. Confirmado por titulares: baja de acciones argentinas en Wall Street y suba del riesgo país (superando los 930 puntos). Probable: clima electoral y con",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-07T21:00:29.987Z",
+   "ticker": "NFLX",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 1.28,
+   "rsi14": 38.5,
+   "message_id": 622,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte de tres meses con rebote diario y liderazgo indiscutido en streaming según UBS. Plan: entrada US$ 1,28 · stop US$ 1,20 · objetivo US$ 1,60 Riesgo: Tendencia general bajista de fondo y sin historial previo para este patrón de soporte exacto. Confianza: baja",
+   "radarTexto": "RADAR reporta: Suba diaria del 0,6% por rebote tras fuerte caída anual y optimismo por nominaciones a premios, según titulares. Confirmado: Sarandos habló en conferencia de UBS y Netflix lidera en streaming con nominaciones. Probable: inversores eval",
    "debatido": true
   }
  ]
