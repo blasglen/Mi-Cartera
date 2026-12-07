@@ -24,7 +24,9 @@
   "VIST:en_soporte_3m": "2026-12-07",
   "LLY:en_resistencia_3m": "2026-12-07",
   "UBER:en_soporte_3m": "2026-12-07",
-  "ADBE:en_soporte_3m": "2026-12-07"
+  "ADBE:en_soporte_3m": "2026-12-07",
+  "SPY:cruza_abajo_sma200": "2026-12-07",
+  "CRM:en_soporte_3m": "2026-12-07"
  },
  "log": [
   {
@@ -7593,6 +7595,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel cotiza en soporte de tres meses con el RSI en zona de compresión, mientras el mercado exagera el riesgo de la inteligencia artificial ignorando sus fundamentos. Plan: entrada US$ 5,27 · stop US$ 5,00 · objetivo US$ 6,50 Riesgo: Volatilidad elevada de corto plazo por próximos balances y persistencia del castigo al sector tecnológico. Confianza: media",
    "radarTexto": "ADBE a US$ 5,27 MEP (+0,5% hoy, -31,3% anual). Confirmado: derrumbe de mercado por miedos a la inteligencia artificial, recompras de acciones por 25 mil millones y expectativa de gran volatilidad por próximos balances. Probable: sobrevaloración de ri",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-07T16:30:25.336Z",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "cruza_abajo_sma200"
+   ],
+   "precio": 12.72,
+   "rsi14": 41.95,
+   "message_id": 616,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca cruce bajista de la media de 200 y el mercado corrige por ruidos sobre la Reserva Federal y tecnológicas. Plan: Vender posiciones chicas argentinas menores al 1% y pausar compras hasta ver rebote; reingresar si cae 25% desde máximos. Riesgo: Profundización de la corrección en tecnología y mayor presión bajista en el corto plazo. Confianza: media",
+   "radarTexto": "RADAR ALERTA. Lo confirmado según titulares: caída de tecnológicas e Inteligencia Artificial y futuros mixtos a la espera de la Reserva Federal. Lo probable: impacto por dichos de Trump pidiendo un recorte gigante de tasas.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-07T16:30:25.796Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 10.71,
+   "rsi14": 32.86,
+   "message_id": 617,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía marca soporte en 10.53 y el RSI está en 32, absorbiendo el golpe del 11 por ciento por la débil guía del Q4. Plan: entrada US$ 10.71 · stop US$ 10.00 · objetivo US$ 15.11 Riesgo: Volatilidad alta por cambio de confianza y falta de métricas claras de Agentforce. Confianza: baja",
+   "radarTexto": "RADAR: Salesforce se hundió 11% post mercado por una guía débil para el Q4 que opacó sus resultados, según confirmaron los titulares. Como probable, se discute el impacto en la tesis de inversión tras dejar de reportar ingresos de Agentforce y un pos",
    "debatido": true
   }
  ]
