@@ -23,7 +23,8 @@
   "NVDA:minimo_6m": "2026-12-07",
   "VIST:en_soporte_3m": "2026-12-07",
   "LLY:en_resistencia_3m": "2026-12-07",
-  "UBER:en_soporte_3m": "2026-12-07"
+  "UBER:en_soporte_3m": "2026-12-07",
+  "ADBE:en_soporte_3m": "2026-12-07"
  },
  "log": [
   {
@@ -7577,6 +7578,18 @@
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza testeando el soporte trimestral clave en tendencia bajista, ideal para sumar crecimiento tecnológico de largo plazo. Plan: entrada US$ 34.09 · stop US$ 32.50 · objetivo US$ 40.20 Riesgo: Volatilidad alta y presión vendedora por múltiplos y temor a competencia de Waymo. Confianza: media",
    "radarTexto": "RADAR reporta: UBER a 34,09 dólares MEP (+0,3% hoy, -26,6% anual). Tendencia bajista por debajo de medias, testeando zona de soporte clave. Probable: los vendedores mantienen la presión y la caída anual supera el 20% en un contexto de análisis sobre ",
    "debatido": true
+  },
+  {
+   "ts": "2026-12-07T16:00:34.578Z",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 5.25,
+   "rsi14": 39.01,
+   "message_id": 615
   }
  ]
 }
