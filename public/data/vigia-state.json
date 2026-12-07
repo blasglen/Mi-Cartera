@@ -11,7 +11,6 @@
   "YPFD:stop_ppc_30": "2026-12-02",
   "NVDA:stop_ppc_30": "2026-12-03",
   "BABA:stop_ppc_20": "2026-12-03",
-  "PANW:rsi_sobrecomprado": "2026-12-03",
   "MSFT:en_soporte_3m": "2026-12-07",
   "ORCL:en_soporte_3m": "2026-12-07",
   "NVDA:en_soporte_3m": "2026-12-07",
@@ -23,7 +22,8 @@
   "NVDA:rompe_soporte_3m": "2026-12-07",
   "NVDA:minimo_6m": "2026-12-07",
   "VIST:en_soporte_3m": "2026-12-07",
-  "LLY:en_resistencia_3m": "2026-12-07"
+  "LLY:en_resistencia_3m": "2026-12-07",
+  "UBER:en_soporte_3m": "2026-12-07"
  },
  "log": [
   {
@@ -7560,6 +7560,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Sube firme por obesidad y Alzheimer pero frena justo en resistencia de 27.39 dólares. Plan: Mantener lo que ya tiene en cartera sin sumar nuevos fondos este mes. Riesgo: Volatilidad alta si el mercado general corrige o si afloja el optimismo por obesidad. Confianza: media",
    "radarTexto": "RADAR: El rally de LLY se explica confirmado por avances récord en pérdida de peso con retatrutide y optimismo de Wall Street en obesidad y Alzheimer, y probable por rumores de un posible split de acciones y la competencia con Novo Nordisk.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-07T15:45:25.885Z",
+   "ticker": "UBER",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 34.09,
+   "rsi14": 40.91,
+   "message_id": 614,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza testeando el soporte trimestral clave en tendencia bajista, ideal para sumar crecimiento tecnológico de largo plazo. Plan: entrada US$ 34.09 · stop US$ 32.50 · objetivo US$ 40.20 Riesgo: Volatilidad alta y presión vendedora por múltiplos y temor a competencia de Waymo. Confianza: media",
+   "radarTexto": "RADAR reporta: UBER a 34,09 dólares MEP (+0,3% hoy, -26,6% anual). Tendencia bajista por debajo de medias, testeando zona de soporte clave. Probable: los vendedores mantienen la presión y la caída anual supera el 20% en un contexto de análisis sobre ",
    "debatido": true
   }
  ]
