@@ -13,13 +13,16 @@
   "BABA:stop_ppc_20": "2026-12-03",
   "PANW:rsi_sobrecomprado": "2026-12-03",
   "LLY:en_resistencia_3m": "2026-12-04",
-  "CRM:en_soporte_3m": "2026-12-04",
-  "ADBE:en_soporte_3m": "2026-12-04",
-  "CRM:rsi_sobrevendido": "2026-12-04",
   "NFLX:en_soporte_3m": "2026-12-04",
   "UBER:en_soporte_3m": "2026-12-04",
   "MSFT:en_soporte_3m": "2026-12-07",
-  "ORCL:en_soporte_3m": "2026-12-07"
+  "ORCL:en_soporte_3m": "2026-12-07",
+  "NVDA:en_soporte_3m": "2026-12-07",
+  "NVDA:rsi_sobrevendido": "2026-12-07",
+  "NVDA:cae_fuerte": "2026-12-07",
+  "AMD:cruza_abajo_sma200": "2026-12-07",
+  "AMD:cae_fuerte": "2026-12-07",
+  "PANW:rompe_resistencia_3m": "2026-12-07"
  },
  "log": [
   {
@@ -7456,6 +7459,57 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía marca compra en soporte técnico de 34.26 USD, aunque Radar advierte sobre sobreendeudamiento por infraestructura de IA y castigo de analistas. Plan: entrada US$ 34,32 · stop US$ 32,50 · objetivo US$ 42,00 Riesgo: Alta volatilidad y riesgo de ruptura bajista por temores de deuda y posible cruce de la muerte técnico. Confianza: baja",
    "radarTexto": "RADAR: Oracle cae hacia su peor año desde 2001 por temores de deuda y sobreendeudamiento para infraestructura de IA, confirmado por la baja de precio objetivo de Cantor Fitzgerald. Es probable que el desplome arrastre la apuesta trimestral de David T",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-07T14:00:40.402Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m",
+    "rsi_sobrevendido",
+    "cae_fuerte"
+   ],
+   "precio": 5.79,
+   "rsi14": 27.95,
+   "message_id": 604,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte crítico de 5,78 y RSI sobrevendido en 27,9 por ruido regulatorio del DOJ y Citi que castiga injustificadamente al líder en IA. Plan: entrada US$ 5,79 · stop US$ 5,10 · objetivo US$ 8,50 Riesgo: Investigación del DOJ y trabas geopolíticas a los chips que extiendan la corrección antes del balance del 17 de diciembre. Confianza: baja",
+   "radarTexto": "RADAR reporta. NVDA se hunde un 5,2 por ciento hoy y toca mínimos de 6 meses a 5,79 dólares MEP. Confirmado por titulares: caídas por investigación del DOJ sobre Alice Huang, recortes de precio objetivo de Citi por trabas a chips de IA y gobernanza, ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-07T14:00:40.704Z",
+   "ticker": "AMD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "cruza_abajo_sma200",
+    "cae_fuerte"
+   ],
+   "precio": 44.9,
+   "rsi14": 42.36,
+   "message_id": 606,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió la media de 200 y cotiza a 44,90 dólares por dudas reales en la demanda de IA tras fallar un cliente clave. Plan: Vender toda la posición en AMD hoy mismo para limpiar cartera y reasignar el flujo mensual. Riesgo: Volatilidad extrema en semiconductores y pérdida temporal de la tesis estructural en IA. Confianza: alta",
+   "radarTexto": "RADAR reportando. AMD cayó 5,8% hoy a US$ 44,90 MEP, rompiendo la SMA200 y quedando bajista. Confirmado por titulares: caída liderando pérdidas en centros de datos por dudas en la demanda de IA tras un fallo del 20% de un cliente mayor. Probable: aju",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-07T14:00:41.001Z",
+   "ticker": "PANW",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 10.05,
+   "rsi14": 73.24,
+   "message_id": 607,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió resistencia a 10.05 con balance sólido y suba de objetivos, pero el RSI en 73.24 exige cautela. Plan: No tiene posición, no entra ahora; espera un recorte al soporte de 8.50 para sumar con los 152.25 dólares libres. Riesgo: Sobrecompra técnica extrema de corto plazo que puede gatillar toma de ganancias en el Nasdaq. Confianza: media",
+   "radarTexto": "RADAR informando. Confirmado: sube porque superó expectativas de Wall Street, Wedbush subió el precio objetivo a 525 dólares y hay alertas de encriptación que ponen el foco en ciberseguridad marcando máximos. Probable: inversores buscan refugio frent",
    "debatido": true
   }
  ]
