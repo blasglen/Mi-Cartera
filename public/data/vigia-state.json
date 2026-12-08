@@ -14,19 +14,15 @@
   "MSFT:en_soporte_3m": "2026-12-07",
   "NVDA:en_soporte_3m": "2026-12-07",
   "NVDA:rsi_sobrevendido": "2026-12-07",
-  "NVDA:cae_fuerte": "2026-12-07",
-  "AMD:cruza_abajo_sma200": "2026-12-07",
-  "AMD:cae_fuerte": "2026-12-07",
   "NVDA:minimo_6m": "2026-12-07",
   "VIST:en_soporte_3m": "2026-12-07",
   "UBER:en_soporte_3m": "2026-12-07",
   "ADBE:en_soporte_3m": "2026-12-07",
-  "SPY:cruza_abajo_sma200": "2026-12-07",
   "CRM:en_soporte_3m": "2026-12-07",
-  "ORCL:rompe_soporte_3m": "2026-12-07",
   "CRM:rsi_sobrevendido": "2026-12-07",
   "SPY:en_soporte_3m": "2026-12-07",
-  "NFLX:en_soporte_3m": "2026-12-07"
+  "NFLX:en_soporte_3m": "2026-12-07",
+  "ORCL:en_soporte_3m": "2026-12-08"
  },
  "log": [
   {
@@ -7709,6 +7705,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte de tres meses con rebote diario y liderazgo indiscutido en streaming según UBS. Plan: entrada US$ 1,28 · stop US$ 1,20 · objetivo US$ 1,60 Riesgo: Tendencia general bajista de fondo y sin historial previo para este patrón de soporte exacto. Confianza: baja",
    "radarTexto": "RADAR reporta: Suba diaria del 0,6% por rebote tras fuerte caída anual y optimismo por nominaciones a premios, según titulares. Confirmado: Sarandos habló en conferencia de UBS y Netflix lidera en streaming con nominaciones. Probable: inversores eval",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-08T21:30:24.309Z",
+   "ticker": "ORCL",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 33.13,
+   "rsi14": 30.65,
+   "message_id": 625,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte crítico de 33.2 con RSI en sobreventa de 30.65, absorbiendo las demandas a Ellison y dudas sobre OpenAI. Plan: entrada US$ 33.13 · stop US$ 30.00 · objetivo US$ 43.61 Riesgo: Volatilidad extrema por tendencia bajista profunda y ruido regulatorio sobre IA. Confianza: baja",
+   "radarTexto": "RADAR: La baja y el desplome de Oracle se explican por recortes de precios objetivo, demandas a Larry Ellison y dudas sobre la desaceleración de OpenAI (confirmado), mientras que analistas debaten si es nueva zona de compra o si seguirá cayendo (prob",
    "debatido": true
   }
  ]
