@@ -1,98 +1,101 @@
 {
   "prices": {
     "A3": 2610,
-    "AGRO": 23.15,
-    "ALUA": 830,
+    "AGRO": 23.1,
+    "ALUA": 826.5,
     "ALUAD": 0.504,
     "AUSO": 2475,
-    "BBAR": 5000,
+    "BBAR": 4982.5,
     "BBARD": 2.98,
     "BHIP": 199.5,
-    "BMA": 8970,
+    "BMA": 8995,
     "BMA.D": 5.51,
-    "BOLT": 67.8,
-    "BPAT": 1440,
-    "BYMA": 221.75,
+    "BOLT": 68.2,
+    "BPAT": 1465,
+    "BYMA": 221,
     "BYMAD": 0.133,
     "CADO": 535,
     "CAPX": 2735,
     "CARC": 17.25,
     "CECO2": 394.5,
     "CELU": 140.5,
-    "CEPU": 1813,
+    "CEPU": 1808,
     "CEPUD": 1.095,
     "CGPA2": 1370,
-    "COME": 36.99,
+    "COME": 36.98,
     "COMED": 0.023,
-    "CRES": 1455,
+    "CRES": 1452,
     "CRESD": 0.911,
     "CTIO": 1925,
     "CVH": 8460,
     "CVHD": 5.26,
     "DGCU2": 1375,
     "DOME": 61,
-    "ECOG": 2294,
+    "ECOG": 2267,
     "ECOGD": 1.39,
-    "EDN": 1088,
+    "EDN": 1080,
     "EDND": 0.656,
     "EDSH": 15500,
     "FERR": 16.25,
     "FIPL": 123,
-    "GAMI": 353,
+    "GAMI": 354,
+    "GARO": 469,
     "GBAN": 1310,
     "GCDI": 9.8,
     "GCLA": 1995,
-    "GGAL": 4670,
-    "GGALD": 2.82,
+    "GGAL": 4677.5,
+    "GGALD": 2.825,
     "GRIM": 1855,
     "HARG": 1105,
     "HAVA": 3440,
-    "HSAT": 126,
+    "HSAT": 123,
     "IEB": 1750,
+    "INAG": 3950,
     "INTR": 257,
     "INVJ": 335,
-    "IRSA": 1955,
+    "IRSA": 1945,
     "IRSAD": 1.2,
     "LEDE": 595,
-    "LOMA": 3320,
-    "LOMAD": 2.04,
+    "LOMA": 3337.5,
+    "LOMAD": 2.035,
     "LONG": 16.7,
-    "METR": 1938,
-    "METRD": 1.14,
-    "MIRG": 1745,
+    "METR": 1935,
+    "METRD": 1.145,
+    "MIRG": 1730,
     "MOLA": 19200,
     "MOLI": 2025,
-    "MORI": 19.35,
+    "MORI": 19.2,
     "OEST": 649,
-    "PAMP": 4235,
-    "PAMPD": 2.545,
+    "PAMP": 4237.5,
+    "PAMPD": 2.55,
     "PATA": 960,
     "POLL": 313.5,
     "RAGH": 1790,
     "REGE": 6880,
     "REIT": 1040,
+    "REITC": 0.61,
     "REITD": 0.64,
     "RICH": 1460,
     "RIGO": 416,
     "ROSE": 133,
     "SAMI": 308,
-    "SEMI": 11.2,
-    "SUPV": 1700,
+    "SEMI": 11.15,
+    "SUPV": 1696,
     "SUPVD": 1.02,
-    "TECO2": 3570,
+    "TECO2": 3525,
     "TECOD": 2.16,
     "TGN4D": 1.635,
-    "TGNO4": 2697.5,
+    "TGNO4": 2675,
     "TGSU2": 7195,
     "TGSUD": 4.36,
-    "TRAN": 2790,
-    "TRAND": 1.7,
+    "TRAN": 2822.5,
+    "TRAND": 1.64,
     "TXAR": 696,
     "TXARD": 0.422,
     "VALO": 518,
     "VALOD": 0.319,
-    "YPFD": 5675,
-    "YPFDD": 3.45,
+    "YPFD": 5685,
+    "YPFDD": 3.445,
     "AE38": 110500,
     "AE38C": 63.4,
     "AE38D": 66.72,
@@ -127,11 +130,10 @@
     "BAM27": 53,
     "BAO27": 95.8,
     "BB37D": 109070,
-    "BB7DC": 60.75,
     "BB7DD": 66,
+    "BC33C": 97.5,
     "BC33D": 104.8,
     "BC37D": 101600,
-    "BC7DC": 62.37,
     "BC7DD": 60.45,
     "BDC28": 99.5,
     "BDC33": 174300,
@@ -155,12 +157,14 @@
     "BPOC7": 174690,
     "BPOD7": 174260,
     "CARP": 52600,
+    "CO2D7": 102,
     "CO32": 172000,
     "CO32C": 100,
     "CO32D": 104,
     "CO35": 151890,
     "CO35C": 87,
     "CO35D": 91.7,
+    "COD7": 187.3,
     "CUAP": 39460,
     "CUAPD": 23.59,
     "DICP": 49400,
@@ -169,7 +173,6 @@
     "DIP0": 49000,
     "EF25D": 37.2,
     "EM33C": 92,
-    "EM33D": 101.5,
     "ERF25": 63500,
     "ERM33": 155000,
     "GD29": 87900,
@@ -188,6 +191,7 @@
     "GD41C": 60.28,
     "GD41D": 63.76,
     "GD46": 102800,
+    "GD46C": 58,
     "GD46D": 61.25,
     "LK01Q": 160500,
     "LK1QD": 97.99,
@@ -200,13 +204,13 @@
     "PAP0": 32750,
     "PARP": 32510,
     "PARPD": 19.7,
-    "PAY0D": 71.5,
     "PBA27": 105.8,
     "PBA28": 114.6,
     "PBM27": 105.2,
     "PM29C": 37.1,
     "PM29D": 38.299,
     "PMA28": 117,
+    "PMD26": 105.5,
     "PMM29": 64000,
     "PR17": 578.5,
     "PUA36": 175540,
@@ -218,7 +222,6 @@
     "SFD34": 159070,
     "SFD4C": 91.51,
     "SFD4D": 100,
-    "SFN27": 82.4,
     "SJO35": 156170,
     "SJO5C": 88.6,
     "SJO5D": 94,
@@ -252,7 +255,6 @@
     "TX31": 1447.5,
     "TX31D": 0.878,
     "TXA7D": 0.081,
-    "TXD6C": 0.193,
     "TXD6D": 0.193,
     "TXD7D": 0.179,
     "TXD8D": 0.059,
@@ -291,25 +293,25 @@
     "TZXS7": 115.3,
     "TZXS8": 99.29,
     "TZXY7": 130.6,
-    "AAL": 10260,
+    "AAL": 10240,
     "AALC": 6.01,
     "AALD": 6.16,
-    "AAP": 5450,
+    "AAP": 5490,
     "AAPD": 3.355,
-    "AAPL": 30380,
-    "AAPLC": 17.55,
+    "AAPL": 30460,
+    "AAPLC": 17.46,
     "AAPLD": 18.38,
     "ABBV": 50525,
     "ABBVC": 29.63,
-    "ABBVD": 30.49,
+    "ABBVD": 30.5,
     "ABEV": 14770,
     "ABEV3": 4992.5,
-    "ABEVC": 8.26,
     "ABEVD": 8.72,
-    "ABNB": 21490,
+    "ABNB": 21440,
     "ABNBC": 11.5,
     "ABNBD": 12.83,
-    "ABT": 46580,
+    "ABT": 46500,
+    "ABTC": 25.78,
     "ABTD": 27.47,
     "ACN": 5785,
     "ACNC": 3.12,
@@ -317,100 +319,97 @@
     "ACWI": 10080,
     "ACWIC": 5.95,
     "ACWID": 6.16,
-    "ADBE": 8510,
+    "ADBE": 8545,
     "ADBEC": 4.965,
     "ADBED": 5.2,
-    "ADGO": 13920,
-    "ADGOD": 8.44,
-    "ADI": 39380,
+    "ADGO": 13940,
+    "ADGOC": 8.21,
+    "ADGOD": 8.45,
+    "ADI": 39480,
     "ADID": 25.32,
     "ADP": 93125,
     "ADPD": 57.7,
-    "ADS": 3980,
     "AEG": 15100,
-    "AEM": 52200,
+    "AEM": 52225,
     "AEMD": 31.5,
-    "AI": 2081,
+    "AI": 2098,
     "AIC": 2.6,
     "AID": 1.28,
     "AIG": 27700,
-    "AIGC": 15.15,
     "AIGD": 17.5,
     "AKO.B": 49380,
-    "AKOBD": 31,
-    "ALAB": 7450,
-    "ALAD": 4.72,
+    "ALAB": 7410,
+    "ALAC": 4.665,
+    "ALAD": 4.705,
     "AMAT": 108800,
     "AMATC": 69,
     "AMATD": 65.5,
-    "AMD": 74800,
+    "AMD": 74675,
     "AMDC": 45.86,
     "AMDD": 45.13,
     "AMGN": 27980,
-    "AMGNC": 13.82,
     "AMGND": 17,
     "AMX": 43700,
     "AMXD": 25.86,
-    "AMZN": 3082.5,
+    "AMZN": 3085,
     "AMZNC": 1.785,
     "AMZND": 1.85,
     "ANET": 11500,
     "ANETC": 7.19,
-    "ANETD": 7,
-    "ANF": 316350,
+    "ANETD": 6.91,
+    "ANF": 316900,
     "ANFD": 196.25,
-    "ANT": 13420,
+    "ANT": 13340,
     "ANTC": 7.88,
     "ANTD": 8.14,
     "ARCO": 23740,
     "ARCOC": 14.07,
     "ARCOD": 14.68,
-    "ARKK": 12250,
+    "ARKK": 12240,
     "ARKKC": 7.11,
     "ARKKD": 7.45,
-    "ARM": 9915,
+    "ARM": 9935,
     "ARMD": 6.06,
-    "ASML": 15400,
+    "ASML": 15850,
     "ASMLC": 9.15,
     "ASMLD": 9.7,
     "ASR": 22960,
-    "ASTS": 3137.5,
-    "ASTSC": 1.745,
+    "ASTS": 3167.5,
+    "ASTSC": 1.7,
     "ASTSD": 1.925,
-    "AVGO": 13910,
+    "AVGO": 13860,
     "AVGOC": 8.22,
     "AVGOD": 8.43,
     "AVY": 18150,
     "AVYD": 10.99,
-    "AXP": 36060,
+    "AXP": 36040,
     "AXPC": 20.7,
     "AXPD": 21.8,
     "AZN": 82625,
-    "AZNC": 42.88,
     "AZND": 50.5,
-    "B": 31500,
+    "B": 31820,
     "B.C": 19.11,
     "B.D": 19.18,
-    "BA": 11940,
-    "BA.C": 20330,
+    "BA": 11920,
+    "BA.C": 20370,
     "BA.CC": 11.67,
     "BA.CD": 12.33,
-    "BABA": 16000,
+    "BABA": 16630,
     "BABAC": 9.67,
-    "BABAD": 10.17,
+    "BABAD": 10.21,
     "BAC": 7.26,
     "BAD": 7.58,
-    "BAK": 620,
+    "BAK": 602,
     "BAKD": 0.382,
     "BAYN": 36000,
-    "BB": 5920,
+    "BB": 5930,
     "BB.D": 3.845,
     "BBAS3": 2490,
     "BBAX": 8135,
     "BBAXD": 5.02,
     "BBCA": 8890,
     "BBCAD": 5.39,
-    "BBD": 4300,
+    "BBD": 4295,
     "BBDC": 2.45,
     "BBDC3": 4175,
     "BBDCD": 2.6,
@@ -420,38 +419,34 @@
     "BCS": 37620,
     "BHP": 66500,
     "BHPD": 40.47,
-    "BIDU": 10000,
-    "BIDUC": 7.21,
+    "BIDU": 10100,
     "BIDUD": 6.27,
-    "BIIB": 39600,
+    "BIIB": 39640,
     "BIIBD": 24.78,
-    "BIOX": 329.5,
-    "BIOXC": 0.238,
+    "BIOX": 327.5,
     "BIOXD": 0.2,
     "BKNG": 374.75,
     "BKNGC": 0.217,
     "BKNGD": 0.226,
     "BKR": 12000,
-    "BKRC": 7.9,
     "BKRD": 7.77,
-    "BMNR": 2595,
+    "BMNR": 2607.5,
     "BMNRC": 1.9,
-    "BMNRD": 1.59,
+    "BMNRD": 1.595,
     "BMY": 37580,
     "BMYD": 22.67,
-    "BNG": 31240,
+    "BNG": 31260,
     "BNGD": 19.72,
     "BNY": 125800,
     "BNYD": 79.5,
     "BP": 15590,
     "BPA11": 17940,
-    "BPC": 9.78,
     "BPD": 9.4,
-    "BRKB": 45740,
+    "BRKB": 45760,
     "BRKBC": 26.43,
-    "BRKBD": 27.78,
+    "BRKBD": 27.8,
     "BSBR": 8455,
-    "BX": 6910,
+    "BX": 6915,
     "BXC": 3.93,
     "BXD": 4.3,
     "C": 67225,
@@ -461,67 +456,61 @@
     "CAH": 157500,
     "CAHD": 95.7,
     "CAR": 9300,
-    "CAR.C": 4.195,
     "CAR.D": 5.7,
-    "CAT": 49120,
+    "CAT": 49140,
     "CATC": 29.5,
     "CATD": 29.8,
-    "CCJ": 4550,
-    "CCJC": 3.31,
+    "CC": 38.47,
+    "CCJ": 4890,
     "CCJD": 3.005,
     "CCL": 16540,
-    "CCLC": 7.46,
     "CCLD": 10.28,
     "CDE": 23360,
     "CDED": 13.89,
-    "CEG": 9345,
+    "CEG": 9410,
     "CEGC": 5.7,
     "CEGD": 5.71,
     "CIBR": 18780,
     "CIBRC": 11.23,
     "CIBRD": 11.4,
     "CL": 57775,
-    "CLC": 29.7,
     "CLD": 35.83,
-    "CLS": 16390,
+    "CLS": 16450,
     "CLSC": 10.53,
     "CLSD": 10.06,
-    "COIN": 6400,
+    "COIN": 6370,
     "COINC": 3.68,
     "COIND": 3.88,
-    "COP": 9465,
+    "COP": 9475,
     "COPD": 5.8,
     "COPX": 7825,
     "COPXC": 4.51,
     "COPXD": 4.76,
     "CORN": 7585,
-    "CORNC": 4.95,
     "CORND": 4.6,
     "COST": 39900,
-    "COSTC": 21.15,
     "COSTD": 24.69,
     "CQQQ": 6400,
     "CQQQD": 3.935,
-    "CRM": 16600,
+    "CRM": 17410,
     "CRMC": 10.92,
     "CRMD": 10.72,
-    "CRWD": 5375,
+    "CRWD": 5400,
     "CRWDD": 3.32,
-    "CRWV": 2907.5,
+    "CRWV": 2927.5,
     "CRWVC": 2.1,
     "CRWVD": 1.82,
     "CSCO": 38600,
     "CSCOC": 20.3,
     "CSCOD": 23.39,
     "CSNA3": 1071,
-    "CVS": 9100,
+    "CVS": 9725,
     "CVSC": 5.65,
     "CVSD": 6.09,
     "CVX": 23200,
     "CVXC": 13.16,
-    "CVXD": 13.95,
+    "CVXD": 13.98,
     "CX": 17370,
-    "CXD": 11.54,
     "DAL": 17660,
     "DALD": 11.22,
     "DBA": 7715,
@@ -531,76 +520,69 @@
     "DD": 55350,
     "DDD": 32.58,
     "DE": 28880,
-    "DECK": 5330,
+    "DEC": 15.52,
+    "DECK": 5285,
     "DECKC": 3.115,
     "DECKD": 3.23,
     "DED": 17.63,
-    "DELL": 7845,
+    "DELL": 7835,
     "DELLC": 4.765,
     "DELLD": 4.75,
     "DEO": 30780,
-    "DEOC": 16.02,
     "DEOD": 18.63,
-    "DHR": 7525,
-    "DHRC": 3.565,
+    "DHR": 7530,
     "DHRD": 4.6,
-    "DIA": 43300,
+    "DIA": 43880,
     "DIAC": 25.54,
     "DIAD": 26.48,
-    "DISN": 19030,
+    "DISN": 19230,
     "DISNC": 10.86,
     "DISND": 11.69,
-    "DOCU": 6985,
+    "DOCU": 7015,
     "DOCUC": 3.43,
-    "DOCUD": 4.52,
+    "DOCUD": 4.54,
     "DOW": 8360,
     "DOWC": 5,
     "DOWD": 5.23,
-    "E": 23210,
-    "EBAY": 95725,
+    "E": 23200,
+    "EBAY": 95875,
     "EBAYC": 54.7,
     "EBAYD": 57.1,
     "ECL": 9730,
-    "ECLC": 4.99,
     "ECLD": 5.95,
-    "EEM": 20250,
+    "EEM": 20260,
     "EEMC": 11.87,
-    "EEMD": 12.21,
+    "EEMD": 12.22,
     "EFA": 9860,
     "EFAC": 5.71,
     "EFAD": 6.08,
     "EFX": 19800,
-    "EFXC": 12.25,
     "EFXD": 12.2,
     "ELPC": 57350,
-    "EMBJ": 33520,
-    "EMBJC": 75.2,
+    "EMBJ": 33600,
     "EMBJD": 20.6,
-    "EQNR": 11410,
+    "EQNR": 11270,
     "EQNRD": 7.3,
     "ERIC": 9015,
-    "ERICD": 5.75,
     "ESGU": 9310,
-    "ESGUC": 5.62,
     "ESGUD": 5.75,
-    "ETHA": 11500,
+    "ETHA": 11510,
     "ETHAC": 6.71,
-    "ETHAD": 6.97,
+    "ETHAD": 6.99,
     "ETSY": 8905,
-    "ETSYC": 5.55,
     "ETSYD": 5.4,
     "EWJ": 11160,
     "EWJC": 6.6,
     "EWJD": 6.85,
-    "EWY": 4980,
+    "EWY": 5010,
     "EWYC": 2.89,
     "EWYD": 3.02,
-    "EWZ": 27100,
+    "EWZ": 27120,
     "EWZC": 15.73,
-    "EWZD": 16.55,
+    "EWZD": 16.53,
     "F": 20990,
     "FC": 12.18,
-    "FCX": 30760,
+    "FCX": 30740,
     "FCXC": 16.65,
     "FCXD": 18.73,
     "FD": 12.79,
@@ -608,24 +590,22 @@
     "FDXC": 32.09,
     "FDXD": 33.39,
     "FISV": 8680,
-    "FISVC": 4.36,
     "FISVD": 5.19,
     "FMX": 37440,
-    "FMXC": 20.13,
     "FMXD": 22.07,
-    "FSLR": 14000,
+    "FSLR": 14120,
     "FSLRC": 8.13,
     "FSLRD": 8.55,
     "FXI": 10920,
     "FXIC": 6.18,
     "FXID": 6.59,
-    "GDX": 14340,
+    "GDX": 14330,
     "GDXC": 8.67,
     "GDXD": 8.59,
     "GE": 72400,
     "GEC": 42.06,
     "GED": 44.15,
-    "GEV": 7035,
+    "GEV": 7040,
     "GEVC": 3.9,
     "GEVD": 4.32,
     "GFI": 65575,
@@ -634,38 +614,34 @@
     "GILD": 75575,
     "GILDC": 43,
     "GILDD": 46.57,
-    "GLD": 12110,
+    "GLD": 12080,
     "GLDC": 6.93,
     "GLDD": 7.3,
     "GLNG": 7310,
     "GLNGD": 4.425,
-    "GLOB": 4455,
+    "GLOB": 4465,
     "GLOBC": 2.615,
     "GLOBD": 2.755,
-    "GLW": 46740,
-    "GLWC": 40.59,
+    "GLW": 46680,
     "GLWD": 28.69,
     "GM": 24470,
-    "GMC": 13.65,
     "GMD": 14.85,
     "GOGLC": 4.98,
-    "GOGLD": 5.28,
-    "GOOGL": 8690,
+    "GOGLD": 5.26,
+    "GOOGL": 8670,
     "GPRK": 15490,
     "GPRKC": 9.11,
     "GPRKD": 9.5,
     "GRMN": 166100,
     "GRMND": 97.8,
-    "GS": 107875,
+    "GS": 107900,
     "GSC": 65.5,
     "GSD": 65.5,
     "GSG": 9365,
     "GSGD": 5.81,
     "GSK": 23030,
-    "GSKC": 12.37,
     "GSKD": 13.67,
     "GT": 2895,
-    "GTC": 2.65,
     "GTD": 1.845,
     "HAL": 27780,
     "HALC": 15.84,
@@ -675,63 +651,60 @@
     "HDB": 25260,
     "HDC": 11.2,
     "HDD": 11.6,
-    "HIMS": 6305,
-    "HIMSC": 7.35,
+    "HIMS": 6280,
     "HIMSD": 3.85,
     "HL": 22830,
     "HLC": 10.44,
     "HLD": 13.72,
-    "HMC": 61075,
-    "HMY": 26140,
+    "HMC": 61050,
+    "HMY": 26080,
     "HMYC": 14.21,
     "HMYD": 15.7,
     "HOG": 18770,
     "HON": 50175,
     "HOND": 30.81,
-    "HOOD": 3800,
+    "HOOD": 4170,
     "HOODC": 2.565,
     "HOODD": 2.555,
-    "HPQ": 54725,
+    "HPQ": 54700,
     "HPQC": 28.77,
     "HPQD": 34.36,
     "HSBC": 72175,
     "HSBCD": 43.65,
-    "HSY": 14400,
+    "HSY": 15060,
     "HSYC": 8.52,
     "HSYD": 9.24,
-    "HUT": 19680,
+    "HUT": 19690,
     "HUTC": 11.52,
     "HUTD": 12,
-    "HWM": 7655,
-    "HWMC": 239,
+    "HWM": 7610,
     "HWMD": 4.645,
     "IBB": 14620,
     "IBBC": 7.59,
     "IBBD": 8.93,
-    "IBIT": 4730,
+    "IBIT": 4715,
     "IBITC": 2.73,
-    "IBITD": 2.915,
-    "IBKR": 7875,
+    "IBITD": 2.91,
+    "IBKR": 7840,
     "IBKRC": 4.23,
     "IBKRD": 4.885,
-    "IBM": 31140,
+    "IBM": 31160,
     "IBMC": 18.11,
     "IBMD": 18.89,
     "IBN": 65700,
-    "ICLN": 5165,
+    "ICLN": 5160,
     "ICLNC": 3.17,
     "ICLND": 3.19,
-    "IEMG": 10330,
+    "IEMG": 10320,
     "IEMGC": 6.17,
     "IEMGD": 6.31,
     "IEUR": 11660,
     "IEURC": 6.7,
     "IEURD": 7.14,
     "IFF": 12530,
-    "IFFD": 7.5,
     "IGPT": 12770,
     "IGPTD": 8.09,
-    "IJH": 10530,
+    "IJH": 10540,
     "IJHC": 6.19,
     "IJHD": 6.39,
     "ILF": 8810,
@@ -741,16 +714,16 @@
     "ILITD": 3.16,
     "INDA": 9320,
     "INDAD": 5.67,
-    "INFY": 23130,
+    "INFY": 23110,
     "ING": 17480,
-    "INGD": 10.16,
-    "INTC": 19380,
+    "INTC": 19390,
     "INTCC": 12.38,
-    "INTCD": 11.75,
-    "IREN": 1938,
+    "INTCD": 11.72,
+    "IP": 14100,
+    "IREN": 1948,
     "IRENC": 1.135,
     "IREND": 1.185,
-    "ISRG": 7930,
+    "ISRG": 8000,
     "ITA": 2502.5,
     "ITAC": 1.485,
     "ITAD": 1.565,
@@ -758,191 +731,187 @@
     "ITUB3": 13710,
     "ITUBC": 7.26,
     "ITUBD": 7.48,
-    "IVE": 10400,
+    "IVE": 10390,
     "IVEC": 6.15,
     "IVED": 6.35,
-    "IVV": 1825,
+    "IVV": 1813,
     "IVVC": 1.06,
     "IVVD": 1.11,
     "IVW": 10800,
     "IVWC": 6.32,
     "IVWD": 6.5,
-    "IWM": 45000,
+    "IWM": 47320,
     "IWMC": 27.05,
     "IWMD": 29.07,
     "JCI": 120000,
-    "JD": 11360,
+    "JD": 11270,
     "JDC": 6.41,
     "JDD": 6.84,
-    "JMIA": 8060,
+    "JMIA": 8050,
     "JMIAC": 3.635,
-    "JMIAD": 5.15,
+    "JMIAD": 5.07,
     "JMOM": 8000,
     "JMOMD": 4.89,
-    "JNJ": 31200,
+    "JNJ": 31000,
     "JNJC": 17.9,
     "JNJD": 18.86,
     "JOYY": 28060,
-    "JOYYD": 16.77,
-    "JPM": 36700,
+    "JPM": 36500,
     "JPMC": 21.31,
     "JPMD": 22.12,
     "KB": 99300,
-    "KEEL": 11850,
+    "KEEL": 11880,
     "KEELC": 6.85,
     "KEELD": 7.38,
     "KEP": 17190,
     "KGC": 34760,
     "KGCD": 20.78,
-    "KLAC": 6985,
+    "KLAC": 7130,
     "KLACC": 4.3,
     "KLACD": 4.38,
     "KMB": 32000,
     "KMBC": 18.4,
     "KMBD": 19.13,
-    "KO": 33660,
-    "KOC": 19.36,
-    "KOD": 20.46,
+    "KO": 33720,
+    "KOC": 19.22,
+    "KOD": 20.45,
     "KOFM": 101650,
-    "LAC": 2061,
+    "LAC": 2047,
     "LACD": 1.27,
     "LAR": 6130,
-    "LARD": 3.77,
+    "LARC": 3.945,
+    "LARD": 3.765,
     "LIN": 9125,
-    "LINC": 4.865,
     "LIND": 5.42,
-    "LLY": 44440,
+    "LLY": 44340,
     "LLYC": 25.44,
     "LLYD": 26.8,
-    "LMT": 54075,
+    "LMT": 53875,
     "LMTC": 30.3,
     "LMTD": 32.37,
-    "LND": 4890,
-    "LRCX": 5940,
+    "LND": 4885,
+    "LRCX": 5965,
     "LRCXC": 3.44,
     "LRCXD": 3.645,
-    "LREN3": 2755,
+    "LREN3": 2832.5,
     "LVS": 31980,
     "LYG": 4295,
-    "MA": 35180,
+    "MA": 35640,
     "MAC": 20.27,
     "MAD": 21.91,
-    "MCD": 19270,
+    "MCD": 20550,
     "MCDC": 11.76,
     "MCDD": 12.5,
     "MDLZ": 7710,
     "MDLZC": 4.555,
-    "MDLZD": 4.575,
+    "MDLZD": 4.66,
     "MDT": 41100,
     "MDTC": 23.56,
     "MDTD": 24.75,
-    "MELI": 21100,
+    "MELI": 21230,
     "MELIC": 12.44,
-    "MELID": 12.88,
-    "META": 47320,
-    "METAC": 27.29,
+    "MELID": 12.91,
+    "META": 47420,
+    "METAC": 27.3,
     "METAD": 28.5,
     "MFG": 16850,
     "MGLU3": 3050,
     "MMM": 33320,
-    "MMMC": 17.21,
     "MMMD": 20.17,
-    "MO": 32500,
+    "MO": 34380,
     "MOC": 19.74,
     "MOD": 21.09,
     "MOS": 7255,
     "MOSC": 4.23,
     "MOSD": 4.685,
-    "MP": 6600,
+    "MP": 6575,
     "MPC": 3.99,
     "MPD": 4,
     "MRK": 50100,
     "MRKC": 28.99,
     "MRKD": 31.2,
-    "MRNA": 23730,
+    "MRNA": 23680,
     "MRNAC": 13.23,
     "MRNAD": 13.94,
     "MRSH": 23550,
     "MRSHD": 14.14,
-    "MRVL": 18130,
+    "MRVL": 18310,
     "MRVLD": 11.09,
-    "MS": 6900,
-    "MSC": 4.525,
+    "MS": 7085,
     "MSD": 4.38,
-    "MSFT": 26740,
+    "MSFT": 26660,
     "MSFTC": 15.24,
-    "MSFTD": 16.16,
-    "MSI": 48500,
-    "MSTR": 5670,
+    "MSFTD": 16.13,
+    "MSI": 48520,
+    "MSTR": 5710,
     "MSTRC": 3.225,
     "MSTRD": 3.475,
-    "MU": 237200,
+    "MU": 237025,
     "MUC": 134.75,
     "MUD": 142.5,
     "MUFG": 35500,
     "MUFGD": 21.92,
     "MUX": 8700,
-    "MUXC": 10.28,
     "MUXD": 5.35,
     "NAT3D": 1.08,
     "NATU3": 1394,
-    "NBIS": 6030,
+    "NBIS": 6060,
     "NBISC": 4.29,
-    "NBISD": 3.65,
-    "NEE": 7955,
-    "NEEC": 4.42,
+    "NBISD": 3.675,
+    "NEE": 7980,
     "NEED": 4.82,
-    "NEM": 65450,
+    "NEM": 65425,
     "NEMD": 39.68,
-    "NFLX": 2117,
+    "NFLX": 2135,
     "NFLXC": 1.25,
     "NFLXD": 1.32,
     "NG": 38160,
     "NGC": 19.84,
     "NGD": 22.96,
     "NGG": 73525,
-    "NIO": 1048,
+    "NIO": 1039,
     "NIOC": 0.599,
     "NIOD": 0.631,
-    "NKE": 4670,
+    "NKE": 4957.5,
     "NKEC": 2.91,
     "NKED": 3.01,
     "NMR": 15240,
     "NOKA": 13630,
     "NOKAD": 7.82,
-    "NOW": 850.5,
+    "NOW": 849.5,
     "NOWC": 0.504,
     "NOWD": 0.52,
     "NTES": 13050,
+    "NTESC": 7.78,
     "NTESD": 7.73,
-    "NTRA": 10360,
+    "NTRA": 10350,
     "NTRAC": 5.95,
     "NTRAD": 6.29,
-    "NU": 10480,
+    "NU": 10520,
     "NUC": 5.97,
-    "NUD": 6.31,
+    "NUD": 6.39,
     "NUE": 29180,
     "NUED": 17.3,
-    "NVDA": 9545,
-    "NVDAC": 5.6,
+    "NVDA": 9540,
+    "NVDAC": 5.44,
     "NVDAD": 5.8,
     "NVO": 10200,
     "NVOC": 6.01,
     "NVOD": 6.13,
-    "NVS": 68800,
+    "NVS": 68850,
     "NVSC": 38.86,
     "NVSD": 41.73,
     "NXE": 12320,
     "NXED": 7.15,
-    "O": 8000,
+    "O": 8010,
     "OD": 4.84,
-    "OKLO": 1162,
+    "OKLO": 1160,
     "OKLOC": 0.729,
     "OKLOD": 0.722,
     "ONDS": 3565,
     "ONDSC": 2.155,
     "ONDSD": 2.165,
-    "ORCL": 55150,
+    "ORCL": 55100,
     "ORCLC": 32.47,
     "ORCLD": 33.34,
     "ORLY": 737,
@@ -953,45 +922,42 @@
     "OXYD": 11.47,
     "PAAS": 20790,
     "PAASC": 11.71,
-    "PAASD": 12.68,
+    "PAASD": 12.63,
     "PAC": 25280,
-    "PAGS": 4580,
+    "PAGS": 4602.5,
     "PAGSD": 2.8,
-    "PANW": 15880,
+    "PANW": 15900,
     "PANWC": 9.15,
     "PANWD": 9.55,
     "PATH": 8995,
-    "PATHC": 6.14,
     "PATHD": 5.48,
     "PBI": 26160,
-    "PBR": 29140,
+    "PBR": 29160,
     "PBRC": 16.7,
     "PBRD": 17.61,
-    "PCAR": 64850,
+    "PCAR": 64900,
     "PCARD": 38.97,
-    "PDD": 6050,
-    "PDDC": 3.14,
+    "PDD": 6045,
     "PDDD": 3.7,
-    "PEP": 13010,
+    "PEP": 13300,
     "PEPC": 7.64,
-    "PEPD": 8.05,
+    "PEPD": 8.06,
     "PETR3": 14950,
-    "PETRC": 6.16,
     "PETRD": 8.98,
-    "PFE": 12560,
+    "PFE": 12600,
     "PFEC": 7.35,
     "PFED": 7.55,
-    "PG": 19900,
+    "PG": 20550,
     "PGC": 11.76,
-    "PGD": 12.5,
-    "PHG": 10640,
-    "PINS": 5065,
-    "PINSD": 3.065,
-    "PKS": 29180,
+    "PGD": 12.47,
+    "PHG": 10630,
+    "PINS": 5070,
+    "PINSD": 3.08,
+    "PKS": 29200,
     "PLD": 7690,
     "PLDC": 4.475,
     "PLDD": 4.855,
-    "PLTR": 100750,
+    "PLTR": 102550,
     "PLTRC": 59.3,
     "PLTRD": 63,
     "PM": 18260,
@@ -999,139 +965,130 @@
     "PMD": 11.38,
     "PRIO3": 8675,
     "PSQ": 6165,
-    "PSQC": 3.14,
     "PSQD": 3.705,
     "PSX": 72875,
-    "PSXC": 45.7,
     "PSXD": 43.37,
-    "PYPL": 12590,
+    "PYPL": 12630,
     "PYPLC": 7.16,
     "PYPLD": 7.72,
-    "QCOM": 24750,
+    "QCOM": 24530,
     "QCOMC": 15.24,
-    "QCOMD": 15.12,
-    "QQQ": 55500,
+    "QCOMD": 15,
+    "QQQ": 56250,
     "QQQC": 32.63,
-    "QQQD": 34.24,
-    "RACE": 8700,
+    "QQQD": 34.23,
+    "RACE": 8665,
     "RACEC": 4.925,
     "RACED": 5.16,
-    "RBLX": 56450,
+    "RBLX": 56300,
     "RBLXD": 33.21,
-    "REMX": 6120,
+    "REMX": 6075,
     "REMXD": 3.73,
     "RENT3": 4400,
-    "RGTI": 9475,
+    "RGTI": 9380,
     "RGTIC": 4.84,
-    "RGTID": 5.67,
-    "RIO": 16600,
-    "RIOC": 10.41,
+    "RGTID": 5.69,
+    "RIO": 17230,
     "RIOD": 10.47,
-    "RIOT": 10150,
+    "RIOT": 10160,
     "RIOTC": 6.14,
     "RIOTD": 6.2,
-    "RKLB": 7800,
+    "RKLB": 7950,
     "RKLBC": 4.645,
     "RKLBD": 4.835,
-    "ROST": 80600,
+    "ROST": 83275,
     "ROSTD": 65,
-    "RSP": 12550,
+    "RSP": 12680,
     "RSPC": 7.45,
     "RSPD": 7.69,
-    "RTX": 71050,
+    "RTX": 70975,
     "RTXD": 43.5,
     "SAN": 81300,
-    "SANC": 52.6,
     "SAND": 49.7,
     "SAP": 59800,
     "SAPD": 36.31,
-    "SATL": 4000,
+    "SATL": 4012.5,
     "SATLC": 2.3,
-    "SATLD": 2.42,
+    "SATLD": 2.45,
     "SBS": 17590,
     "SBSP3": 8825,
-    "SBSPD": 5.15,
-    "SBUX": 16010,
+    "SBUX": 15980,
     "SBUXC": 9.11,
-    "SBUXD": 9.83,
+    "SBUXD": 9.77,
     "SCCO": 131725,
     "SCCOD": 82,
-    "SCHW": 9810,
     "SDA": 216,
     "SDAD": 0.11,
-    "SE": 3650,
-    "SEC": 2.55,
+    "SE": 3805,
     "SED": 2.275,
-    "SH": 7490,
+    "SH": 7495,
     "SHC": 4.4,
-    "SHD": 4.59,
-    "SHEL": 84500,
+    "SHD": 4.6,
+    "SHEL": 86025,
     "SHELC": 49.57,
     "SHELD": 53.1,
-    "SHOP": 2385,
+    "SHOP": 2410,
     "SHOPC": 1.47,
     "SHOPD": 1.475,
     "SHW": 9200,
     "SHWD": 5.44,
-    "SID": 7595,
+    "SID": 7560,
     "SIDC": 5.03,
     "SIDD": 4.745,
     "SKHY": 8740,
     "SKHYC": 4.33,
     "SKHYD": 5.31,
     "SLB": 27580,
-    "SLBC": 16.48,
     "SLBD": 17.02,
-    "SLV": 11700,
+    "SLV": 11930,
     "SLVC": 6.8,
-    "SLVD": 7.16,
-    "SMH": 14780,
+    "SLVD": 7.19,
+    "SMH": 14840,
     "SMHC": 8.76,
-    "SMHD": 9.05,
+    "SMHD": 9.04,
     "SNA": 104925,
     "SNAP": 9290,
     "SNAPD": 6.04,
-    "SNDK": 932,
+    "SNDK": 937,
     "SNDKC": 0.519,
     "SNDKD": 0.569,
-    "SNOW": 16400,
-    "SNOWC": 9.78,
+    "SNOW": 16430,
     "SNOWD": 9.89,
-    "SONY": 5775,
+    "SONY": 5740,
     "SONYC": 3.39,
     "SONYD": 3.5,
     "SOYB": 9225,
     "SOYBD": 5.62,
-    "SPCE": 4092.5,
+    "SPCE": 4150,
     "SPCED": 2.85,
-    "SPCX": 4470,
+    "SPCX": 4482.5,
     "SPCXC": 2.655,
-    "SPCXD": 2.71,
+    "SPCXD": 2.715,
     "SPGI": 18450,
     "SPGIC": 10.4,
     "SPGID": 11.08,
     "SPHQ": 10270,
     "SPHQC": 6.01,
     "SPHQD": 6.36,
-    "SPOT": 39900,
+    "SPOT": 39960,
     "SPOTC": 22.73,
-    "SPOTD": 24.3,
-    "SPXL": 15570,
+    "SPOTD": 24.29,
+    "SPXL": 15840,
     "SPXLC": 9.82,
     "SPXLD": 9.58,
-    "SPY": 20980,
+    "SPY": 21000,
     "SPYC": 12.11,
-    "SPYD": 12.71,
-    "STLA": 1168,
+    "SPYD": 12.76,
+    "STLA": 1174,
+    "STLAC": 0.738,
     "STLAD": 0.73,
-    "STNE": 4187.5,
+    "STNE": 4407.5,
     "STNEC": 2.35,
     "STNED": 2.62,
     "SUZ": 15950,
     "SUZB3": 16040,
     "SUZD": 9.54,
     "SWKS": 6595,
-    "SWKSD": 4.465,
     "SYY": 18100,
     "SYYD": 11.08,
     "T": 13430,
@@ -1139,16 +1096,16 @@
     "TCOM": 36960,
     "TCOMD": 22.04,
     "TD": 8.05,
-    "TEAM": 4822.5,
+    "TEAM": 4872.5,
     "TEAMD": 3.21,
-    "TEM": 8980,
+    "TEM": 8925,
     "TEMD": 5.39,
     "TEN": 101600,
     "TENC": 58.1,
     "TEND": 61.5,
     "TGT": 12920,
     "TGTC": 7.35,
-    "TGTD": 7.75,
+    "TGTD": 7.76,
     "TIMB": 34420,
     "TIMBD": 20.65,
     "TIMS3": 6595,
@@ -1160,100 +1117,89 @@
     "TMC": 14.19,
     "TMD": 15.22,
     "TMO": 56375,
-    "TMOC": 31.15,
     "TMOD": 33.28,
-    "TMUS": 8910,
-    "TMUSC": 4.58,
+    "TMUS": 8825,
     "TMUSD": 5.4,
-    "TQQQ": 3280,
+    "TQQQ": 3290,
     "TQQQC": 1.88,
     "TQQQD": 2,
-    "TRIP": 6860,
-    "TRIPC": 4.535,
+    "TRIP": 6855,
     "TRIPD": 4.195,
     "TRVV": 119300,
     "TRVVD": 70.5,
-    "TSLA": 42800,
+    "TSLA": 42940,
     "TSLAC": 24.81,
-    "TSLAD": 26.36,
-    "TSM": 66325,
+    "TSLAD": 26.31,
+    "TSM": 66300,
     "TSMC": 38.43,
     "TSMD": 40.1,
     "TTE": 51300,
-    "TTEC": 31.46,
     "TTED": 30.53,
     "TV": 1144,
     "TVD": 0.826,
     "TWLO": 8790,
     "TWLOD": 5.49,
-    "TXN": 95950,
-    "TXNC": 57.2,
+    "TXN": 95750,
     "TXND": 60,
     "TXR": 23200,
-    "TXRC": 13.56,
     "TXRD": 13.94,
     "UAL": 35600,
     "UALC": 20.42,
     "UALD": 22,
-    "UBER": 55975,
+    "UBER": 55850,
     "UBERC": 32.51,
     "UBERD": 34.09,
     "UGP": 9380,
     "UGPD": 5.45,
-    "UL": 39340,
-    "ULC": 20.23,
+    "UL": 39380,
     "ULD": 23.43,
-    "UNH": 18000,
+    "UNH": 18590,
     "UNHC": 11.03,
     "UNHD": 11.47,
     "UNP": 26380,
-    "UNPC": 13.99,
     "UNPD": 16.37,
     "UPST": 5890,
     "UPSTC": 4,
     "UPSTD": 3.55,
-    "URA": 10310,
+    "URA": 10330,
     "URAC": 5.99,
     "URAD": 6.2,
     "URBN": 61150,
     "URBNC": 37.06,
-    "URBND": 36.31,
     "USB": 19910,
-    "USO": 15800,
+    "USO": 15780,
     "USOD": 9.78,
-    "V": 41880,
-    "VAL3D": 14.8,
-    "VALE": 8915,
+    "V": 42060,
+    "VALE": 8945,
     "VALE3": 17830,
     "VALEC": 5.13,
-    "VALED": 5.44,
+    "VALED": 5.42,
     "VC": 23.75,
     "VD": 25.46,
     "VEA": 11850,
     "VEAC": 6.82,
     "VEAD": 7.26,
-    "VIG": 10900,
+    "VIG": 10920,
     "VIGC": 6.37,
     "VIGD": 6.71,
-    "VIST": 28640,
-    "VISTC": 16.5,
-    "VISTD": 17.39,
+    "VIST": 28780,
+    "VISTC": 16.53,
+    "VISTD": 17.53,
     "VIV": 21320,
     "VIVC": 13.08,
     "VIVD": 12.82,
-    "VIVT3": 10300,
+    "VIVT3": 10320,
     "VOD": 24530,
-    "VODC": 16.53,
     "VODD": 14.82,
     "VRSN": 97275,
     "VRSND": 58.6,
     "VRTX": 9415,
     "VRTXC": 5.44,
     "VRTXD": 5.83,
-    "VST": 8505,
+    "VST": 8625,
     "VSTC": 4.9,
     "VSTD": 5.25,
-    "VXX": 7435,
+    "VXX": 7525,
     "VXXC": 4.955,
     "VXXD": 4.27,
     "VZ": 21270,
@@ -1261,7 +1207,7 @@
     "VZD": 13.03,
     "WBO": 1433,
     "WBOD": 0.859,
-    "WDC": 5640,
+    "WDC": 5630,
     "WDCC": 3.64,
     "WDCD": 3.44,
     "WEAT": 7455,
@@ -1269,16 +1215,16 @@
     "WEGE3": 15140,
     "WELL": 9335,
     "WELLD": 5.6,
-    "WFC": 27800,
+    "WFC": 27820,
     "WFCC": 16.03,
     "WFCD": 17.15,
-    "WMT": 11600,
+    "WMT": 12070,
     "WMTC": 7.1,
     "WMTD": 7.33,
     "XLB": 5020,
     "XLBC": 2.81,
     "XLBD": 3.11,
-    "XLC": 10140,
+    "XLC": 10130,
     "XLCC": 5.66,
     "XLCD": 6.01,
     "XLE": 54500,
@@ -1287,13 +1233,13 @@
     "XLF": 49200,
     "XLFC": 28.16,
     "XLFD": 29.73,
-    "XLI": 10380,
+    "XLI": 10390,
     "XLIC": 6.21,
     "XLID": 6.45,
-    "XLK": 5940,
+    "XLK": 5965,
     "XLKC": 3.535,
     "XLKD": 3.635,
-    "XLP": 9820,
+    "XLP": 10100,
     "XLPC": 5.83,
     "XLPD": 6.16,
     "XLRE": 8550,
@@ -1302,49 +1248,48 @@
     "XLU": 5140,
     "XLUC": 3.025,
     "XLUD": 3.125,
-    "XLV": 11100,
+    "XLV": 11190,
     "XLVC": 6.3,
     "XLVD": 6.73,
-    "XLY": 4735,
+    "XLY": 4740,
     "XLYC": 2.835,
     "XLYD": 2.94,
-    "XME": 5145,
+    "XME": 5165,
     "XMEC": 3.095,
     "XMED": 3.245,
-    "XOM": 27800,
+    "XOM": 27880,
     "XOMC": 16.22,
-    "XOMD": 17.08,
-    "XP": 7000,
+    "XOMD": 17.14,
+    "XP": 6765,
     "XPC": 4.3,
     "XPD": 4.18,
     "XPEV": 3565,
     "XPEVC": 2.2,
     "XPEVD": 2.12,
-    "XROX": 1318,
+    "XROX": 1304,
     "XROXC": 0.799,
-    "XROXD": 0.785,
+    "XROXD": 0.759,
     "XSMO": 9180,
     "XSMOD": 5.6,
-    "XYZ": 6760,
-    "XYZC": 3.785,
+    "XYZ": 6765,
     "XYZD": 4.29,
     "YELP": 17420,
     "YELPD": 10.37,
-    "ZM": 3325,
+    "ZM": 3307.5,
     "ZMC": 2.09,
     "ZMD": 2.04,
-    "BTC": 79606348.8,
-    "ETH": 2422462.833,
-    "SOL": 98693.115,
-    "USDT": 1662.1899417000002,
-    "NEXO": 898.7924613,
-    "POL": 101.59321260000002,
-    "DOT": 882.7903746,
-    "DOGE": 81.61593019200001,
-    "RENDER": 1799.2578000000003,
-    "AVAX": 9395.385,
-    "LINK": 12438.492000000002,
-    "BNB": 751331.478
+    "BTC": 78929548.5,
+    "ETH": 2383235.0220000003,
+    "SOL": 99757.37100000001,
+    "USDT": 1661.9754276,
+    "NEXO": 872.0779728000001,
+    "POL": 102.08875680000001,
+    "DOT": 883.3873557,
+    "DOGE": 81.57086560200001,
+    "RENDER": 1792.6062000000002,
+    "AVAX": 9511.788,
+    "LINK": 12222.315,
+    "BNB": 742717.6560000001
   },
   "catalog": [
     {
@@ -1504,6 +1449,10 @@
       "cat": "Acciones AR"
     },
     {
+      "symbol": "GARO",
+      "cat": "Acciones AR"
+    },
+    {
       "symbol": "GBAN",
       "cat": "Acciones AR"
     },
@@ -1541,6 +1490,10 @@
     },
     {
       "symbol": "IEB",
+      "cat": "Acciones AR"
+    },
+    {
+      "symbol": "INAG",
       "cat": "Acciones AR"
     },
     {
@@ -1629,6 +1582,10 @@
     },
     {
       "symbol": "REIT",
+      "cat": "Acciones AR"
+    },
+    {
+      "symbol": "REITC",
       "cat": "Acciones AR"
     },
     {
@@ -1856,11 +1813,11 @@
       "cat": "Bonos"
     },
     {
-      "symbol": "BB7DC",
+      "symbol": "BB7DD",
       "cat": "Bonos"
     },
     {
-      "symbol": "BB7DD",
+      "symbol": "BC33C",
       "cat": "Bonos"
     },
     {
@@ -1869,10 +1826,6 @@
     },
     {
       "symbol": "BC37D",
-      "cat": "Bonos"
-    },
-    {
-      "symbol": "BC7DC",
       "cat": "Bonos"
     },
     {
@@ -1968,6 +1921,10 @@
       "cat": "Bonos"
     },
     {
+      "symbol": "CO2D7",
+      "cat": "Bonos"
+    },
+    {
       "symbol": "CO32",
       "cat": "Bonos"
     },
@@ -1989,6 +1946,10 @@
     },
     {
       "symbol": "CO35D",
+      "cat": "Bonos"
+    },
+    {
+      "symbol": "COD7",
       "cat": "Bonos"
     },
     {
@@ -2021,10 +1982,6 @@
     },
     {
       "symbol": "EM33C",
-      "cat": "Bonos"
-    },
-    {
-      "symbol": "EM33D",
       "cat": "Bonos"
     },
     {
@@ -2100,6 +2057,10 @@
       "cat": "Bonos"
     },
     {
+      "symbol": "GD46C",
+      "cat": "Bonos"
+    },
+    {
       "symbol": "GD46D",
       "cat": "Bonos"
     },
@@ -2148,10 +2109,6 @@
       "cat": "Bonos"
     },
     {
-      "symbol": "PAY0D",
-      "cat": "Bonos"
-    },
-    {
       "symbol": "PBA27",
       "cat": "Bonos"
     },
@@ -2173,6 +2130,10 @@
     },
     {
       "symbol": "PMA28",
+      "cat": "Bonos"
+    },
+    {
+      "symbol": "PMD26",
       "cat": "Bonos"
     },
     {
@@ -2217,10 +2178,6 @@
     },
     {
       "symbol": "SFD4D",
-      "cat": "Bonos"
-    },
-    {
-      "symbol": "SFN27",
       "cat": "Bonos"
     },
     {
@@ -2353,10 +2310,6 @@
     },
     {
       "symbol": "TXA7D",
-      "cat": "Bonos"
-    },
-    {
-      "symbol": "TXD6C",
       "cat": "Bonos"
     },
     {
@@ -2564,10 +2517,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "ABEVC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "ABEVD",
       "cat": "CEDEARs"
     },
@@ -2585,6 +2534,10 @@
     },
     {
       "symbol": "ABT",
+      "cat": "CEDEARs"
+    },
+    {
+      "symbol": "ABTC",
       "cat": "CEDEARs"
     },
     {
@@ -2632,6 +2585,10 @@
       "cat": "CEDEARs"
     },
     {
+      "symbol": "ADGOC",
+      "cat": "CEDEARs"
+    },
+    {
       "symbol": "ADGOD",
       "cat": "CEDEARs"
     },
@@ -2649,10 +2606,6 @@
     },
     {
       "symbol": "ADPD",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "ADS",
       "cat": "CEDEARs"
     },
     {
@@ -2684,10 +2637,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "AIGC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "AIGD",
       "cat": "CEDEARs"
     },
@@ -2696,11 +2645,11 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "AKOBD",
+      "symbol": "ALAB",
       "cat": "CEDEARs"
     },
     {
-      "symbol": "ALAB",
+      "symbol": "ALAC",
       "cat": "CEDEARs"
     },
     {
@@ -2733,10 +2682,6 @@
     },
     {
       "symbol": "AMGN",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "AMGNC",
       "cat": "CEDEARs"
     },
     {
@@ -2892,10 +2837,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "AZNC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "AZND",
       "cat": "CEDEARs"
     },
@@ -3032,10 +2973,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "BIDUC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "BIDUD",
       "cat": "CEDEARs"
     },
@@ -3049,10 +2986,6 @@
     },
     {
       "symbol": "BIOX",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "BIOXC",
       "cat": "CEDEARs"
     },
     {
@@ -3073,10 +3006,6 @@
     },
     {
       "symbol": "BKR",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "BKRC",
       "cat": "CEDEARs"
     },
     {
@@ -3125,10 +3054,6 @@
     },
     {
       "symbol": "BPA11",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "BPC",
       "cat": "CEDEARs"
     },
     {
@@ -3192,10 +3117,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "CAR.C",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "CAR.D",
       "cat": "CEDEARs"
     },
@@ -3212,11 +3133,11 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "CCJ",
+      "symbol": "CC",
       "cat": "CEDEARs"
     },
     {
-      "symbol": "CCJC",
+      "symbol": "CCJ",
       "cat": "CEDEARs"
     },
     {
@@ -3225,10 +3146,6 @@
     },
     {
       "symbol": "CCL",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "CCLC",
       "cat": "CEDEARs"
     },
     {
@@ -3269,10 +3186,6 @@
     },
     {
       "symbol": "CL",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "CLC",
       "cat": "CEDEARs"
     },
     {
@@ -3328,19 +3241,11 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "CORNC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "CORND",
       "cat": "CEDEARs"
     },
     {
       "symbol": "COST",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "COSTC",
       "cat": "CEDEARs"
     },
     {
@@ -3432,10 +3337,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "CXD",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "DAL",
       "cat": "CEDEARs"
     },
@@ -3472,6 +3373,10 @@
       "cat": "CEDEARs"
     },
     {
+      "symbol": "DEC",
+      "cat": "CEDEARs"
+    },
+    {
       "symbol": "DECK",
       "cat": "CEDEARs"
     },
@@ -3504,19 +3409,11 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "DEOC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "DEOD",
       "cat": "CEDEARs"
     },
     {
       "symbol": "DHR",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "DHRC",
       "cat": "CEDEARs"
     },
     {
@@ -3592,10 +3489,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "ECLC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "ECLD",
       "cat": "CEDEARs"
     },
@@ -3628,10 +3521,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "EFXC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "EFXD",
       "cat": "CEDEARs"
     },
@@ -3641,10 +3530,6 @@
     },
     {
       "symbol": "EMBJ",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "EMBJC",
       "cat": "CEDEARs"
     },
     {
@@ -3664,15 +3549,7 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "ERICD",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "ESGU",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "ESGUC",
       "cat": "CEDEARs"
     },
     {
@@ -3693,10 +3570,6 @@
     },
     {
       "symbol": "ETSY",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "ETSYC",
       "cat": "CEDEARs"
     },
     {
@@ -3780,19 +3653,11 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "FISVC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "FISVD",
       "cat": "CEDEARs"
     },
     {
       "symbol": "FMX",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "FMXC",
       "cat": "CEDEARs"
     },
     {
@@ -3920,19 +3785,11 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "GLWC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "GLWD",
       "cat": "CEDEARs"
     },
     {
       "symbol": "GM",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "GMC",
       "cat": "CEDEARs"
     },
     {
@@ -3996,19 +3853,11 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "GSKC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "GSKD",
       "cat": "CEDEARs"
     },
     {
       "symbol": "GT",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "GTC",
       "cat": "CEDEARs"
     },
     {
@@ -4049,10 +3898,6 @@
     },
     {
       "symbol": "HIMS",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "HIMSC",
       "cat": "CEDEARs"
     },
     {
@@ -4160,10 +4005,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "HWMC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "HWMD",
       "cat": "CEDEARs"
     },
@@ -4260,10 +4101,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "IFFD",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "IGPT",
       "cat": "CEDEARs"
     },
@@ -4320,10 +4157,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "INGD",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "INTC",
       "cat": "CEDEARs"
     },
@@ -4333,6 +4166,10 @@
     },
     {
       "symbol": "INTCD",
+      "cat": "CEDEARs"
+    },
+    {
+      "symbol": "IP",
       "cat": "CEDEARs"
     },
     {
@@ -4480,10 +4317,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "JOYYD",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "JPM",
       "cat": "CEDEARs"
     },
@@ -4576,15 +4409,15 @@
       "cat": "CEDEARs"
     },
     {
+      "symbol": "LARC",
+      "cat": "CEDEARs"
+    },
+    {
       "symbol": "LARD",
       "cat": "CEDEARs"
     },
     {
       "symbol": "LIN",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "LINC",
       "cat": "CEDEARs"
     },
     {
@@ -4728,10 +4561,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "MMMC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "MMMD",
       "cat": "CEDEARs"
     },
@@ -4816,10 +4645,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "MSC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "MSD",
       "cat": "CEDEARs"
     },
@@ -4876,10 +4701,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "MUXC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "MUXD",
       "cat": "CEDEARs"
     },
@@ -4905,10 +4726,6 @@
     },
     {
       "symbol": "NEE",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "NEEC",
       "cat": "CEDEARs"
     },
     {
@@ -5001,6 +4818,10 @@
     },
     {
       "symbol": "NTES",
+      "cat": "CEDEARs"
+    },
+    {
+      "symbol": "NTESC",
       "cat": "CEDEARs"
     },
     {
@@ -5192,10 +5013,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "PATHC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "PATHD",
       "cat": "CEDEARs"
     },
@@ -5228,10 +5045,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "PDDC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "PDDD",
       "cat": "CEDEARs"
     },
@@ -5249,10 +5062,6 @@
     },
     {
       "symbol": "PETR3",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "PETRC",
       "cat": "CEDEARs"
     },
     {
@@ -5344,19 +5153,11 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "PSQC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "PSQD",
       "cat": "CEDEARs"
     },
     {
       "symbol": "PSX",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "PSXC",
       "cat": "CEDEARs"
     },
     {
@@ -5416,10 +5217,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "RBLXC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "RBLXD",
       "cat": "CEDEARs"
     },
@@ -5449,10 +5246,6 @@
     },
     {
       "symbol": "RIO",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "RIOC",
       "cat": "CEDEARs"
     },
     {
@@ -5516,10 +5309,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "SANC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "SAND",
       "cat": "CEDEARs"
     },
@@ -5552,10 +5341,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "SBSPD",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "SBUX",
       "cat": "CEDEARs"
     },
@@ -5576,10 +5361,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "SCHW",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "SDA",
       "cat": "CEDEARs"
     },
@@ -5589,10 +5370,6 @@
     },
     {
       "symbol": "SE",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "SEC",
       "cat": "CEDEARs"
     },
     {
@@ -5672,10 +5449,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "SLBC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "SLBD",
       "cat": "CEDEARs"
     },
@@ -5729,10 +5502,6 @@
     },
     {
       "symbol": "SNOW",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "SNOWC",
       "cat": "CEDEARs"
     },
     {
@@ -5844,6 +5613,10 @@
       "cat": "CEDEARs"
     },
     {
+      "symbol": "STLAC",
+      "cat": "CEDEARs"
+    },
+    {
       "symbol": "STLAD",
       "cat": "CEDEARs"
     },
@@ -5873,10 +5646,6 @@
     },
     {
       "symbol": "SWKS",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "SWKSD",
       "cat": "CEDEARs"
     },
     {
@@ -5992,19 +5761,11 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "TMOC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "TMOD",
       "cat": "CEDEARs"
     },
     {
       "symbol": "TMUS",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "TMUSC",
       "cat": "CEDEARs"
     },
     {
@@ -6025,10 +5786,6 @@
     },
     {
       "symbol": "TRIP",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "TRIPC",
       "cat": "CEDEARs"
     },
     {
@@ -6072,10 +5829,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "TTEC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "TTED",
       "cat": "CEDEARs"
     },
@@ -6092,10 +5845,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "TWLOC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "TWLOD",
       "cat": "CEDEARs"
     },
@@ -6104,19 +5853,11 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "TXNC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "TXND",
       "cat": "CEDEARs"
     },
     {
       "symbol": "TXR",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "TXRC",
       "cat": "CEDEARs"
     },
     {
@@ -6160,10 +5901,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "ULC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "ULD",
       "cat": "CEDEARs"
     },
@@ -6181,10 +5918,6 @@
     },
     {
       "symbol": "UNP",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "UNPC",
       "cat": "CEDEARs"
     },
     {
@@ -6224,10 +5957,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "URBND",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "USB",
       "cat": "CEDEARs"
     },
@@ -6241,10 +5970,6 @@
     },
     {
       "symbol": "V",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "VAL3D",
       "cat": "CEDEARs"
     },
     {
@@ -6325,10 +6050,6 @@
     },
     {
       "symbol": "VOD",
-      "cat": "CEDEARs"
-    },
-    {
-      "symbol": "VODC",
       "cat": "CEDEARs"
     },
     {
@@ -6660,10 +6381,6 @@
       "cat": "CEDEARs"
     },
     {
-      "symbol": "XYZC",
-      "cat": "CEDEARs"
-    },
-    {
       "symbol": "XYZD",
       "cat": "CEDEARs"
     },
@@ -6736,5 +6453,5 @@
       "cat": "Cripto"
     }
   ],
-  "updatedAt": "2026-12-07T22:45:31.020Z"
+  "updatedAt": "2026-12-08T21:19:40.303Z"
 }
