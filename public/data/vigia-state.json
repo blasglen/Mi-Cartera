@@ -24,22 +24,11 @@
   "NVDA:en_soporte_3m": "2026-12-09",
   "NVDA:rsi_sobrevendido": "2026-12-09",
   "MSFT:en_soporte_3m": "2026-12-09",
-  "CRM:rompe_soporte_3m": "2026-12-09"
+  "CRM:rompe_soporte_3m": "2026-12-09",
+  "BBAR:en_soporte_3m": "2026-12-09",
+  "BBAR:rsi_sobrevendido": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T15:45:18.766Z",
-   "ticker": "COST",
-   "enCartera": false,
-   "eventos": [
-    "rompe_resistencia_3m",
-    "rsi_sobrecomprado"
-   ],
-   "precio": 23.44,
-   "rsi14": 72.6,
-   "message_id": 23,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T16:00:24.387Z",
    "ticker": "ORCL",
@@ -7810,6 +7799,23 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Viga marca no comprar tras romper soporte de tres meses con RSI en sobreventa, y aunque la baja por proyeccion debil parece exagerada, la tendencia es bajista. Plan: entrada US$ 10.37 · stop US$ 9.50 · objetivo US$ 14.00 Riesgo: Alta volatilidad tecnologica, caida de 30 anual y riesgo de que la desaceleracion rompa la tesis de crecimiento a largo plazo. Confianza: baja",
    "radarTexto": "RADAR: Confirmado por titulares, la baja responde a proyecciones débiles que opacaron un trimestre sólido y generaron una caída inicial del 5 por ciento. Probable, según analistas, que el mercado esté exagerando la venta masiva y el ritmo de crecimie",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T19:15:21.355Z",
+   "ticker": "BBAR",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m",
+    "rsi_sobrevendido"
+   ],
+   "precio": 2.95,
+   "rsi14": 29.76,
+   "message_id": 642,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: El papel rompe mínimos técnicos con RSI en sobreventa (29.76) pero la macro local y Wall Street presionan a la baja. Plan: Mantener BBAR por ahora ya que la posición es menor al 1% y el objetivo es simplificar cartera fuera de Argentina. Riesgo: Profundización de la tendencia bajista en un contexto preelectoral adverso. Confianza: baja",
+   "radarTexto": "Los titulares confirman un clima general de bajas en Wall Street y suba del riesgo país al inicio de la semana, condicionado además por la expectativa ante la Reserva Federal y análisis de valor justo. Es probable que este contexto macro y político p",
    "debatido": true
   }
  ]
