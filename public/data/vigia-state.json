@@ -22,21 +22,10 @@
   "CRM:rsi_sobrevendido": "2026-12-09",
   "ADBE:en_soporte_3m": "2026-12-09",
   "NVDA:en_soporte_3m": "2026-12-09",
-  "NVDA:rsi_sobrevendido": "2026-12-09"
+  "NVDA:rsi_sobrevendido": "2026-12-09",
+  "MSFT:en_soporte_3m": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T15:33:52.980Z",
-   "ticker": "BMA",
-   "enCartera": true,
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 6.25,
-   "rsi14": 35.03,
-   "message_id": 21,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-06T15:45:18.228Z",
    "ticker": "AMD",
@@ -7800,6 +7789,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebote técnico en soporte de 5.75 con RSI en sobreventa, a pesar de la cautela previa al reporte financiero. Plan: entrada US$ 5.86 · stop US$ 5.50 · objetivo US$ 7.20 Riesgo: Volatilidad extrema por tendencia bajista de mediano plazo y resultados pendientes. Confianza: baja",
    "radarTexto": "RADAR al habla. Confirmado: rebote técnico tras 5 ruedas a la baja y cautela por el inminente reporte financiero 10-Q. Probable: expectativa de recuperación de corto plazo y especulación sobre los plazos de entrega del balance.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T17:00:36.426Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 16.11,
+   "rsi14": 34.5,
+   "message_id": 640,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza cerca del soporte de tres meses con RSI en zona de sobreventa, mientras busca rebotar por anuncios de seguridad en la nube de IA a pesar de la desaceleración de OpenAI. Plan: entrada US$ 16,11 · stop US$ 15,40 · objetivo US$ 18,50 Riesgo: Volatilidad sectorial tecnológica y profundización de la corrección si perfora la media de 200 ruedas en 15,45. Confianza: media",
+   "radarTexto": "RADAR reportando. La baja se explica probablemente por la desaceleración de OpenAI y arrastres del sector, mientras que el intento de rebote responde a anuncios sobre seguridad en la nube de IA y propuestas regulatorias de Brad Smith. No hay datos co",
    "debatido": true
   }
  ]
