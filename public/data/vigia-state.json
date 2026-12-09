@@ -26,21 +26,10 @@
   "MSFT:en_soporte_3m": "2026-12-09",
   "CRM:rompe_soporte_3m": "2026-12-09",
   "BBAR:en_soporte_3m": "2026-12-09",
-  "BBAR:rsi_sobrevendido": "2026-12-09"
+  "BBAR:rsi_sobrevendido": "2026-12-09",
+  "TSM:stop_ppc_20": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T16:00:24.387Z",
-   "ticker": "ORCL",
-   "enCartera": false,
-   "eventos": [
-    "cae_fuerte"
-   ],
-   "precio": 41.6,
-   "rsi14": 39.89,
-   "message_id": 24,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T16:00:24.966Z",
    "ticker": "MA",
@@ -7816,6 +7805,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: El papel rompe mínimos técnicos con RSI en sobreventa (29.76) pero la macro local y Wall Street presionan a la baja. Plan: Mantener BBAR por ahora ya que la posición es menor al 1% y el objetivo es simplificar cartera fuera de Argentina. Riesgo: Profundización de la tendencia bajista en un contexto preelectoral adverso. Confianza: baja",
    "radarTexto": "Los titulares confirman un clima general de bajas en Wall Street y suba del riesgo país al inicio de la semana, condicionado además por la expectativa ante la Reserva Federal y análisis de valor justo. Es probable que este contexto macro y político p",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T19:30:27.146Z",
+   "ticker": "TSM",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 39.22,
+   "rsi14": 35.95,
+   "message_id": 643,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca salida y el precio perfora soportes mientras el mercado duda por los márgenes del nuevo plan de inversión. Plan: Vender todo ahora aprovechando la posición líquida, y recomprarás completo si rompe la resistencia de 56.13 o si cae el 25% extra que pediste. Riesgo: Volatilidad geopolítica en Taiwán y compresión de márgenes por mayores inversiones. Confianza: media",
+   "radarTexto": "RADAR reporta: La caída responde, confirmado, a un desplome general en Taiwán y el índice de semiconductores por la expectativa de la Fed. Es probable que también pese la duda del mercado sobre si el nuevo plan de inversión de 265 mil millones afecta",
    "debatido": true
   }
  ]
