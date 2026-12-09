@@ -30,45 +30,12 @@
   "TSM:stop_ppc_20": "2026-12-09",
   "SPY:en_soporte_3m": "2026-12-09",
   "TSLA:en_soporte_3m": "2026-12-09",
-  "TSLA:cae_fuerte": "2026-12-09"
+  "TSLA:cae_fuerte": "2026-12-09",
+  "TSM:minimo_6m": "2026-12-09",
+  "GOOGL:en_soporte_3m": "2026-12-09",
+  "NVDA:rompe_soporte_3m": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T16:45:16.693Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 13.38,
-   "rsi14": 31.91,
-   "message_id": 27,
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-06T16:45:17.087Z",
-   "ticker": "META",
-   "enCartera": true,
-   "eventos": [
-    "cruza_arriba_sma200"
-   ],
-   "precio": 27.5,
-   "rsi14": 42.26,
-   "message_id": 28,
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-06T16:45:17.319Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 4.13,
-   "rsi14": 27.36,
-   "message_id": 29,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T16:45:17.539Z",
    "ticker": "CEPU",
@@ -7830,6 +7797,54 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Viga marca compra por soporte de tres meses en veinticuatro con veinticinco, ignorando la noticia bajista de SpaceX. Plan: entrada US$ 24,56 · stop US$ 23,50 · objetivo US$ 30,00 Riesgo: Volatilidad extrema por ruptura de medias y posible quema de caja. Confianza: baja",
    "radarTexto": "RADAR: El desplome del 15% semanal confirma que Tesla se hunde tras la caída de las negociaciones de fusión con SpaceX. Es probable que la presión persista por el riesgo de quema de caja futura y la falta de un acuerdo alternativo.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T20:30:28.439Z",
+   "ticker": "TSM",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "minimo_6m"
+   ],
+   "precio": 38.91,
+   "rsi14": 35.32,
+   "message_id": 648,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta bajo las medias móviles por miedo geopolítico y dudas de costos tras la inversión récord. Plan: Vender todo por regla de simplificación de cartera y recomprar recién si rompe resistencia al alza. Riesgo: Tensión geopolítica en Taiwán y compresión de márgenes por gasto récord. Confianza: baja",
+   "radarTexto": "RADAR informando. La caída responde al desplome general de las bolsas taiwanesas y del índice de semiconductores de Filadelfia arrastrados por tensiones geopolíticas y la revisión de envíos a Nvidia. Es confirmado que el mercado se desplomó y que TSM",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T20:30:29.084Z",
+   "ticker": "GOOGL",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 5.05,
+   "rsi14": 40.06,
+   "message_id": 649,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel toca el soporte de tres meses con RSI en zona de acumulación y validación institucional de Berkshire. Plan: entrada US$ 5,05 · stop US$ 4,80 · objetivo US$ 6,40 Riesgo: Tendencia bajista de corto plazo que puede perforar soportes si el mercado general profundiza la corrección. Confianza: media",
+   "radarTexto": "RADAR reportando. Los titulares muestran como confirmado el acuerdo de computación cuántica con el MIT y la fuerte posición de Berkshire Hathaway, mientras que es probable que las proyecciones a 2027 y las recomendaciones de compra impulsen el optimi",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T20:30:29.410Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 5.67,
+   "rsi14": 27.04,
+   "message_id": 650,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de 3 meses operando a 5.67 dólares, presionado por tensiones en la presentación de su reporte financiero 10-Q. Plan: Vender toda la posición en Nvidia ahora y reasignar esos fondos al SPY junto con los nuevos aportes. Riesgo: Profundización de la tendencia bajista actual y retraso regulatorio del balance. Confianza: media",
+   "radarTexto": "RADAR informando. Movimiento confirmado por los titulares: caídas generales del mercado y tensiones por la demorada presentación del reporte financiero 10-Q de Nvidia. Probable: especulaciones sobre si la empresa llegará a cumplir con el plazo límite",
    "debatido": true
   }
  ]

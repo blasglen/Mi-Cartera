@@ -93,12 +93,5 @@
   "libre": false
  },
  "ultimoAviso": {},
- "elegido": {
-  "ticker": "CRM",
-  "partes": [
-   "CRM"
-  ],
-  "nombre": "CRM",
-  "desde": "2026-12-03"
- }
+ "elegido": null
 }
