@@ -20,21 +20,11 @@
   "V:rompe_resistencia_3m": "2026-12-09",
   "AMD:cruza_arriba_sma200": "2026-12-09",
   "CRM:rsi_sobrevendido": "2026-12-09",
-  "ADBE:en_soporte_3m": "2026-12-09"
+  "ADBE:en_soporte_3m": "2026-12-09",
+  "NVDA:en_soporte_3m": "2026-12-09",
+  "NVDA:rsi_sobrevendido": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T15:33:52.703Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 3.84,
-   "rsi14": 31.3,
-   "message_id": 20,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T15:33:52.980Z",
    "ticker": "BMA",
@@ -7793,6 +7783,23 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra en soporte de tres meses con RSI en zona de sobreventa, a pesar de las dudas del mercado sobre inteligencia artificial y crecimiento. Plan: entrada US$ 5.10 · stop US$ 4.50 · objetivo US$ 6.40 Riesgo: Alta volatilidad previa al balance y tendencia bajista de fondo que presiona los precios. Confianza: media",
    "radarTexto": "RADAR Reporte ADBE: Confirmado: La baja del 38 por ciento anual y el desplome reciente ocurren a la espera de balances y por dudas de analistas sobre riesgos de crecimiento y desafíos con la inteligencia artificial, a pesar de reportarse subas en gan",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T16:30:32.103Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m",
+    "rsi_sobrevendido"
+   ],
+   "precio": 5.86,
+   "rsi14": 29.92,
+   "message_id": 638,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebote técnico en soporte de 5.75 con RSI en sobreventa, a pesar de la cautela previa al reporte financiero. Plan: entrada US$ 5.86 · stop US$ 5.50 · objetivo US$ 7.20 Riesgo: Volatilidad extrema por tendencia bajista de mediano plazo y resultados pendientes. Confianza: baja",
+   "radarTexto": "RADAR al habla. Confirmado: rebote técnico tras 5 ruedas a la baja y cautela por el inminente reporte financiero 10-Q. Probable: expectativa de recuperación de corto plazo y especulación sobre los plazos de entrega del balance.",
    "debatido": true
   }
  ]
