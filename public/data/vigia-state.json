@@ -11,8 +11,6 @@
   "YPFD:stop_ppc_30": "2026-12-02",
   "NVDA:stop_ppc_30": "2026-12-03",
   "BABA:stop_ppc_20": "2026-12-03",
-  "NVDA:en_soporte_3m": "2026-12-07",
-  "NVDA:rsi_sobrevendido": "2026-12-07",
   "TSM:en_soporte_3m": "2026-12-09",
   "SPY:cruza_arriba_sma200": "2026-12-09",
   "VIST:en_soporte_3m": "2026-12-09",
@@ -21,21 +19,10 @@
   "UBER:en_soporte_3m": "2026-12-09",
   "V:rompe_resistencia_3m": "2026-12-09",
   "AMD:cruza_arriba_sma200": "2026-12-09",
-  "CRM:rsi_sobrevendido": "2026-12-09"
+  "CRM:rsi_sobrevendido": "2026-12-09",
+  "ADBE:en_soporte_3m": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T15:33:52.406Z",
-   "ticker": "AMD",
-   "enCartera": true,
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 46.79,
-   "rsi14": 34.69,
-   "message_id": 19,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T15:33:52.703Z",
    "ticker": "BBAR",
@@ -7790,6 +7777,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema y soporte clave en 10.49 coinciden con la señal de VIGÍA, mientras el mercado debate si la caída por la guía débil de CRM es oportunidad de entrada o cambio de tendencia. Plan: entrada US$ 10.47 · stop US$ 9.80 · objetivo US$ 14.50 Riesgo: volatilidad tecnológica de corto plazo y ruptura del soporte de 6 meses en 8.57. Confianza: media",
    "radarTexto": "RADAR: La caída del 5 por ciento tras los resultados trimestrales está confirmada por Morningstar debido a una guía débil que opacó el trimestre sólido, mientras que Trefis, Yahoo y Seeking Alpha debaten como probable si el desplome es una oportunida",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T16:15:29.785Z",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 5.1,
+   "rsi14": 35.18,
+   "message_id": 637,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra en soporte de tres meses con RSI en zona de sobreventa, a pesar de las dudas del mercado sobre inteligencia artificial y crecimiento. Plan: entrada US$ 5.10 · stop US$ 4.50 · objetivo US$ 6.40 Riesgo: Alta volatilidad previa al balance y tendencia bajista de fondo que presiona los precios. Confianza: media",
+   "radarTexto": "RADAR Reporte ADBE: Confirmado: La baja del 38 por ciento anual y el desplome reciente ocurren a la espera de balances y por dudas de analistas sobre riesgos de crecimiento y desafíos con la inteligencia artificial, a pesar de reportarse subas en gan",
    "debatido": true
   }
  ]
