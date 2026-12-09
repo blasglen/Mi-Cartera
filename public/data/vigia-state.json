@@ -14,24 +14,12 @@
   "NVDA:en_soporte_3m": "2026-12-07",
   "NVDA:rsi_sobrevendido": "2026-12-07",
   "ADBE:en_soporte_3m": "2026-12-07",
-  "CRM:en_soporte_3m": "2026-12-07",
   "TSM:en_soporte_3m": "2026-12-09",
   "SPY:cruza_arriba_sma200": "2026-12-09",
-  "VIST:en_soporte_3m": "2026-12-09"
+  "VIST:en_soporte_3m": "2026-12-09",
+  "NVDA:minimo_6m": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T14:51:33.709Z",
-   "ticker": "SPY",
-   "enCartera": true,
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 13.08,
-   "rsi14": 41.9,
-   "message_id": 13,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T14:51:33.959Z",
    "ticker": "BBAR",
@@ -7764,6 +7752,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 17.2 dólares con RSI en sobreventa, mientras la nueva alianza tecnológica en Vaca Muerta respalda el mediano plazo pese al ruido local. Plan: Mantener la posición actual, vigilar de cerca y vender entera si pierde los 17.2 dólares para simplificar y limpiar exposición argentina menor al 1 por ciento. Riesgo: Volatilidad geopolítica local y riesgo país al alza que arrastren los activos argentino",
    "radarTexto": "Confirmado: las bajas responden al contexto general del mercado local con suba del riesgo país y mayoría de caídas en Wall Street. Probable: las apuestas de expertos a un rebote electoral y la nueva alianza tecnológica de Vista en Vaca Muerta traccio",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T14:30:30.929Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "minimo_6m"
+   ],
+   "precio": 5.73,
+   "rsi14": 27.48,
+   "message_id": 629,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta tras romper soportes por pánico regulatorio, ignorando los sólidos fundamentos de RADAR. Plan: Vender toda la posición para simplificar cartera y recomprar en un piso confirmado o si estabiliza arriba de la SMA20. Riesgo: Continuar cayendo con fuerza por el contexto bajista de corto plazo y el RSI sobrevendido sin rebote. Confianza: media",
+   "radarTexto": "Confirmado: El desplome responde a temores regulatorios y caídas de mercado mientras inversores esperan el balance y el reporte 10-Q. Probable: Una venta masiva en un mes históricamente malo, aunque hay compras récord y compromisos de suministro por ",
    "debatido": true
   }
  ]
