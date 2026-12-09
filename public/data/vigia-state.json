@@ -15,8 +15,9 @@
   "NVDA:rsi_sobrevendido": "2026-12-07",
   "ADBE:en_soporte_3m": "2026-12-07",
   "CRM:en_soporte_3m": "2026-12-07",
-  "CRM:rsi_sobrevendido": "2026-12-07",
-  "TSM:en_soporte_3m": "2026-12-09"
+  "TSM:en_soporte_3m": "2026-12-09",
+  "SPY:cruza_arriba_sma200": "2026-12-09",
+  "VIST:en_soporte_3m": "2026-12-09"
  },
  "log": [
   {
@@ -7731,6 +7732,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte de tres meses con RSI en zona de sobreventa, mientras la baja responde a ruido sectorial y directivos comprando. Plan: entrada US$ 39.51 · stop US$ 37.50 · objetivo US$ 48.00 Riesgo: Volatilidad geopolítica en Taiwán y profundización de la corrección en semiconductores. Confianza: media",
    "radarTexto": "RADAR reportando. El movimiento bajista se explica por la caída general del sector semiconductores y de la bolsa de Taiwán (confirmado). Es probable que también influya el anuncio de una mega inversión de 265 mil millones de dólares, mientras los dir",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T14:15:29.264Z",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 12.78,
+   "rsi14": 44.18,
+   "message_id": 627,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El SPY cruza al alza la media de 200 ruedas en plena corrección técnica, mientras el mercado debate la concentración tecnológica y busca selectividad. Plan: entrada US$ 12,78 · stop US$ 12,39 · objetivo US$ 13,72 Riesgo: Mayor volatilidad si la rotación sectorial presiona a la baja a las tecnológicas. Confianza: media",
+   "radarTexto": "RADAR. Los titulares no explican el movimiento diario del SPY. Confirmado: se debate la concentración en tecnológicas y las perspectivas para 2027. Probable: rotación de cartera y selectividad fuera del sector tecnológico.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T14:15:29.723Z",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 17.54,
+   "rsi14": 34.99,
+   "message_id": 628,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 17.2 dólares con RSI en sobreventa, mientras la nueva alianza tecnológica en Vaca Muerta respalda el mediano plazo pese al ruido local. Plan: Mantener la posición actual, vigilar de cerca y vender entera si pierde los 17.2 dólares para simplificar y limpiar exposición argentina menor al 1 por ciento. Riesgo: Volatilidad geopolítica local y riesgo país al alza que arrastren los activos argentino",
+   "radarTexto": "Confirmado: las bajas responden al contexto general del mercado local con suba del riesgo país y mayoría de caídas en Wall Street. Probable: las apuestas de expertos a un rebote electoral y la nueva alianza tecnológica de Vista en Vaca Muerta traccio",
    "debatido": true
   }
  ]
