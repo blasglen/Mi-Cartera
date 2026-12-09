@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-08",
- "apertura": true,
+ "fecha": "2026-12-09",
+ "apertura": false,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
