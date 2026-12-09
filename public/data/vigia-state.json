@@ -23,21 +23,10 @@
   "ADBE:en_soporte_3m": "2026-12-09",
   "NVDA:en_soporte_3m": "2026-12-09",
   "NVDA:rsi_sobrevendido": "2026-12-09",
-  "MSFT:en_soporte_3m": "2026-12-09"
+  "MSFT:en_soporte_3m": "2026-12-09",
+  "CRM:rompe_soporte_3m": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T15:45:18.228Z",
-   "ticker": "AMD",
-   "enCartera": true,
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 46.66,
-   "rsi14": 34.56,
-   "message_id": 22,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T15:45:18.766Z",
    "ticker": "COST",
@@ -7805,6 +7794,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza cerca del soporte de tres meses con RSI en zona de sobreventa, mientras busca rebotar por anuncios de seguridad en la nube de IA a pesar de la desaceleración de OpenAI. Plan: entrada US$ 16,11 · stop US$ 15,40 · objetivo US$ 18,50 Riesgo: Volatilidad sectorial tecnológica y profundización de la corrección si perfora la media de 200 ruedas en 15,45. Confianza: media",
    "radarTexto": "RADAR reportando. La baja se explica probablemente por la desaceleración de OpenAI y arrastres del sector, mientras que el intento de rebote responde a anuncios sobre seguridad en la nube de IA y propuestas regulatorias de Brad Smith. No hay datos co",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T17:30:27.226Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 10.37,
+   "rsi14": 28.07,
+   "message_id": 641,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Viga marca no comprar tras romper soporte de tres meses con RSI en sobreventa, y aunque la baja por proyeccion debil parece exagerada, la tendencia es bajista. Plan: entrada US$ 10.37 · stop US$ 9.50 · objetivo US$ 14.00 Riesgo: Alta volatilidad tecnologica, caida de 30 anual y riesgo de que la desaceleracion rompa la tesis de crecimiento a largo plazo. Confianza: baja",
+   "radarTexto": "RADAR: Confirmado por titulares, la baja responde a proyecciones débiles que opacaron un trimestre sólido y generaron una caída inicial del 5 por ciento. Probable, según analistas, que el mercado esté exagerando la venta masiva y el ritmo de crecimie",
    "debatido": true
   }
  ]
