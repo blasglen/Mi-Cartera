@@ -20,22 +20,10 @@
   "CRM:en_soporte_3m": "2026-12-09",
   "UBER:en_soporte_3m": "2026-12-09",
   "V:rompe_resistencia_3m": "2026-12-09",
-  "AMD:cruza_arriba_sma200": "2026-12-09"
+  "AMD:cruza_arriba_sma200": "2026-12-09",
+  "CRM:rsi_sobrevendido": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T15:33:52.156Z",
-   "ticker": "NVDA",
-   "enCartera": true,
-   "eventos": [
-    "rsi_sobrevendido",
-    "cae_fuerte"
-   ],
-   "precio": 8.38,
-   "rsi14": 29.83,
-   "message_id": 18,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T15:33:52.406Z",
    "ticker": "AMD",
@@ -7786,6 +7774,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra técnica cruzando al alza la media de 200 ruedas en 45.38 dólares, absorbiendo el ruido bajista de gaming que marca Radar. Plan: entrada US$ 45.63 · stop US$ 42.00 · objetivo US$ 55.55 Riesgo: Alta volatilidad por debilidad en sector clientes y gaming, con soporte crítico en 42.36 dólares. Confianza: media",
    "radarTexto": "Acá RADAR. Los titulares explican que la baja responde a ventas débiles en gaming y clientes, con la acción 32% abajo de su récord. Es probable que esto pese en el corto plazo, mientras Cathie Wood compró 11 millones apostando al pivot en centros de ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T15:30:29.270Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "rsi_sobrevendido"
+   ],
+   "precio": 10.47,
+   "rsi14": 28.86,
+   "message_id": 636,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema y soporte clave en 10.49 coinciden con la señal de VIGÍA, mientras el mercado debate si la caída por la guía débil de CRM es oportunidad de entrada o cambio de tendencia. Plan: entrada US$ 10.47 · stop US$ 9.80 · objetivo US$ 14.50 Riesgo: volatilidad tecnológica de corto plazo y ruptura del soporte de 6 meses en 8.57. Confianza: media",
+   "radarTexto": "RADAR: La caída del 5 por ciento tras los resultados trimestrales está confirmada por Morningstar debido a una guía débil que opacó el trimestre sólido, mientras que Trefis, Yahoo y Seeking Alpha debaten como probable si el desplome es una oportunida",
    "debatido": true
   }
  ]
