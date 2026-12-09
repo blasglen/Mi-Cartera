@@ -13,28 +13,16 @@
   "BABA:stop_ppc_20": "2026-12-03",
   "NVDA:en_soporte_3m": "2026-12-07",
   "NVDA:rsi_sobrevendido": "2026-12-07",
-  "ADBE:en_soporte_3m": "2026-12-07",
   "TSM:en_soporte_3m": "2026-12-09",
   "SPY:cruza_arriba_sma200": "2026-12-09",
   "VIST:en_soporte_3m": "2026-12-09",
   "NVDA:minimo_6m": "2026-12-09",
   "CRM:en_soporte_3m": "2026-12-09",
   "UBER:en_soporte_3m": "2026-12-09",
-  "V:rompe_resistencia_3m": "2026-12-09"
+  "V:rompe_resistencia_3m": "2026-12-09",
+  "AMD:cruza_arriba_sma200": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T15:33:51.610Z",
-   "ticker": "MU",
-   "enCartera": true,
-   "eventos": [
-    "rsi_sobrevendido"
-   ],
-   "precio": 145.45,
-   "rsi14": 29.64,
-   "message_id": 17,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T15:33:52.156Z",
    "ticker": "NVDA",
@@ -7782,6 +7770,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió resistencia con RSI en 63 y consumo firme en EE.UU., pero VIGÍA marca pausa y no hay historial. Plan: Mantener lo que tiene y ajustar stop loss en US$ 23.70. Riesgo: Corrección técnica de corto plazo tras tocar máximos de 6 meses. Confianza: Media",
    "radarTexto": "RADAR alerta: Los titulares confirman consumo firme en EE.UU. con volumen de pagos arriba 10% según su CEO y fuerte foco inversor en fintechs. Es probable que esto impulse su valor futuro, aunque ningún titular explica directamente la suba de hoy en ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T15:15:24.315Z",
+   "ticker": "AMD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 45.63,
+   "rsi14": 43.45,
+   "message_id": 635,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra técnica cruzando al alza la media de 200 ruedas en 45.38 dólares, absorbiendo el ruido bajista de gaming que marca Radar. Plan: entrada US$ 45.63 · stop US$ 42.00 · objetivo US$ 55.55 Riesgo: Alta volatilidad por debilidad en sector clientes y gaming, con soporte crítico en 42.36 dólares. Confianza: media",
+   "radarTexto": "Acá RADAR. Los titulares explican que la baja responde a ventas débiles en gaming y clientes, con la acción 32% abajo de su récord. Es probable que esto pese en el corto plazo, mientras Cathie Wood compró 11 millones apostando al pivot en centros de ",
    "debatido": true
   }
  ]
