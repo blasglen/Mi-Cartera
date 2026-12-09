@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-09",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -17,21 +17,10 @@
   "TSM:en_soporte_3m": "2026-12-09",
   "SPY:cruza_arriba_sma200": "2026-12-09",
   "VIST:en_soporte_3m": "2026-12-09",
-  "NVDA:minimo_6m": "2026-12-09"
+  "NVDA:minimo_6m": "2026-12-09",
+  "CRM:en_soporte_3m": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T14:51:33.959Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.88,
-   "rsi14": 32.18,
-   "message_id": 14,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T14:51:34.238Z",
    "ticker": "ORCL",
@@ -7768,6 +7757,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta tras romper soportes por pánico regulatorio, ignorando los sólidos fundamentos de RADAR. Plan: Vender toda la posición para simplificar cartera y recomprar en un piso confirmado o si estabiliza arriba de la SMA20. Riesgo: Continuar cayendo con fuerza por el contexto bajista de corto plazo y el RSI sobrevendido sin rebote. Confianza: media",
    "radarTexto": "Confirmado: El desplome responde a temores regulatorios y caídas de mercado mientras inversores esperan el balance y el reporte 10-Q. Probable: Una venta masiva en un mes históricamente malo, aunque hay compras récord y compromisos de suministro por ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T14:45:23.149Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 10.63,
+   "rsi14": 31.96,
+   "message_id": 631,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel cotiza a 10,63 dólares en soporte de tres meses con RSI en zona de sobreventa, y aunque la guía fue débil el castigo parece excesivo. Plan: entrada US$ 10,63 · stop US$ 9,80 · objetivo US$ 14,00 Riesgo: Volatilidad alta por desaceleración en el crecimiento y tendencia bajista de corto plazo. Confianza: media",
+   "radarTexto": "RADAR. CRM cotiza a US$ 10,63 MEP y está en soporte de 3 meses. Confirmado por titulares: la caída reciente responde a una guía débil y una desaceleración en el crecimiento que opacaron los resultados trimestrales, haciendo caer el papel un 5 por cie",
    "debatido": true
   }
  ]
