@@ -16,13 +16,12 @@
   "NVDA:rsi_sobrevendido": "2026-12-07",
   "NVDA:minimo_6m": "2026-12-07",
   "VIST:en_soporte_3m": "2026-12-07",
-  "UBER:en_soporte_3m": "2026-12-07",
   "ADBE:en_soporte_3m": "2026-12-07",
   "CRM:en_soporte_3m": "2026-12-07",
   "CRM:rsi_sobrevendido": "2026-12-07",
   "SPY:en_soporte_3m": "2026-12-07",
-  "NFLX:en_soporte_3m": "2026-12-07",
-  "ORCL:en_soporte_3m": "2026-12-08"
+  "ORCL:en_soporte_3m": "2026-12-08",
+  "TSM:en_soporte_3m": "2026-12-09"
  },
  "log": [
   {
@@ -7721,6 +7720,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte crítico de 33.2 con RSI en sobreventa de 30.65, absorbiendo las demandas a Ellison y dudas sobre OpenAI. Plan: entrada US$ 33.13 · stop US$ 30.00 · objetivo US$ 43.61 Riesgo: Volatilidad extrema por tendencia bajista profunda y ruido regulatorio sobre IA. Confianza: baja",
    "radarTexto": "RADAR: La baja y el desplome de Oracle se explican por recortes de precios objetivo, demandas a Larry Ellison y dudas sobre la desaceleración de OpenAI (confirmado), mientras que analistas debaten si es nueva zona de compra o si seguirá cayendo (prob",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T13:30:26.846Z",
+   "ticker": "TSM",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 39.51,
+   "rsi14": 36.54,
+   "message_id": 626,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte de tres meses con RSI en zona de sobreventa, mientras la baja responde a ruido sectorial y directivos comprando. Plan: entrada US$ 39.51 · stop US$ 37.50 · objetivo US$ 48.00 Riesgo: Volatilidad geopolítica en Taiwán y profundización de la corrección en semiconductores. Confianza: media",
+   "radarTexto": "RADAR reportando. El movimiento bajista se explica por la caída general del sector semiconductores y de la bolsa de Taiwán (confirmado). Es probable que también influya el anuncio de una mega inversión de 265 mil millones de dólares, mientras los dir",
    "debatido": true
   }
  ]
