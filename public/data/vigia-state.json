@@ -27,36 +27,12 @@
   "CRM:rompe_soporte_3m": "2026-12-09",
   "BBAR:en_soporte_3m": "2026-12-09",
   "BBAR:rsi_sobrevendido": "2026-12-09",
-  "TSM:stop_ppc_20": "2026-12-09"
+  "TSM:stop_ppc_20": "2026-12-09",
+  "SPY:en_soporte_3m": "2026-12-09",
+  "TSLA:en_soporte_3m": "2026-12-09",
+  "TSLA:cae_fuerte": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T16:00:24.966Z",
-   "ticker": "MA",
-   "enCartera": false,
-   "eventos": [
-    "rompe_resistencia_3m",
-    "rsi_sobrecomprado"
-   ],
-   "precio": 21.12,
-   "rsi14": 72.66,
-   "message_id": 25,
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-06T16:30:20.321Z",
-   "ticker": "ABNB",
-   "enCartera": false,
-   "eventos": [
-    "rompe_resistencia_3m",
-    "rsi_sobrecomprado",
-    "sube_fuerte"
-   ],
-   "precio": 13.35,
-   "rsi14": 70.34,
-   "message_id": 26,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T16:45:16.693Z",
    "ticker": "MELI",
@@ -7821,6 +7797,39 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca salida y el precio perfora soportes mientras el mercado duda por los márgenes del nuevo plan de inversión. Plan: Vender todo ahora aprovechando la posición líquida, y recomprarás completo si rompe la resistencia de 56.13 o si cae el 25% extra que pediste. Riesgo: Volatilidad geopolítica en Taiwán y compresión de márgenes por mayores inversiones. Confianza: media",
    "radarTexto": "RADAR reporta: La caída responde, confirmado, a un desplome general en Taiwán y el índice de semiconductores por la expectativa de la Fed. Es probable que también pese la duda del mercado sobre si el nuevo plan de inversión de 265 mil millones afecta",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T20:15:23.623Z",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 12.59,
+   "rsi14": 39.23,
+   "message_id": 646,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca soporte crítico en 12.39 frente al nerviosismo por tasas de la Fed. Plan: entrada US$ 101.50 en SPY · stop US$ 12.00 · objetivo US$ 13.72 Riesgo: Volatilidad alcista por la Fed y tendencia bajista de corto plazo. Confianza: media",
+   "radarTexto": "RADAR reportando. El S&P 500 opera a la baja antes de la decisión de la Fed, presionado por la cautela de los traders que se preparan para una suba de tasas (confirmado por Bloomberg y Yahoo Finance). El rebote de Nvidia no logró sostener al mercado ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T20:15:24.126Z",
+   "ticker": "TSLA",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m",
+    "cae_fuerte"
+   ],
+   "precio": 24.56,
+   "rsi14": 38.64,
+   "message_id": 647,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Viga marca compra por soporte de tres meses en veinticuatro con veinticinco, ignorando la noticia bajista de SpaceX. Plan: entrada US$ 24,56 · stop US$ 23,50 · objetivo US$ 30,00 Riesgo: Volatilidad extrema por ruptura de medias y posible quema de caja. Confianza: baja",
+   "radarTexto": "RADAR: El desplome del 15% semanal confirma que Tesla se hunde tras la caída de las negociaciones de fusión con SpaceX. Es probable que la presión persista por el riesgo de quema de caja futura y la falta de un acuerdo alternativo.",
    "debatido": true
   }
  ]
