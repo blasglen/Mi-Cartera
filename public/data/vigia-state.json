@@ -18,34 +18,11 @@
   "SPY:cruza_arriba_sma200": "2026-12-09",
   "VIST:en_soporte_3m": "2026-12-09",
   "NVDA:minimo_6m": "2026-12-09",
-  "CRM:en_soporte_3m": "2026-12-09"
+  "CRM:en_soporte_3m": "2026-12-09",
+  "UBER:en_soporte_3m": "2026-12-09",
+  "V:rompe_resistencia_3m": "2026-12-09"
  },
  "log": [
-  {
-   "ts": "2026-11-06T14:51:34.238Z",
-   "ticker": "ORCL",
-   "enCartera": false,
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 41.96,
-   "rsi14": 40.46,
-   "message_id": 15,
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-06T14:51:34.486Z",
-   "ticker": "PANW",
-   "enCartera": false,
-   "eventos": [
-    "en_soporte_3m",
-    "cae_fuerte"
-   ],
-   "precio": 6.93,
-   "rsi14": 36.18,
-   "message_id": 16,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T15:33:51.610Z",
    "ticker": "MU",
@@ -7773,6 +7750,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel cotiza a 10,63 dólares en soporte de tres meses con RSI en zona de sobreventa, y aunque la guía fue débil el castigo parece excesivo. Plan: entrada US$ 10,63 · stop US$ 9,80 · objetivo US$ 14,00 Riesgo: Volatilidad alta por desaceleración en el crecimiento y tendencia bajista de corto plazo. Confianza: media",
    "radarTexto": "RADAR. CRM cotiza a US$ 10,63 MEP y está en soporte de 3 meses. Confirmado por titulares: la caída reciente responde a una guía débil y una desaceleración en el crecimiento que opacaron los resultados trimestrales, haciendo caer el papel un 5 por cie",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T15:00:34.095Z",
+   "ticker": "UBER",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 33.14,
+   "rsi14": 35.72,
+   "message_id": 633,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca piso de rango en soporte de tres meses con RSI en sobreventa, aunque Wall Street recortó a Vender por riesgo de robotaxis",
+   "radarTexto": "RADAR al habla. Confirmado: la baja a mínimos de 52 semanas responde a rebajas de calificación a Vender por el riesgo de vehículos autónomos y prudencia de Wall Street. Probable: la caída se acentúa por temores de disrupción tecnológica pese al nuevo",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-09T15:00:34.514Z",
+   "ticker": "V",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 25.93,
+   "rsi14": 63.12,
+   "message_id": 634,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió resistencia con RSI en 63 y consumo firme en EE.UU., pero VIGÍA marca pausa y no hay historial. Plan: Mantener lo que tiene y ajustar stop loss en US$ 23.70. Riesgo: Corrección técnica de corto plazo tras tocar máximos de 6 meses. Confianza: Media",
+   "radarTexto": "RADAR alerta: Los titulares confirman consumo firme en EE.UU. con volumen de pagos arriba 10% según su CEO y fuerte foco inversor en fintechs. Es probable que esto impulse su valor futuro, aunque ningún titular explica directamente la suba de hoy en ",
    "debatido": true
   }
  ]
