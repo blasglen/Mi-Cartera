@@ -29,36 +29,11 @@
   "ADBE:en_soporte_3m": "2026-12-10",
   "MELI:stop_ppc_20": "2026-12-10",
   "GOOGL:stop_ppc_20": "2026-12-10",
-  "NVDA:rsi_sobrevendido": "2026-12-10"
+  "NVDA:rsi_sobrevendido": "2026-12-10",
+  "MSFT:rompe_soporte_3m": "2026-12-10",
+  "NVDA:en_soporte_3m": "2026-12-10"
  },
  "log": [
-  {
-   "ts": "2026-11-07T03:40:28.792Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "stop_ppc_30",
-    "minimo_6m"
-   ],
-   "precio": 3.7,
-   "rsi14": 28.58,
-   "message_id": 67,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-07T03:40:32.299Z",
-   "ticker": "BMA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 6.1,
-   "rsi14": 32.08,
-   "message_id": 69,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-09T13:01:08.746Z",
    "ticker": "MELI",
@@ -7887,6 +7862,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema cerca del soporte y ruido corporativo exagerado que castiga de más a un líder en tendencia bajista. Plan: entrada US$ 5,59 · stop US$ 4,90 · objetivo US$ 8,00 Riesgo: volatilidad alta por desconfianza temporal de mercado y ruido político. Confianza: baja",
    "radarTexto": "RADAR reportando. Confirmado por titulares: el balance 10-Q demorado disipó el peor escenario pero el alivio duró poco, sumado al escándalo de Jensen Huang que recorta sus acciones y sueldo a un dólar, y ruido político por cuentas de Trump operando e",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T18:00:30.774Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 15.67,
+   "rsi14": 31.16,
+   "message_id": 669,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca ruptura de soporte de 3 meses con RSI en 31 y dudas sobre Copilot confirmadas por Cleveland Research. Plan: Vender toda la posición en MSFT por pérdida de soporte y recomprar recién si supera la SMA50 en 17.95 dólares. Riesgo: Vender en zona cercana al soporte histórico de 15.44 y sufrir un rebote técnico inmediato por sobreventa. Confianza: baja",
+   "radarTexto": "Acá RADAR. Lo que explica la baja de MSFT según los titulares es, confirmado, dudas de Cleveland Research sobre Microsoft 365 y Copilot; y probable, toma de ganancias o castigo del mercado pese al rebote tras la propuesta de Brad Smith y el pago de d",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T18:00:31.194Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 5.57,
+   "rsi14": 29.86,
+   "message_id": 670,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte crítico de tres meses con RSI en sobreventa extrema de 29, desafiando el ruido político y las demoras operativas. Plan: entrada US$ 5,57 · stop US$ 5,10 · objetivo US$ 8,45 Riesgo: Alta volatilidad por ruptura de medias móviles largas y cautela institucional hasta 2027. Confianza: baja",
+   "radarTexto": "RADAR al habla. Los titulares confirman que el rally de Jensen Huang se desvaneció y la empresa emitió advertencias internas, sumado a ruido político por operaciones de Trump y demoras en balances. Es probable que esto alimente la cautela de Wall Str",
    "debatido": true
   }
  ]
