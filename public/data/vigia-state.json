@@ -26,24 +26,10 @@
   "MU:sube_fuerte": "2026-12-10",
   "ABNB:rompe_resistencia_3m": "2026-12-10",
   "MSFT:en_soporte_3m": "2026-12-10",
-  "ADBE:en_soporte_3m": "2026-12-10"
+  "ADBE:en_soporte_3m": "2026-12-10",
+  "MELI:stop_ppc_20": "2026-12-10"
  },
  "log": [
-  {
-   "ts": "2026-11-07T03:40:27.234Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "stop_ppc_20",
-    "minimo_6m"
-   ],
-   "precio": 4.07,
-   "rsi14": 25.55,
-   "message_id": 62,
-   "analista": "SEÑAL DE VENTA",
-   "debatido": true
-  },
   {
    "ts": "2026-11-07T03:40:27.549Z",
    "ticker": "CEPU",
@@ -7881,6 +7867,18 @@
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca compra en soporte pero la noticia confirma miedo estructural por IA y mal pronóstico. Plan: entrada US$ 4,94 · stop US$ 4,50 · objetivo US$ 6,00 Riesgo: Destrucción de valor por disrupción de inteligencia artificial sin piso claro de precio. Confianza: baja",
    "radarTexto": "Confirmado: Adobe se hunde un 38% anual y cae fuerte esta semana porque su pronóstico de ingresos para 2027 decepcionó a Wall Street. Probable: la caída se acelera por el temor a la amenaza de la inteligencia artificial y la admisión del nuevo CEO de",
    "debatido": true
+  },
+  {
+   "ts": "2026-12-10T15:30:31.798Z",
+   "ticker": "MELI",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 12.54,
+   "rsi14": 37.85,
+   "message_id": 666
   }
  ]
 }
