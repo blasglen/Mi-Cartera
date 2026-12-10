@@ -20,21 +20,10 @@
   "BBAR:en_soporte_3m": "2026-12-10",
   "TSM:stop_ppc_20": "2026-12-10",
   "CRM:rompe_soporte_3m": "2026-12-10",
-  "CRM:en_soporte_3m": "2026-12-10"
+  "CRM:en_soporte_3m": "2026-12-10",
+  "AMD:cruza_arriba_sma200": "2026-12-10"
  },
  "log": [
-  {
-   "ts": "2026-11-06T17:45:17.795Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "eventos": [
-    "rsi_sobrevendido"
-   ],
-   "precio": 3.76,
-   "rsi14": 29.77,
-   "message_id": 35,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T17:45:18.217Z",
    "ticker": "BMA",
@@ -7852,6 +7841,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en zona de sobreventa extrema perforando soporte clave tras guías débiles y venta de insiders. Plan: entrada US$ 10.12 · stop US$ 8.50 · objetivo US$ 14.94 Riesgo: Alta volatilidad por deterioro temporal del flujo de caja y castigo sectorial. Confianza: baja",
    "radarTexto": "RADAR reportando. Confirmado: la caída responde a guías débiles tras el último balance, ventas internas de acciones (co-fundador) y dudas sobre el flujo de caja. Probable: presión general por rotación hacia competidores y castigo a la baja pese a apu",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T14:30:34.278Z",
+   "ticker": "AMD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 45.49,
+   "rsi14": 43.38,
+   "message_id": 658,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebota sobre la SMA de 200 respaldada por el soporte trimestral y el apetito institucional, absorbiendo el castigo en gaming con su apuesta a centros de datos. Plan: entrada US$ 45.49 · stop US$ 42.00 · objetivo US$ 55.00 Riesgo: Alta volatilidad tecnológica y compresión de múltiplos si el mercado profundiza la corrección. Confianza: media",
+   "radarTexto": "RADAR reportando. AMD operando a US$ 45,49 MEP. Confirmado por titulares: caídas recientes vinculadas a menor venta en gaming y bajas generales, compensadas en parte por compra de Cathie Wood. Probable: ajuste de la acción (-32% desde máximos) centrá",
    "debatido": true
   }
  ]
