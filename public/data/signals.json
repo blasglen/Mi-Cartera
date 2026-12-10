@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T13:15:22.443Z",
+ "updatedAt": "2026-12-10T13:30:25.095Z",
  "modo": "en vivo (horario de mercado)",
  "moneda": "USD",
  "nota": "Precios en DÓLARES MEP: precio BYMA en pesos / dólar MEP de cada día (mismo criterio que Balanz). Bonos por 1 VN. Cripto en USD. RSI de Wilder 14 ruedas. Rango 6m = últimas 126 ruedas.",
@@ -57,24 +57,24 @@
    }
   },
   "AMD": {
-   "precio": 45.45,
+   "precio": 45.39,
    "fuente": "en vivo (IOL)",
    "tendencia": "corrección dentro de tendencia alcista",
-   "sma20": 49.46,
+   "sma20": 49.45,
    "sma50": 55.47,
    "sma200": 45.36,
-   "rsi14": 43.32,
+   "rsi14": 43.23,
    "rsi_lectura": "neutral",
-   "var_1d_pct": 1.21,
-   "var_1s_pct": -0.1,
-   "var_1m_pct": -3.06,
-   "var_3m_pct": -9.14,
-   "var_12m_pct": 103.53,
+   "var_1d_pct": 1.08,
+   "var_1s_pct": -0.23,
+   "var_1m_pct": -3.19,
+   "var_3m_pct": -9.26,
+   "var_12m_pct": 103.26,
    "rango_6m": {
     "min": 42.52,
     "max": 67.67
    },
-   "dist_max_6m_pct": -32.84,
+   "dist_max_6m_pct": -32.93,
    "soporte_1m": 42.52,
    "resistencia_1m": 61.89,
    "soporte_3m": 42.52,
@@ -89,11 +89,11 @@
     "resistencia_3m": 67.67
    },
    "dia": {
-    "maximo": 45.85,
-    "minimo": 43.17,
+    "maximo": 45.39,
+    "minimo": 45.39,
     "cierre_anterior": 45.45,
-    "volumen_ars": 3122743875,
-    "actualizado": "2026-12-09T18:00:00.933"
+    "volumen_ars": 228000,
+    "actualizado": "2026-12-10T10:30:17-03:00"
    }
   },
   "CEPU": {
@@ -129,11 +129,11 @@
     "resistencia_3m": 1.5
    },
    "dia": {
-    "maximo": 1.12,
-    "minimo": 1.07,
+    "maximo": 1.1,
+    "minimo": 1.1,
     "cierre_anterior": 1.1,
-    "volumen_ars": 2970728948,
-    "actualizado": "2026-12-09T18:00:01.977"
+    "volumen_ars": 18360,
+    "actualizado": "2026-12-10T10:30:18-03:00"
    }
   },
   "TSM": {
@@ -169,11 +169,11 @@
     "resistencia_3m": 56.46
    },
    "dia": {
-    "maximo": 39.88,
-    "minimo": 38.49,
-    "cierre_anterior": 39.51,
-    "volumen_ars": 1368600675,
-    "actualizado": "2026-12-09T18:00:00.803"
+    "maximo": 39.51,
+    "minimo": 39.51,
+    "cierre_anterior": 39.29,
+    "volumen_ars": 66150,
+    "actualizado": "2026-12-10T10:30:06-03:00"
    }
   },
   "BABA": {
@@ -249,35 +249,35 @@
     "resistencia_3m": 6.41
    },
    "dia": {
-    "maximo": 5.15,
-    "minimo": 5.03,
+    "maximo": 5.14,
+    "minimo": 5.1,
     "cierre_anterior": 5.1,
-    "volumen_ars": 4081584505,
-    "actualizado": "2026-12-09T18:00:00.377"
+    "volumen_ars": 858785,
+    "actualizado": "2026-12-10T10:30:19-03:00"
    }
   },
   "MSFT": {
-   "precio": 15.95,
+   "precio": 15.73,
    "fuente": "en vivo (IOL)",
    "tendencia": "corrección dentro de tendencia alcista",
-   "sma20": 17.32,
-   "sma50": 17.96,
+   "sma20": 17.31,
+   "sma50": 17.95,
    "sma200": 15.45,
-   "rsi14": 33.16,
+   "rsi14": 31.59,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -0.54,
-   "var_1s_pct": -6.59,
-   "var_1m_pct": -14.28,
-   "var_3m_pct": -7.52,
-   "var_12m_pct": -2.95,
+   "var_1d_pct": -1.88,
+   "var_1s_pct": -7.85,
+   "var_1m_pct": -15.44,
+   "var_3m_pct": -8.77,
+   "var_12m_pct": -4.26,
    "rango_6m": {
     "min": 12.07,
     "max": 19.56
    },
-   "dist_max_6m_pct": -18.49,
-   "soporte_1m": 15.84,
+   "dist_max_6m_pct": -19.59,
+   "soporte_1m": 15.73,
    "resistencia_1m": 18.75,
-   "soporte_3m": 15.84,
+   "soporte_3m": 15.73,
    "resistencia_3m": 19.56,
    "previo": {
     "cierre": 16.03,
@@ -289,11 +289,11 @@
     "resistencia_3m": 19.56
    },
    "dia": {
-    "maximo": 16.4,
-    "minimo": 15.84,
-    "cierre_anterior": 15.95,
-    "volumen_ars": 2445982320,
-    "actualizado": "2026-12-09T18:00:00.587"
+    "maximo": 15.94,
+    "minimo": 15.73,
+    "cierre_anterior": 15.94,
+    "volumen_ars": 501140,
+    "actualizado": "2026-12-10T10:30:12-03:00"
    }
   },
   "PFE": {
@@ -369,11 +369,11 @@
     "resistencia_3m": 17.16
    },
    "dia": {
-    "maximo": 13.07,
-    "minimo": 12.54,
+    "maximo": 12.67,
+    "minimo": 12.67,
     "cierre_anterior": 12.67,
-    "volumen_ars": 4097494660,
-    "actualizado": "2026-12-09T18:00:00.603"
+    "volumen_ars": 212200,
+    "actualizado": "2026-12-10T10:30:18-03:00"
    }
   },
   "META": {
@@ -417,24 +417,24 @@
    }
   },
   "SPY": {
-   "precio": 12.62,
+   "precio": 12.66,
    "fuente": "en vivo (IOL)",
    "tendencia": "bajista (abajo de todas las medias)",
-   "sma20": 12.88,
+   "sma20": 12.89,
    "sma50": 13.21,
    "sma200": 12.74,
-   "rsi14": 42.33,
+   "rsi14": 43.11,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -0.07,
-   "var_1s_pct": -2.12,
-   "var_1m_pct": -2.35,
-   "var_3m_pct": -6.01,
-   "var_12m_pct": 7.75,
+   "var_1d_pct": 0.21,
+   "var_1s_pct": -1.84,
+   "var_1m_pct": -2.07,
+   "var_3m_pct": -5.75,
+   "var_12m_pct": 8.06,
    "rango_6m": {
     "min": 11.89,
     "max": 13.64
    },
-   "dist_max_6m_pct": -7.48,
+   "dist_max_6m_pct": -7.22,
    "soporte_1m": 11.89,
    "resistencia_1m": 13.41,
    "soporte_3m": 11.89,
@@ -455,32 +455,32 @@
     }
    ],
    "dia": {
-    "maximo": 12.7,
-    "minimo": 12.48,
+    "maximo": 12.66,
+    "minimo": 12.66,
     "cierre_anterior": 12.62,
-    "volumen_ars": 7074984620,
-    "actualizado": "2026-12-09T18:00:01.11"
+    "volumen_ars": 4979650,
+    "actualizado": "2026-12-10T10:30:20-03:00"
    }
   },
   "VIST": {
-   "precio": 17.7,
+   "precio": 17.62,
    "fuente": "en vivo (IOL)",
    "tendencia": "bajista (abajo de todas las medias)",
    "sma20": 18.47,
    "sma50": 21.73,
    "sma200": 23.08,
-   "rsi14": 35.6,
+   "rsi14": 34.82,
    "rsi_lectura": "neutral",
-   "var_1d_pct": 2.28,
-   "var_1s_pct": -3.17,
-   "var_1m_pct": -12.27,
-   "var_3m_pct": -30.77,
-   "var_12m_pct": 0.58,
+   "var_1d_pct": 1.8,
+   "var_1s_pct": -3.63,
+   "var_1m_pct": -12.68,
+   "var_3m_pct": -31.09,
+   "var_12m_pct": 0.11,
    "rango_6m": {
     "min": 17.15,
     "max": 27.38
    },
-   "dist_max_6m_pct": -35.35,
+   "dist_max_6m_pct": -35.66,
    "soporte_1m": 17.15,
    "resistencia_1m": 20.18,
    "soporte_3m": 17.15,
@@ -495,32 +495,32 @@
     "resistencia_3m": 27.38
    },
    "dia": {
-    "maximo": 17.81,
-    "minimo": 17.16,
+    "maximo": 17.62,
+    "minimo": 17.62,
     "cierre_anterior": 17.7,
-    "volumen_ars": 2384689840,
-    "actualizado": "2026-12-09T18:00:00.867"
+    "volumen_ars": 590000,
+    "actualizado": "2026-12-10T10:30:06-03:00"
    }
   },
   "GGAL": {
-   "precio": 2.85,
+   "precio": 2.86,
    "fuente": "en vivo (IOL)",
    "tendencia": "bajista (abajo de todas las medias)",
    "sma20": 2.91,
    "sma50": 3.39,
    "sma200": 4.44,
-   "rsi14": 40.47,
+   "rsi14": 40.77,
    "rsi_lectura": "neutral",
-   "var_1d_pct": 0,
-   "var_1s_pct": 1.02,
-   "var_1m_pct": -7.92,
-   "var_3m_pct": -38.48,
-   "var_12m_pct": -44.25,
+   "var_1d_pct": 0.21,
+   "var_1s_pct": 1.24,
+   "var_1m_pct": -7.72,
+   "var_3m_pct": -38.35,
+   "var_12m_pct": -44.14,
    "rango_6m": {
     "min": 2.61,
     "max": 5.81
    },
-   "dist_max_6m_pct": -50.9,
+   "dist_max_6m_pct": -50.8,
    "soporte_1m": 2.61,
    "resistencia_1m": 3.17,
    "soporte_3m": 2.61,
@@ -535,11 +535,11 @@
     "resistencia_3m": 4.65
    },
    "dia": {
-    "maximo": 2.93,
-    "minimo": 2.78,
+    "maximo": 2.86,
+    "minimo": 2.86,
     "cierre_anterior": 2.85,
-    "volumen_ars": 16812435692.5,
-    "actualizado": "2026-12-09T18:00:01.99"
+    "volumen_ars": 4782.5,
+    "actualizado": "2026-12-10T10:30:09-03:00"
    }
   },
   "MU": {
@@ -583,24 +583,24 @@
    }
   },
   "AMZN": {
-   "precio": 1.86,
+   "precio": 1.83,
    "fuente": "en vivo (IOL)",
-   "tendencia": "alcista con retroceso de corto plazo",
+   "tendencia": "corrección dentro de tendencia alcista",
    "sma20": 1.88,
    "sma50": 1.86,
    "sma200": 1.78,
-   "rsi14": 49.23,
+   "rsi14": 46.36,
    "rsi_lectura": "neutral",
-   "var_1d_pct": 0.52,
-   "var_1s_pct": -1.62,
-   "var_1m_pct": -1.54,
-   "var_3m_pct": -1.41,
-   "var_12m_pct": 14.4,
+   "var_1d_pct": -1.09,
+   "var_1s_pct": -3.19,
+   "var_1m_pct": -3.12,
+   "var_3m_pct": -2.98,
+   "var_12m_pct": 12.56,
    "rango_6m": {
     "min": 1.62,
     "max": 2.04
    },
-   "dist_max_6m_pct": -8.54,
+   "dist_max_6m_pct": -10,
    "soporte_1m": 1.76,
    "resistencia_1m": 1.97,
    "soporte_3m": 1.76,
@@ -615,11 +615,11 @@
     "resistencia_3m": 1.97
    },
    "dia": {
-    "maximo": 1.88,
-    "minimo": 1.84,
+    "maximo": 1.83,
+    "minimo": 1.83,
     "cierre_anterior": 1.86,
-    "volumen_ars": 1326998142.5,
-    "actualizado": "2026-12-09T18:00:00.85"
+    "volumen_ars": 1115317.5,
+    "actualizado": "2026-12-10T10:30:19-03:00"
    }
   },
   "BBAR": {
@@ -669,18 +669,18 @@
    "sma20": 5.57,
    "sma50": 6.24,
    "sma200": 7.88,
-   "rsi14": 43.58,
+   "rsi14": 43.45,
    "rsi_lectura": "neutral",
-   "var_1d_pct": 0,
-   "var_1s_pct": 2.94,
-   "var_1m_pct": -9.08,
-   "var_3m_pct": -32.79,
-   "var_12m_pct": -37.5,
+   "var_1d_pct": -0.11,
+   "var_1s_pct": 2.83,
+   "var_1m_pct": -9.18,
+   "var_3m_pct": -32.86,
+   "var_12m_pct": -37.57,
    "rango_6m": {
     "min": 5.13,
     "max": 10.45
    },
-   "dist_max_6m_pct": -46.98,
+   "dist_max_6m_pct": -47.04,
    "soporte_1m": 5.13,
    "resistencia_1m": 6.1,
    "soporte_3m": 5.13,
@@ -695,11 +695,11 @@
     "resistencia_3m": 8.25
    },
    "dia": {
-    "maximo": 5.63,
-    "minimo": 5.37,
-    "cierre_anterior": 5.54,
-    "volumen_ars": 7792789000,
-    "actualizado": "2026-12-09T18:00:01.967"
+    "maximo": 5.54,
+    "minimo": 5.54,
+    "cierre_anterior": 5.55,
+    "volumen_ars": 556200,
+    "actualizado": "2026-12-10T10:30:14-03:00"
    }
   },
   "GD35": {
@@ -842,24 +842,24 @@
    }
   },
   "QQQ": {
-   "precio": 34.09,
+   "precio": 34.28,
    "fuente": "en vivo (IOL)",
    "tendencia": "bajista (abajo de todas las medias)",
-   "sma20": 34.66,
-   "sma50": 36.68,
+   "sma20": 34.67,
+   "sma50": 36.69,
    "sma200": 35.55,
-   "rsi14": 43.49,
+   "rsi14": 44.66,
    "rsi_lectura": "neutral",
-   "var_1d_pct": 0.77,
-   "var_1s_pct": -1.91,
-   "var_1m_pct": -1.32,
-   "var_3m_pct": -9.81,
-   "var_12m_pct": 6.63,
+   "var_1d_pct": 1.34,
+   "var_1s_pct": -1.35,
+   "var_1m_pct": -0.76,
+   "var_3m_pct": -9.3,
+   "var_12m_pct": 7.23,
    "rango_6m": {
     "min": 31.52,
     "max": 39.7
    },
-   "dist_max_6m_pct": -14.14,
+   "dist_max_6m_pct": -13.65,
    "soporte_1m": 31.52,
    "resistencia_1m": 36.54,
    "soporte_3m": 31.52,
@@ -874,32 +874,32 @@
     "resistencia_3m": 39.7
    },
    "dia": {
-    "maximo": 34.3,
-    "minimo": 33.6,
+    "maximo": 34.52,
+    "minimo": 34.28,
     "cierre_anterior": 34.09,
-    "volumen_ars": 3031554875,
-    "actualizado": "2026-12-09T18:00:01.113"
+    "volumen_ars": 2999600,
+    "actualizado": "2026-12-10T10:30:17-03:00"
    }
   },
   "NVDA": {
-   "precio": 5.74,
+   "precio": 5.84,
    "fuente": "en vivo (IOL)",
    "tendencia": "bajista (abajo de todas las medias)",
-   "sma20": 6.7,
+   "sma20": 6.71,
    "sma50": 8.46,
    "sma200": 8.71,
-   "rsi14": 31.05,
+   "rsi14": 32.72,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -0.01,
-   "var_1s_pct": -14.24,
-   "var_1m_pct": -30.15,
-   "var_3m_pct": -43.15,
-   "var_12m_pct": -26,
+   "var_1d_pct": 1.76,
+   "var_1s_pct": -12.72,
+   "var_1m_pct": -28.91,
+   "var_3m_pct": -42.14,
+   "var_12m_pct": -24.69,
    "rango_6m": {
     "min": 5.47,
     "max": 10.42
    },
-   "dist_max_6m_pct": -44.97,
+   "dist_max_6m_pct": -44,
    "soporte_1m": 5.47,
    "resistencia_1m": 8.21,
    "soporte_3m": 5.47,
@@ -914,11 +914,11 @@
     "resistencia_3m": 10.42
    },
    "dia": {
-    "maximo": 5.86,
-    "minimo": 5.63,
+    "maximo": 5.84,
+    "minimo": 5.8,
     "cierre_anterior": 5.74,
-    "volumen_ars": 20603664860,
-    "actualizado": "2026-12-09T18:00:01.107"
+    "volumen_ars": 6215950,
+    "actualizado": "2026-12-10T10:30:21-03:00"
    }
   },
   "KO": {
@@ -1054,24 +1054,24 @@
    }
   },
   "MCD": {
-   "precio": 12.31,
+   "precio": 12.03,
    "fuente": "en vivo (data912)",
-   "tendencia": "alcista (arriba de todas las medias)",
-   "sma20": 12.19,
-   "sma50": 11.29,
+   "tendencia": "rebote dentro de tendencia bajista",
+   "sma20": 12.18,
+   "sma50": 11.28,
    "sma200": 12.07,
-   "rsi14": 57.45,
+   "rsi14": 51.84,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -0.4,
-   "var_1s_pct": 0.91,
-   "var_1m_pct": 1.53,
-   "var_3m_pct": 9.6,
-   "var_12m_pct": -7.13,
+   "var_1d_pct": -2.62,
+   "var_1s_pct": -1.34,
+   "var_1m_pct": -0.73,
+   "var_3m_pct": 7.16,
+   "var_12m_pct": -9.2,
    "rango_6m": {
     "min": 10.05,
     "max": 12.51
    },
-   "dist_max_6m_pct": -1.61,
+   "dist_max_6m_pct": -3.81,
    "soporte_1m": 11.13,
    "resistencia_1m": 12.51,
    "soporte_3m": 10.05,
@@ -1907,24 +1907,24 @@
    }
   },
   "NFLX": {
-   "precio": 1.31,
+   "precio": 1.32,
    "fuente": "en vivo (IOL)",
-   "tendencia": "bajista (abajo de todas las medias)",
+   "tendencia": "bajista con rebote de corto plazo",
    "sma20": 1.32,
    "sma50": 1.41,
    "sma200": 1.7,
-   "rsi14": 43.19,
+   "rsi14": 46.26,
    "rsi_lectura": "neutral",
-   "var_1d_pct": 0,
-   "var_1s_pct": -1.35,
-   "var_1m_pct": -5.94,
-   "var_3m_pct": -21.11,
-   "var_12m_pct": -36.7,
+   "var_1d_pct": 1.42,
+   "var_1s_pct": 0.04,
+   "var_1m_pct": -4.61,
+   "var_3m_pct": -19.99,
+   "var_12m_pct": -35.8,
    "rango_6m": {
     "min": 1.21,
     "max": 1.79
    },
-   "dist_max_6m_pct": -27.18,
+   "dist_max_6m_pct": -26.15,
    "soporte_1m": 1.21,
    "resistencia_1m": 1.42,
    "soporte_3m": 1.21,
@@ -1946,10 +1946,10 @@
    ],
    "dia": {
     "maximo": 1.32,
-    "minimo": 1.28,
-    "cierre_anterior": 1.31,
-    "volumen_ars": 250112089,
-    "actualizado": "2026-12-09T18:00:00.827"
+    "minimo": 1.32,
+    "cierre_anterior": 1.3,
+    "volumen_ars": 11085,
+    "actualizado": "2026-12-10T10:30:20-03:00"
    }
   },
   "UBER": {
@@ -2106,27 +2106,27 @@
    }
   },
   "ADBE": {
-   "precio": 4.95,
+   "precio": 4.7,
    "fuente": "en vivo (IOL)",
    "tendencia": "bajista (abajo de todas las medias)",
-   "sma20": 5.44,
+   "sma20": 5.42,
    "sma50": 5.67,
    "sma200": 5.77,
-   "rsi14": 33.73,
-   "rsi_lectura": "neutral",
-   "var_1d_pct": 0,
-   "var_1s_pct": -7.32,
-   "var_1m_pct": -13.52,
-   "var_3m_pct": -17.96,
-   "var_12m_pct": -38.3,
+   "rsi14": 29.44,
+   "rsi_lectura": "sobrevendido",
+   "var_1d_pct": -5.07,
+   "var_1s_pct": -12.02,
+   "var_1m_pct": -17.9,
+   "var_3m_pct": -22.12,
+   "var_12m_pct": -41.43,
    "rango_6m": {
     "min": 4.51,
     "max": 6.91
    },
-   "dist_max_6m_pct": -28.44,
-   "soporte_1m": 4.95,
+   "dist_max_6m_pct": -32.07,
+   "soporte_1m": 4.7,
    "resistencia_1m": 5.93,
-   "soporte_3m": 4.95,
+   "soporte_3m": 4.7,
    "resistencia_3m": 6.48,
    "previo": {
     "cierre": 4.95,
@@ -2138,11 +2138,11 @@
     "resistencia_3m": 6.48
    },
    "dia": {
-    "maximo": 5.21,
-    "minimo": 4.92,
+    "maximo": 4.76,
+    "minimo": 4.7,
     "cierre_anterior": 4.95,
-    "volumen_ars": 753350145,
-    "actualizado": "2026-12-09T18:00:01.273"
+    "volumen_ars": 11324020,
+    "actualizado": "2026-12-10T10:30:17-03:00"
    }
   },
   "INTC": {
@@ -2278,24 +2278,24 @@
    }
   },
   "PG": {
-   "precio": 12.3,
+   "precio": 12.24,
    "fuente": "en vivo (data912)",
    "tendencia": "alcista (arriba de todas las medias)",
    "sma20": 12.11,
    "sma50": 11.37,
    "sma200": 10.48,
-   "rsi14": 65.54,
+   "rsi14": 62.48,
    "rsi_lectura": "neutral",
-   "var_1d_pct": 0,
-   "var_1s_pct": 0.74,
-   "var_1m_pct": 6.06,
-   "var_3m_pct": 24.03,
-   "var_12m_pct": 29.42,
+   "var_1d_pct": -0.53,
+   "var_1s_pct": 0.21,
+   "var_1m_pct": 5.49,
+   "var_3m_pct": 23.37,
+   "var_12m_pct": 28.73,
    "rango_6m": {
     "min": 9.88,
     "max": 12.37
    },
-   "dist_max_6m_pct": -0.56,
+   "dist_max_6m_pct": -1.09,
    "soporte_1m": 11.6,
    "resistencia_1m": 12.37,
    "soporte_3m": 9.92,
@@ -3415,14 +3415,14 @@
   },
   "GD29": {
    "precio": 0.53,
-   "fuente": "cierre 2026-12-09",
+   "fuente": "en vivo (data912)",
    "tendencia": "bajista con rebote de corto plazo",
    "sma20": 0.52,
    "sma50": 0.54,
    "sma200": 0.6,
    "rsi14": 47.74,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -0.6,
+   "var_1d_pct": 0,
    "var_1s_pct": 1.1,
    "var_1m_pct": -2.04,
    "var_3m_pct": -6.38,
@@ -3480,24 +3480,24 @@
    }
   },
   "BTC": {
-   "precio": 48392,
+   "precio": 48465,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista (abajo de todas las medias)",
-   "sma20": 54580.39,
-   "sma50": 65764.64,
-   "sma200": 70000.26,
-   "rsi14": 31.77,
+   "sma20": 54584.04,
+   "sma50": 65766.1,
+   "sma200": 70000.63,
+   "rsi14": 31.86,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -3.94,
-   "var_1s_pct": -8.27,
-   "var_1m_pct": -34.34,
-   "var_3m_pct": -36.77,
-   "var_12m_pct": -47.42,
+   "var_1d_pct": -3.79,
+   "var_1s_pct": -8.13,
+   "var_1m_pct": -34.24,
+   "var_3m_pct": -36.68,
+   "var_12m_pct": -47.34,
    "rango_6m": {
     "min": 43023.47,
     "max": 86594.94
    },
-   "dist_max_6m_pct": -44.12,
+   "dist_max_6m_pct": -44.03,
    "soporte_1m": 43023.47,
    "resistencia_1m": 61189.97,
    "soporte_3m": 43023.47,
@@ -3513,24 +3513,24 @@
    }
   },
   "ETH": {
-   "precio": 1477.25,
+   "precio": 1477.7,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista (abajo de todas las medias)",
-   "sma20": 1578.34,
-   "sma50": 1894.11,
+   "sma20": 1578.37,
+   "sma50": 1894.12,
    "sma200": 2062.14,
-   "rsi14": 35,
+   "rsi14": 35.02,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -2.08,
-   "var_1s_pct": -8.34,
-   "var_1m_pct": -27.96,
-   "var_3m_pct": -39.39,
-   "var_12m_pct": -55.57,
+   "var_1d_pct": -2.05,
+   "var_1s_pct": -8.31,
+   "var_1m_pct": -27.94,
+   "var_3m_pct": -39.37,
+   "var_12m_pct": -55.56,
    "rango_6m": {
     "min": 1328.01,
     "max": 2775.58
    },
-   "dist_max_6m_pct": -46.78,
+   "dist_max_6m_pct": -46.76,
    "soporte_1m": 1328.01,
    "resistencia_1m": 1721.29,
    "soporte_3m": 1328.01,
@@ -3546,24 +3546,24 @@
    }
   },
   "SOL": {
-   "precio": 60.17,
+   "precio": 60.29,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista (abajo de todas las medias)",
-   "sma20": 66.48,
-   "sma50": 78.89,
+   "sma20": 66.49,
+   "sma50": 78.9,
    "sma200": 86.18,
-   "rsi14": 33.81,
+   "rsi14": 33.95,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -3.48,
-   "var_1s_pct": -12.35,
-   "var_1m_pct": -27.72,
-   "var_3m_pct": -38.99,
-   "var_12m_pct": -55.86,
+   "var_1d_pct": -3.29,
+   "var_1s_pct": -12.18,
+   "var_1m_pct": -27.57,
+   "var_3m_pct": -38.87,
+   "var_12m_pct": -55.77,
    "rango_6m": {
     "min": 56.57,
     "max": 122.12
    },
-   "dist_max_6m_pct": -50.73,
+   "dist_max_6m_pct": -50.63,
    "soporte_1m": 56.57,
    "resistencia_1m": 72.48,
    "soporte_3m": 56.57,
@@ -3587,16 +3587,16 @@
    "sma200": 1,
    "rsi14": 0,
    "rsi_lectura": "sobrevendido",
-   "var_1d_pct": -0.03,
-   "var_1s_pct": -0.03,
-   "var_1m_pct": -0.03,
-   "var_3m_pct": -0.03,
-   "var_12m_pct": -0.03,
+   "var_1d_pct": -0.02,
+   "var_1s_pct": -0.02,
+   "var_1m_pct": -0.02,
+   "var_3m_pct": -0.02,
+   "var_12m_pct": -0.02,
    "rango_6m": {
     "min": 1,
     "max": 1
    },
-   "dist_max_6m_pct": -0.03,
+   "dist_max_6m_pct": -0.02,
    "soporte_1m": 1,
    "resistencia_1m": 1,
    "soporte_3m": 1,
@@ -3612,24 +3612,24 @@
    }
   },
   "NEXO": {
-   "precio": 0.54,
+   "precio": 0.55,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista (abajo de todas las medias)",
    "sma20": 0.58,
    "sma50": 0.67,
    "sma200": 0.76,
-   "rsi14": 37.88,
+   "rsi14": 38.16,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -1.75,
-   "var_1s_pct": -2.83,
-   "var_1m_pct": -22.82,
-   "var_3m_pct": -34.51,
-   "var_12m_pct": -44.68,
+   "var_1d_pct": -1.44,
+   "var_1s_pct": -2.53,
+   "var_1m_pct": -22.58,
+   "var_3m_pct": -34.3,
+   "var_12m_pct": -44.51,
    "rango_6m": {
     "min": 0.47,
     "max": 0.89
    },
-   "dist_max_6m_pct": -38.61,
+   "dist_max_6m_pct": -38.42,
    "soporte_1m": 0.47,
    "resistencia_1m": 0.64,
    "soporte_3m": 0.47,
@@ -3651,18 +3651,18 @@
    "sma20": 0.07,
    "sma50": 0.08,
    "sma200": 0.09,
-   "rsi14": 30.6,
+   "rsi14": 30.62,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -0.22,
-   "var_1s_pct": -8.64,
-   "var_1m_pct": -29.31,
-   "var_3m_pct": -32.27,
-   "var_12m_pct": -49.64,
+   "var_1d_pct": -0.19,
+   "var_1s_pct": -8.62,
+   "var_1m_pct": -29.29,
+   "var_3m_pct": -32.25,
+   "var_12m_pct": -49.63,
    "rango_6m": {
     "min": 0.06,
     "max": 0.12
    },
-   "dist_max_6m_pct": -49.16,
+   "dist_max_6m_pct": -49.15,
    "soporte_1m": 0.06,
    "resistencia_1m": 0.08,
    "soporte_3m": 0.06,
@@ -3684,18 +3684,18 @@
    "sma20": 0.6,
    "sma50": 0.77,
    "sma200": 0.92,
-   "rsi14": 28.7,
+   "rsi14": 28.95,
    "rsi_lectura": "sobrevendido",
-   "var_1d_pct": 0.34,
-   "var_1s_pct": -15.3,
-   "var_1m_pct": -35.82,
-   "var_3m_pct": -50.72,
-   "var_12m_pct": -75.31,
+   "var_1d_pct": 0.51,
+   "var_1s_pct": -15.16,
+   "var_1m_pct": -35.72,
+   "var_3m_pct": -50.64,
+   "var_12m_pct": -75.27,
    "rango_6m": {
     "min": 0.51,
     "max": 1.27
    },
-   "dist_max_6m_pct": -57.37,
+   "dist_max_6m_pct": -57.3,
    "soporte_1m": 0.51,
    "resistencia_1m": 0.68,
    "soporte_3m": 0.51,
@@ -3717,18 +3717,18 @@
    "sma20": 0.05,
    "sma50": 0.06,
    "sma200": 0.08,
-   "rsi14": 33.52,
+   "rsi14": 33.73,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -1.79,
-   "var_1s_pct": -14.05,
-   "var_1m_pct": -28.81,
-   "var_3m_pct": -41.58,
-   "var_12m_pct": -66.24,
+   "var_1d_pct": -1.5,
+   "var_1s_pct": -13.8,
+   "var_1m_pct": -28.6,
+   "var_3m_pct": -41.41,
+   "var_12m_pct": -66.14,
    "rango_6m": {
     "min": 0.04,
     "max": 0.1
    },
-   "dist_max_6m_pct": -51.81,
+   "dist_max_6m_pct": -51.66,
    "soporte_1m": 0.04,
    "resistencia_1m": 0.06,
    "soporte_3m": 0.04,
@@ -3777,24 +3777,24 @@
    }
   },
   "AVAX": {
-   "precio": 5.72,
+   "precio": 5.75,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista (abajo de todas las medias)",
    "sma20": 6.17,
    "sma50": 7.35,
    "sma200": 7.67,
-   "rsi14": 33.69,
+   "rsi14": 34.12,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -0.92,
-   "var_1s_pct": -8.17,
-   "var_1m_pct": -31.64,
-   "var_3m_pct": -22.92,
-   "var_12m_pct": -59.49,
+   "var_1d_pct": -0.4,
+   "var_1s_pct": -7.69,
+   "var_1m_pct": -31.28,
+   "var_3m_pct": -22.52,
+   "var_12m_pct": -59.28,
    "rango_6m": {
     "min": 5.35,
     "max": 11.61
    },
-   "dist_max_6m_pct": -50.73,
+   "dist_max_6m_pct": -50.47,
    "soporte_1m": 5.35,
    "resistencia_1m": 6.78,
    "soporte_3m": 5.35,
@@ -3810,24 +3810,24 @@
    }
   },
   "LINK": {
-   "precio": 7.42,
+   "precio": 7.43,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista (abajo de todas las medias)",
    "sma20": 8.38,
    "sma50": 9.63,
    "sma200": 9.94,
-   "rsi14": 31.65,
+   "rsi14": 31.75,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -1.8,
-   "var_1s_pct": -13.5,
-   "var_1m_pct": -27.84,
-   "var_3m_pct": -35.18,
-   "var_12m_pct": -47.38,
+   "var_1d_pct": -1.67,
+   "var_1s_pct": -13.38,
+   "var_1m_pct": -27.74,
+   "var_3m_pct": -35.09,
+   "var_12m_pct": -47.31,
    "rango_6m": {
     "min": 7.27,
     "max": 15.44
    },
-   "dist_max_6m_pct": -51.94,
+   "dist_max_6m_pct": -51.88,
    "soporte_1m": 7.27,
    "resistencia_1m": 9.37,
    "soporte_3m": 7.27,
@@ -3843,24 +3843,24 @@
    }
   },
   "BNB": {
-   "precio": 448.77,
+   "precio": 449.3,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista (abajo de todas las medias)",
-   "sma20": 510.23,
-   "sma50": 606,
+   "sma20": 510.26,
+   "sma50": 606.01,
    "sma200": 642.07,
-   "rsi14": 28.43,
+   "rsi14": 28.51,
    "rsi_lectura": "sobrevendido",
-   "var_1d_pct": -1.91,
-   "var_1s_pct": -13.73,
-   "var_1m_pct": -33.92,
-   "var_3m_pct": -36.73,
-   "var_12m_pct": -49.8,
+   "var_1d_pct": -1.79,
+   "var_1s_pct": -13.62,
+   "var_1m_pct": -33.84,
+   "var_3m_pct": -36.65,
+   "var_12m_pct": -49.74,
    "rango_6m": {
     "min": 425,
     "max": 798.82
    },
-   "dist_max_6m_pct": -43.82,
+   "dist_max_6m_pct": -43.75,
    "soporte_1m": 425,
    "resistencia_1m": 565.32,
    "soporte_3m": 425,

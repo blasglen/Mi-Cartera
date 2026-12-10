@@ -15,22 +15,12 @@
   "UBER:en_soporte_3m": "2026-12-09",
   "AMD:cruza_arriba_sma200": "2026-12-09",
   "CRM:rsi_sobrevendido": "2026-12-09",
-  "ADBE:en_soporte_3m": "2026-12-09",
-  "MSFT:en_soporte_3m": "2026-12-09"
+  "MSFT:en_soporte_3m": "2026-12-09",
+  "ADBE:rompe_soporte_3m": "2026-12-10",
+  "ADBE:rsi_sobrevendido": "2026-12-10",
+  "ADBE:cae_fuerte": "2026-12-10"
  },
  "log": [
-  {
-   "ts": "2026-11-06T16:45:17.539Z",
-   "ticker": "CEPU",
-   "enCartera": true,
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 1.05,
-   "rsi14": 25.87,
-   "message_id": 30,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T16:45:17.766Z",
    "ticker": "VIST",
@@ -7828,6 +7818,24 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de 3 meses operando a 5.67 dólares, presionado por tensiones en la presentación de su reporte financiero 10-Q. Plan: Vender toda la posición en Nvidia ahora y reasignar esos fondos al SPY junto con los nuevos aportes. Riesgo: Profundización de la tendencia bajista actual y retraso regulatorio del balance. Confianza: media",
    "radarTexto": "RADAR informando. Movimiento confirmado por los titulares: caídas generales del mercado y tensiones por la demorada presentación del reporte financiero 10-Q de Nvidia. Probable: especulaciones sobre si la empresa llegará a cumplir con el plazo límite",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T13:30:25.810Z",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "rompe_soporte_3m",
+    "rsi_sobrevendido",
+    "cae_fuerte"
+   ],
+   "precio": 4.7,
+   "rsi14": 29.44,
+   "message_id": 653,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Vigía marca sobreventa extrema por desplome guiado por flojas proyecciones a 2027 y miedo a la IA, contradiciendo la regla ciega de no comprar. Plan: entrada US$ 4.51 · stop US$ 4.20 · objetivo US$ 5.67 Riesgo: Alta volatilidad y ruptura de soportes; la caída puede profundizarse si el mercado valida la amenaza de la IA. Confianza: baja",
+   "radarTexto": "Confirmado: el desplome responde a una débil proyección de ingresos para 2027 y resultados trimestrales que decepcionaron a Wall Street. Probable: pesa el temor a una amenaza de la inteligencia artificial sobre Photoshop y crecen las dudas sobre si e",
    "debatido": true
   }
  ]
