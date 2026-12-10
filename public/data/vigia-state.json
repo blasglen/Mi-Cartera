@@ -27,23 +27,10 @@
   "ABNB:rompe_resistencia_3m": "2026-12-10",
   "MSFT:en_soporte_3m": "2026-12-10",
   "ADBE:en_soporte_3m": "2026-12-10",
-  "MELI:stop_ppc_20": "2026-12-10"
+  "MELI:stop_ppc_20": "2026-12-10",
+  "GOOGL:stop_ppc_20": "2026-12-10"
  },
  "log": [
-  {
-   "ts": "2026-11-07T03:40:27.549Z",
-   "ticker": "CEPU",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "stop_ppc_20"
-   ],
-   "precio": 1.05,
-   "rsi14": 27.36,
-   "message_id": 64,
-   "analista": "SEÑAL DE VENTA",
-   "debatido": true
-  },
   {
    "ts": "2026-11-07T03:40:28.182Z",
    "ticker": "GGAL",
@@ -7882,6 +7869,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta y Radar confirma impacto bajista por nuevo impuesto digital en Brasil, con la acción operando bajo todas las medias móviles. Plan: Vender toda la posición hoy para simplificar cartera y reducir exposición a Argentina, buscando recomprar cerca del soporte de 11.60 dólares. Riesgo: Volatilidad fiscal en Brasil y continuidad de la tendencia bajista de corto plazo. Confianza: media",
    "radarTexto": "RADAR reporta: Los titulares confirman que un posible impuesto digital en Brasil amenaza las inversiones y contrataciones de MercadoLibre para 2027. Es probable que este riesgo fiscal genere presión bajista e incertidumbre en los inversores sobre fut",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T16:00:30.350Z",
+   "ticker": "GOOGL",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 5.01,
+   "rsi14": 41.59,
+   "message_id": 667,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por rotura de medias en 5,01 dólares y el ruido cuántico del MIT no frena la tendencia bajista. Plan: Vender todo ahora y recomprar al testear el soporte de 4,72 dólares o si cruza al alza la media de 20 en 5,18. Riesgo: Perder el rebote técnico si el mercado absorbe rápido la baja actual. Confianza: baja",
+   "radarTexto": "RADAR: Los titulares no explican la caída de hoy. Solo se limitan a debatir si GOOGL es compra a largo plazo para 2027 y mencionan un acuerdo cuántico con el MIT.",
    "debatido": true
   }
  ]
