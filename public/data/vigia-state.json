@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-09",
- "apertura": true,
+ "fecha": "2026-12-10",
+ "apertura": false,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -11,29 +11,12 @@
   "YPFD:stop_ppc_30": "2026-12-02",
   "NVDA:stop_ppc_30": "2026-12-03",
   "BABA:stop_ppc_20": "2026-12-03",
-  "TSM:en_soporte_3m": "2026-12-09",
-  "SPY:cruza_arriba_sma200": "2026-12-09",
-  "VIST:en_soporte_3m": "2026-12-09",
-  "NVDA:minimo_6m": "2026-12-09",
   "CRM:en_soporte_3m": "2026-12-09",
   "UBER:en_soporte_3m": "2026-12-09",
-  "V:rompe_resistencia_3m": "2026-12-09",
   "AMD:cruza_arriba_sma200": "2026-12-09",
   "CRM:rsi_sobrevendido": "2026-12-09",
   "ADBE:en_soporte_3m": "2026-12-09",
-  "NVDA:en_soporte_3m": "2026-12-09",
-  "NVDA:rsi_sobrevendido": "2026-12-09",
-  "MSFT:en_soporte_3m": "2026-12-09",
-  "CRM:rompe_soporte_3m": "2026-12-09",
-  "BBAR:en_soporte_3m": "2026-12-09",
-  "BBAR:rsi_sobrevendido": "2026-12-09",
-  "TSM:stop_ppc_20": "2026-12-09",
-  "SPY:en_soporte_3m": "2026-12-09",
-  "TSLA:en_soporte_3m": "2026-12-09",
-  "TSLA:cae_fuerte": "2026-12-09",
-  "TSM:minimo_6m": "2026-12-09",
-  "GOOGL:en_soporte_3m": "2026-12-09",
-  "NVDA:rompe_soporte_3m": "2026-12-09"
+  "MSFT:en_soporte_3m": "2026-12-09"
  },
  "log": [
   {
