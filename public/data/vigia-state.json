@@ -24,21 +24,10 @@
   "SPY:cruza_arriba_sma200": "2026-12-10",
   "MU:cruza_arriba_sma200": "2026-12-10",
   "MU:sube_fuerte": "2026-12-10",
-  "ABNB:rompe_resistencia_3m": "2026-12-10"
+  "ABNB:rompe_resistencia_3m": "2026-12-10",
+  "MSFT:en_soporte_3m": "2026-12-10"
  },
  "log": [
-  {
-   "ts": "2026-11-06T21:00:25.469Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 13.28,
-   "rsi14": 31.31,
-   "message_id": 39,
-   "debatido": true
-  },
   {
    "ts": "2026-11-07T03:40:26.556Z",
    "ticker": "MELI",
@@ -7873,6 +7862,18 @@
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca pausa técnica pese a que rompió la resistencia de 13,42 dólares por buenos resultados y recompras. Plan: No tiene posición previa; esperar retroceso a la zona de 12,71 para evaluar ingreso con el remanente mensual. Riesgo: Volatilidad de mercado tecnológico y posible pullback tras superar máximos recientes de corto plazo. Confianza: media",
    "radarTexto": "RADAR reporta: ABNB sube 1,5% hoy y rompe resistencia a US$ 13,42 MEP. Confirmado por titulares: soporte de buenos resultados Q3, recompras, optimismo por crecimiento accesible y valoración moderada. Probable: impulso por apuesta a alquileres a largo",
    "debatido": true
+  },
+  {
+   "ts": "2026-12-10T15:00:32.457Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 16.14,
+   "rsi14": 35.44,
+   "message_id": 664
   }
  ]
 }
