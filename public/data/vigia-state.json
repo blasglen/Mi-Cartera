@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-10",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -13,7 +13,6 @@
   "BABA:stop_ppc_20": "2026-12-03",
   "UBER:en_soporte_3m": "2026-12-09",
   "CRM:rsi_sobrevendido": "2026-12-09",
-  "MSFT:en_soporte_3m": "2026-12-09",
   "ADBE:rompe_soporte_3m": "2026-12-10",
   "ADBE:rsi_sobrevendido": "2026-12-10",
   "ADBE:cae_fuerte": "2026-12-10",
@@ -21,45 +20,13 @@
   "TSM:stop_ppc_20": "2026-12-10",
   "CRM:rompe_soporte_3m": "2026-12-10",
   "CRM:en_soporte_3m": "2026-12-10",
-  "AMD:cruza_arriba_sma200": "2026-12-10"
+  "AMD:cruza_arriba_sma200": "2026-12-10",
+  "SPY:cruza_arriba_sma200": "2026-12-10",
+  "MU:cruza_arriba_sma200": "2026-12-10",
+  "MU:sube_fuerte": "2026-12-10",
+  "ABNB:rompe_resistencia_3m": "2026-12-10"
  },
  "log": [
-  {
-   "ts": "2026-11-06T17:45:18.217Z",
-   "ticker": "BMA",
-   "enCartera": true,
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 6.09,
-   "rsi14": 31.99,
-   "message_id": 36,
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-06T17:45:18.440Z",
-   "ticker": "QQQ",
-   "enCartera": false,
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 34.88,
-   "rsi14": 36.29,
-   "message_id": 37,
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-06T20:45:18.360Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 3.09,
-   "rsi14": 25.48,
-   "message_id": 38,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T21:00:25.469Z",
    "ticker": "MELI",
@@ -7857,6 +7824,54 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebota sobre la SMA de 200 respaldada por el soporte trimestral y el apetito institucional, absorbiendo el castigo en gaming con su apuesta a centros de datos. Plan: entrada US$ 45.49 · stop US$ 42.00 · objetivo US$ 55.00 Riesgo: Alta volatilidad tecnológica y compresión de múltiplos si el mercado profundiza la corrección. Confianza: media",
    "radarTexto": "RADAR reportando. AMD operando a US$ 45,49 MEP. Confirmado por titulares: caídas recientes vinculadas a menor venta en gaming y bajas generales, compensadas en parte por compra de Cathie Wood. Probable: ajuste de la acción (-32% desde máximos) centrá",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T14:45:25.488Z",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 12.76,
+   "rsi14": 45.46,
+   "message_id": 660,
+   "analistaTexto": "Hoy no pude pensar: la IA gratuita no respondió (cupo agotado o error). Vuelvo en la próxima corrida.",
+   "radarTexto": "Confirmado: la Reserva Federal subió las tasas y marcó más subas, y el mercado espera el dato de inflación IPC. Probable: cautela general por dichos factores macroeconómicos antes de la apertura.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T14:45:25.742Z",
+   "ticker": "MU",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 163.27,
+   "rsi14": 52.13,
+   "message_id": 661,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vuela 14,5% cruzando la SMA200 con suba fuerte y noticias alcistas previas al 17 de diciembre. Plan: entrada US$ 163,27 · stop US$ 148,64 · objetivo US$ 228,74. Riesgo: Alta volatilidad en contexto de corrección y falta de historial previo en las señales técnicas. Confianza: media",
+   "radarTexto": "RADAR: MU vuela 14,5% a US$ 163,27 (CEDEAR) cruzando la SMA200 con suba fuerte en plena corrección alcista. Confirmado por titulares: suba fuerte y movimiento previo a un movimiento multimillonario. Probable según notas: expectativas de que la acción",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T14:45:25.979Z",
+   "ticker": "ABNB",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 13.42,
+   "rsi14": 61.65,
+   "message_id": 662,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca pausa técnica pese a que rompió la resistencia de 13,42 dólares por buenos resultados y recompras. Plan: No tiene posición previa; esperar retroceso a la zona de 12,71 para evaluar ingreso con el remanente mensual. Riesgo: Volatilidad de mercado tecnológico y posible pullback tras superar máximos recientes de corto plazo. Confianza: media",
+   "radarTexto": "RADAR reporta: ABNB sube 1,5% hoy y rompe resistencia a US$ 13,42 MEP. Confirmado por titulares: soporte de buenos resultados Q3, recompras, optimismo por crecimiento accesible y valoración moderada. Probable: impulso por apuesta a alquileres a largo",
    "debatido": true
   }
  ]
