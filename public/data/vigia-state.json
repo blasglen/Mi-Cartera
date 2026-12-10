@@ -11,42 +11,17 @@
   "YPFD:stop_ppc_30": "2026-12-02",
   "NVDA:stop_ppc_30": "2026-12-03",
   "BABA:stop_ppc_20": "2026-12-03",
-  "CRM:en_soporte_3m": "2026-12-09",
   "UBER:en_soporte_3m": "2026-12-09",
   "CRM:rsi_sobrevendido": "2026-12-09",
   "MSFT:en_soporte_3m": "2026-12-09",
   "ADBE:rompe_soporte_3m": "2026-12-10",
   "ADBE:rsi_sobrevendido": "2026-12-10",
   "ADBE:cae_fuerte": "2026-12-10",
-  "BBAR:en_soporte_3m": "2026-12-10"
+  "BBAR:en_soporte_3m": "2026-12-10",
+  "TSM:stop_ppc_20": "2026-12-10",
+  "CRM:rompe_soporte_3m": "2026-12-10"
  },
  "log": [
-  {
-   "ts": "2026-11-06T16:45:22.133Z",
-   "ticker": "AMD",
-   "enCartera": true,
-   "eventos": [
-    "cruza_arriba_sma200",
-    "sube_fuerte"
-   ],
-   "precio": 47.04,
-   "rsi14": 38.55,
-   "message_id": 32,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-06T17:15:18.774Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "eventos": [
-    "en_soporte_3m",
-    "rsi_sobrevendido"
-   ],
-   "precio": 3.19,
-   "rsi14": 29.63,
-   "message_id": 33,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T17:30:19.880Z",
    "ticker": "AVGO",
@@ -7840,6 +7815,38 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de tres meses con RSI en zona de sobreventa, a pesar del castigo por mayor riesgo país y el contexto bajista general. Plan: Mantener lo que tiene y recortar toda la posición si perfora el soporte de 2,92 dólares para simplificar la cartera. Riesgo: Volatilidad local y profundización de la tendencia bajista general de activos argentinos en Wall Street. Confianza: baja",
    "radarTexto": "Confirmado por titulares: El movimiento bajista se explica por la suba del riesgo país (superando los 930-942 puntos), la tendencia general en baja de las acciones argentinas en Wall Street y la moderación de avances tras la decisión de la Fed. Proba",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T14:00:32.148Z",
+   "ticker": "TSM",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 39.21,
+   "rsi14": 38.42,
+   "message_id": 655,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta y el precio perforó todas las medias con RSI en 38, ignorando ventas récord por temores sobre Nvidia. Plan: Vender todo ahora para simplificar, sacarle provecho a la baja y recomprar en el soporte de 36.80 si se stabiliza. Riesgo: Que el mercado siga castigando a los semiconductores por miedo macro y la caída se profundice más allá del soporte. Confianza: baja",
+   "radarTexto": "RADAR reportando. Ventas de noviembre volaron 64% interanual pero la acción sigue bajando. Confirmado: las ventas subieron fuerte. Probable: temores a menor crecimiento de ganancias futuras y riesgos de recortes de Nvidia golpean al papel, pese a los",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T14:00:32.631Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 10,
+   "rsi14": 27.69,
+   "message_id": 656,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió soporte de tres meses con RSI de sobreventa extrema en veintisiete, pero el fundador vendió acciones y hay dudas por competencia en inteligencia artificial. Plan: entrada US$ 10.00 · stop US$ 9.00 · objetivo US$ 13.00 Riesgo: Volatilidad alta por tendencia bajista y presión vendedora en el sector tecnológico. Confianza: baja",
+   "radarTexto": "Confirmado por titulares: venta masiva de acciones por parte del cofundador Parker Harris y dudas del mercado sobre el valor frente a competidores. Probable: castigo al sector por rotación hacia rivales como ServiceNow y temor a que el repunte en int",
    "debatido": true
   }
  ]

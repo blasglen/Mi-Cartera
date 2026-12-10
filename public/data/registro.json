@@ -14306,6 +14306,34 @@
    ],
    "precio": 2.94,
    "resultado": {}
+  },
+  {
+   "ts": "2026-12-10T14:00:32.148Z",
+   "fecha": "2026-12-10",
+   "ticker": "TSM",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 39.21,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-10T14:00:32.631Z",
+   "fecha": "2026-12-10",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "sombra": false,
+   "analista": "ESPERAR",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 10,
+   "resultado": {}
   }
  ],
  "precios": {
@@ -15091,46 +15119,46 @@
    "V": 25.5
   },
   "2026-12-10": {
-   "SPY": 12.56,
-   "BBAR": 2.94,
-   "ORCL": 34.34,
-   "PANW": 9.42,
-   "MU": 153.28,
-   "NVDA": 5.81,
-   "AMD": 44.81,
+   "SPY": 12.54,
+   "BBAR": 2.98,
+   "ORCL": 34.33,
+   "PANW": 9.51,
+   "MU": 152.13,
+   "NVDA": 5.77,
+   "AMD": 44.66,
    "BMA": 5.47,
    "COST": 23.4,
-   "MA": 21.37,
-   "ABNB": 13,
-   "MELI": 12.62,
-   "META": 28.64,
+   "MA": 21.36,
+   "ABNB": 13.2,
+   "MELI": 12.61,
+   "META": 28.69,
    "YPFD": 3.5,
-   "CEPU": 1.1,
-   "VIST": 17.73,
-   "GGAL": 2.81,
-   "AVGO": 8.67,
-   "QQQ": 33.86,
-   "TSM": 39.37,
+   "CEPU": 1.09,
+   "VIST": 17.65,
+   "GGAL": 2.83,
+   "AVGO": 8.63,
+   "QQQ": 33.88,
+   "TSM": 39.21,
    "AMZN": 1.85,
-   "LLY": 26.18,
-   "TSLA": 24.49,
-   "AAPL": 18.22,
-   "BABA": 10.16,
-   "NFLX": 1.29,
-   "GOOGL": 5.07,
-   "SNOW": 10.19,
-   "CRM": 10.06,
-   "ADBE": 4.64,
-   "UBER": 32.24,
-   "PFE": 7.39,
+   "LLY": 26.24,
+   "TSLA": 24.46,
+   "AAPL": 18.28,
+   "BABA": 10.14,
+   "NFLX": 1.3,
+   "GOOGL": 5.06,
+   "SNOW": 10.31,
+   "CRM": 10,
+   "ADBE": 4.65,
+   "UBER": 32.06,
+   "PFE": 7.4,
    "MSFT": 15.83,
-   "V": 25.45
+   "V": 25.39
   }
  },
  "ultimoResumen": "2026-12-04",
  "resumen": {
-  "actualizado": "2026-12-10T13:45:38.414Z",
-  "senales": 519,
+  "actualizado": "2026-12-10T14:03:10.658Z",
+  "senales": 521,
   "porVeredicto": {
    "SEÑAL DE COMPRA": {
     "1": {
