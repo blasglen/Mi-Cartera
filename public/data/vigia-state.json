@@ -7878,7 +7878,11 @@
    ],
    "precio": 12.54,
    "rsi14": 37.85,
-   "message_id": 666
+   "message_id": 666,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta y Radar confirma impacto bajista por nuevo impuesto digital en Brasil, con la acción operando bajo todas las medias móviles. Plan: Vender toda la posición hoy para simplificar cartera y reducir exposición a Argentina, buscando recomprar cerca del soporte de 11.60 dólares. Riesgo: Volatilidad fiscal en Brasil y continuidad de la tendencia bajista de corto plazo. Confianza: media",
+   "radarTexto": "RADAR reporta: Los titulares confirman que un posible impuesto digital en Brasil amenaza las inversiones y contrataciones de MercadoLibre para 2027. Es probable que este riesgo fiscal genere presión bajista e incertidumbre en los inversores sobre fut",
+   "debatido": true
   }
  ]
 }
