@@ -28,24 +28,10 @@
   "MSFT:en_soporte_3m": "2026-12-10",
   "ADBE:en_soporte_3m": "2026-12-10",
   "MELI:stop_ppc_20": "2026-12-10",
-  "GOOGL:stop_ppc_20": "2026-12-10"
+  "GOOGL:stop_ppc_20": "2026-12-10",
+  "NVDA:rsi_sobrevendido": "2026-12-10"
  },
  "log": [
-  {
-   "ts": "2026-11-07T03:40:28.182Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "stop_ppc_30",
-    "minimo_6m"
-   ],
-   "precio": 3.1,
-   "rsi14": 25.61,
-   "message_id": 65,
-   "analista": "SEÑAL DE VENTA",
-   "debatido": true
-  },
   {
    "ts": "2026-11-07T03:40:28.792Z",
    "ticker": "BBAR",
@@ -7885,6 +7871,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por rotura de medias en 5,01 dólares y el ruido cuántico del MIT no frena la tendencia bajista. Plan: Vender todo ahora y recomprar al testear el soporte de 4,72 dólares o si cruza al alza la media de 20 en 5,18. Riesgo: Perder el rebote técnico si el mercado absorbe rápido la baja actual. Confianza: baja",
    "radarTexto": "RADAR: Los titulares no explican la caída de hoy. Solo se limitan a debatir si GOOGL es compra a largo plazo para 2027 y mencionan un acuerdo cuántico con el MIT.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T17:45:28.344Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "rsi_sobrevendido"
+   ],
+   "precio": 5.59,
+   "rsi14": 29.99,
+   "message_id": 668,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema cerca del soporte y ruido corporativo exagerado que castiga de más a un líder en tendencia bajista. Plan: entrada US$ 5,59 · stop US$ 4,90 · objetivo US$ 8,00 Riesgo: volatilidad alta por desconfianza temporal de mercado y ruido político. Confianza: baja",
+   "radarTexto": "RADAR reportando. Confirmado por titulares: el balance 10-Q demorado disipó el peor escenario pero el alivio duró poco, sumado al escándalo de Jensen Huang que recorta sus acciones y sueldo a un dólar, y ruido político por cuentas de Trump operando e",
    "debatido": true
   }
  ]
