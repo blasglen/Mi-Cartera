@@ -25,23 +25,10 @@
   "MU:cruza_arriba_sma200": "2026-12-10",
   "MU:sube_fuerte": "2026-12-10",
   "ABNB:rompe_resistencia_3m": "2026-12-10",
-  "MSFT:en_soporte_3m": "2026-12-10"
+  "MSFT:en_soporte_3m": "2026-12-10",
+  "ADBE:en_soporte_3m": "2026-12-10"
  },
  "log": [
-  {
-   "ts": "2026-11-07T03:40:26.556Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 13.28,
-   "rsi14": 31.31,
-   "message_id": 61,
-   "analista": "SEÑAL DE VENTA",
-   "debatido": true
-  },
   {
    "ts": "2026-11-07T03:40:27.234Z",
    "ticker": "YPFD",
@@ -7873,7 +7860,27 @@
    ],
    "precio": 16.14,
    "rsi14": 35.44,
-   "message_id": 664
+   "message_id": 664,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza testeando soporte de tres meses con RSI en zona de sobreventa, a pesar de las dudas de mercado sobre la demanda de Copilot. Plan: entrada US$ 16.11 · stop US$ 15.40 · objetivo US$ 19.50 Riesgo: Volatilidad sectorial tecnológica y posible profundización de la corrección por dudas en monetización de IA. Confianza: media",
+   "radarTexto": "Acá RADAR. La baja reciente se explica de forma confirmada por dudas sobre la demanda de Microsoft 365 y Copilot señaladas por Cleveland Research. Como probable, se asocia a una corrección general arrastrada por el sector tecnológico al igual que Nvi",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T15:15:23.349Z",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.94,
+   "rsi14": 33.55,
+   "message_id": 665,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca compra en soporte pero la noticia confirma miedo estructural por IA y mal pronóstico. Plan: entrada US$ 4,94 · stop US$ 4,50 · objetivo US$ 6,00 Riesgo: Destrucción de valor por disrupción de inteligencia artificial sin piso claro de precio. Confianza: baja",
+   "radarTexto": "Confirmado: Adobe se hunde un 38% anual y cae fuerte esta semana porque su pronóstico de ingresos para 2027 decepcionó a Wall Street. Probable: la caída se acelera por el temor a la amenaza de la inteligencia artificial y la admisión del nuevo CEO de",
+   "debatido": true
   }
  ]
 }
