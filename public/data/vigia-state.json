@@ -13,26 +13,14 @@
   "BABA:stop_ppc_20": "2026-12-03",
   "CRM:en_soporte_3m": "2026-12-09",
   "UBER:en_soporte_3m": "2026-12-09",
-  "AMD:cruza_arriba_sma200": "2026-12-09",
   "CRM:rsi_sobrevendido": "2026-12-09",
   "MSFT:en_soporte_3m": "2026-12-09",
   "ADBE:rompe_soporte_3m": "2026-12-10",
   "ADBE:rsi_sobrevendido": "2026-12-10",
-  "ADBE:cae_fuerte": "2026-12-10"
+  "ADBE:cae_fuerte": "2026-12-10",
+  "BBAR:en_soporte_3m": "2026-12-10"
  },
  "log": [
-  {
-   "ts": "2026-11-06T16:45:17.766Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 20.2,
-   "rsi14": 30.43,
-   "message_id": 31,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-06T16:45:22.133Z",
    "ticker": "AMD",
@@ -7836,6 +7824,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Vigía marca sobreventa extrema por desplome guiado por flojas proyecciones a 2027 y miedo a la IA, contradiciendo la regla ciega de no comprar. Plan: entrada US$ 4.51 · stop US$ 4.20 · objetivo US$ 5.67 Riesgo: Alta volatilidad y ruptura de soportes; la caída puede profundizarse si el mercado valida la amenaza de la IA. Confianza: baja",
    "radarTexto": "Confirmado: el desplome responde a una débil proyección de ingresos para 2027 y resultados trimestrales que decepcionaron a Wall Street. Probable: pesa el temor a una amenaza de la inteligencia artificial sobre Photoshop y crecen las dudas sobre si e",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T13:45:20.231Z",
+   "ticker": "BBAR",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 2.94,
+   "rsi14": 31.91,
+   "message_id": 654,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de tres meses con RSI en zona de sobreventa, a pesar del castigo por mayor riesgo país y el contexto bajista general. Plan: Mantener lo que tiene y recortar toda la posición si perfora el soporte de 2,92 dólares para simplificar la cartera. Riesgo: Volatilidad local y profundización de la tendencia bajista general de activos argentinos en Wall Street. Confianza: baja",
+   "radarTexto": "Confirmado por titulares: El movimiento bajista se explica por la suba del riesgo país (superando los 930-942 puntos), la tendencia general en baja de las acciones argentinas en Wall Street y la moderación de avances tras la decisión de la Fed. Proba",
    "debatido": true
   }
  ]
