@@ -19,21 +19,10 @@
   "ADBE:cae_fuerte": "2026-12-10",
   "BBAR:en_soporte_3m": "2026-12-10",
   "TSM:stop_ppc_20": "2026-12-10",
-  "CRM:rompe_soporte_3m": "2026-12-10"
+  "CRM:rompe_soporte_3m": "2026-12-10",
+  "CRM:en_soporte_3m": "2026-12-10"
  },
  "log": [
-  {
-   "ts": "2026-11-06T17:30:19.880Z",
-   "ticker": "AVGO",
-   "enCartera": true,
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 8.03,
-   "rsi14": 34.98,
-   "message_id": 34,
-   "debatido": true
-  },
   {
    "ts": "2026-11-06T17:45:17.795Z",
    "ticker": "BBAR",
@@ -7847,6 +7836,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió soporte de tres meses con RSI de sobreventa extrema en veintisiete, pero el fundador vendió acciones y hay dudas por competencia en inteligencia artificial. Plan: entrada US$ 10.00 · stop US$ 9.00 · objetivo US$ 13.00 Riesgo: Volatilidad alta por tendencia bajista y presión vendedora en el sector tecnológico. Confianza: baja",
    "radarTexto": "Confirmado por titulares: venta masiva de acciones por parte del cofundador Parker Harris y dudas del mercado sobre el valor frente a competidores. Probable: castigo al sector por rotación hacia rivales como ServiceNow y temor a que el repunte en int",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-10T14:15:24.493Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 10.12,
+   "rsi14": 28.55,
+   "message_id": 657,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en zona de sobreventa extrema perforando soporte clave tras guías débiles y venta de insiders. Plan: entrada US$ 10.12 · stop US$ 8.50 · objetivo US$ 14.94 Riesgo: Alta volatilidad por deterioro temporal del flujo de caja y castigo sectorial. Confianza: baja",
+   "radarTexto": "RADAR reportando. Confirmado: la caída responde a guías débiles tras el último balance, ventas internas de acciones (co-fundador) y dudas sobre el flujo de caja. Probable: presión general por rotación hacia competidores y castigo a la baja pese a apu",
    "debatido": true
   }
  ]
