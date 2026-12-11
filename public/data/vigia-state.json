@@ -21,23 +21,11 @@
   "NVDA:en_soporte_3m": "2026-12-10",
   "MSFT:cruza_arriba_sma200": "2026-12-11",
   "MSFT:rsi_sobrevendido": "2026-12-11",
-  "VIST:en_soporte_3m": "2026-12-11"
+  "VIST:en_soporte_3m": "2026-12-11",
+  "ABNB:rompe_resistencia_3m": "2026-12-11",
+  "ABNB:sube_fuerte": "2026-12-11"
  },
  "log": [
-  {
-   "ts": "2026-11-09T13:01:09.793Z",
-   "ticker": "BMA",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 6.1,
-   "rsi14": 32.09,
-   "message_id": 82,
-   "analista": "MANTENER",
-   "debatido": true
-  },
   {
    "ts": "2026-11-09T13:15:15.961Z",
    "ticker": "YPFD",
@@ -7891,6 +7879,19 @@
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 17.15 dólares mientras el riesgo país castiga a Vist pese a récords en Vaca Muerta. Plan: Mantener lo que tiene y evaluar venta total solo si rompe soporte, ya que pesa menos del uno por ciento. Riesgo: Alta volatilidad local y presión bajista general en energéticas argentinas. Confianza: baja",
    "radarTexto": "Titulares: Confirmado, caída general de energéticas y acciones argentinas por riesgo país arriba de 900 puntos. Probable, divergencia con récords de Vaca Muerta.",
    "debatido": true
+  },
+  {
+   "ts": "2026-12-11T14:00:29.021Z",
+   "ticker": "ABNB",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m",
+    "sube_fuerte"
+   ],
+   "precio": 13.5,
+   "rsi14": 60.86,
+   "message_id": 674
   }
  ]
 }
