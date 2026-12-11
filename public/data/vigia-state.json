@@ -15,7 +15,6 @@
   "TSM:stop_ppc_20": "2026-12-10",
   "CRM:en_soporte_3m": "2026-12-10",
   "MSFT:en_soporte_3m": "2026-12-10",
-  "ADBE:en_soporte_3m": "2026-12-10",
   "GOOGL:stop_ppc_20": "2026-12-10",
   "MSFT:cruza_arriba_sma200": "2026-12-11",
   "MSFT:rsi_sobrevendido": "2026-12-11",
@@ -25,52 +24,12 @@
   "NVDA:en_soporte_3m": "2026-12-11",
   "NVDA:rsi_sobrevendido": "2026-12-11",
   "VIST:minimo_6m": "2026-12-11",
-  "AMD:en_soporte_3m": "2026-12-11"
+  "AMD:en_soporte_3m": "2026-12-11",
+  "YPFD:en_soporte_3m": "2026-12-11",
+  "GOOGL:en_soporte_3m": "2026-12-11",
+  "UBER:en_soporte_3m": "2026-12-11"
  },
  "log": [
-  {
-   "ts": "2026-11-11T13:45:21.219Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 3.97,
-   "rsi14": 24.34,
-   "message_id": 97,
-   "analista": "SEÑAL DE VENTA",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-11T13:45:21.489Z",
-   "ticker": "MU",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "cruza_arriba_sma200",
-    "sube_fuerte"
-   ],
-   "precio": 163.06,
-   "rsi14": 40.75,
-   "message_id": 98,
-   "analista": "SEÑAL DE COMPRA",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-11T13:45:21.777Z",
-   "ticker": "AMZN",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_resistencia_3m",
-    "sube_fuerte"
-   ],
-   "precio": 1.99,
-   "rsi14": 61.76,
-   "message_id": 99,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-11T13:45:26.693Z",
    "ticker": "NVDA",
@@ -7902,6 +7861,54 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte de tres meses con RSI en zona de recuperación, respaldado por la confianza de la administración en duplicar ingresos por CPU hacia 2027. Plan: entrada US$ 42,91 · stop US$ 41,00 · objetivo US$ 54,50 Riesgo: Volatilidad alta por tendencia bajista de corto plazo y debilidad en segmentos de gaming y clientes. Confianza: media",
    "radarTexto": "RADAR. AMD a US$ 42,91 MEP (-0,3% hoy, -16,6% en la semana). Confirmado por titulares: pivote hacia centros de datos con ventas débiles en gaming y clientes, y compra de acciones por Cathie Wood. Probable: confianza de la administración en duplicar i",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-11T15:00:32.042Z",
+   "ticker": "YPFD",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 3.39,
+   "rsi14": 33.53,
+   "message_id": 681,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Cotiza testeando soporte clave a 3.39 dólares y está sobrevendido, pese al ruido político local que castiga a las energéticas. Plan: Mantener lo que ya tiene, vender toda la posición si pierde el soporte de 3.34 dólares para simplificar la cartera. Riesgo: Profundización de la tendencia bajista general del mercado argentino en Wall Street. Confianza: baja",
+   "radarTexto": "RADAR reportando. YPFD cotiza a US$ 3,39 MEP (-2,9% hoy) testeando soporte de 3 meses en tendencia bajista. Confirmado: los titulares atribuyen la caída general de energéticas a una baja del mercado argentino en Wall Street a pesar del auge de Vaca M",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-11T15:00:32.481Z",
+   "ticker": "GOOGL",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.81,
+   "rsi14": 37.05,
+   "message_id": 682,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte de tres meses en 4,72 dólares y VIGÍA da señal compradora a pesar del ruido por IA. Plan: entrada US$ 4,81 · stop US$ 4,50 · objetivo US$ 6,00 Riesgo: Disrupción tecnológica en buscadores y tendencia bajista de corto plazo. Confianza: media",
+   "radarTexto": "RADAR: GOOGL baja a US$ 4,81 MEP por el bajo rendimiento frente a competidores. Probable: presión por recortes de precio objetivo debido a disrupción de búsqueda por IA. Confirmado: la acción cae hacia su soporte técnico clave.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-11T15:00:32.703Z",
+   "ticker": "UBER",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 32.16,
+   "rsi14": 35.21,
+   "message_id": 683,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte crítico de 3 meses con RSI de sobreventa y castigo excesivo por ruido de robotaxis. Plan: entrada US$ 32,16 · stop US$ 31,00 · objetivo US$ 38,00 Riesgo: Volatilidad bajista de corto plazo y presión continua en múltiplos tecnológicos. Confianza: media",
+   "radarTexto": "RADAR: UBER cotiza a US$ 32,16 MEP (+1,5% hoy, pero -6,7% en la semana) y está en soporte de 3 meses. Confirmado: analistas recortaron precios objetivo, rebajaron calificaciones y bajaron estimaciones de valor justo por riesgos de crecimiento, múltip",
    "debatido": true
   }
  ]
