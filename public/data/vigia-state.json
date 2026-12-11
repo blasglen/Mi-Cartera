@@ -22,53 +22,13 @@
   "MSFT:rsi_sobrevendido": "2026-12-11",
   "VIST:en_soporte_3m": "2026-12-11",
   "ABNB:rompe_resistencia_3m": "2026-12-11",
-  "ABNB:sube_fuerte": "2026-12-11"
+  "ABNB:sube_fuerte": "2026-12-11",
+  "NVDA:en_soporte_3m": "2026-12-11",
+  "NVDA:rsi_sobrevendido": "2026-12-11",
+  "VIST:minimo_6m": "2026-12-11",
+  "AMD:en_soporte_3m": "2026-12-11"
  },
  "log": [
-  {
-   "ts": "2026-11-09T13:15:15.961Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 4.07,
-   "rsi14": 25.51,
-   "message_id": 83,
-   "analista": "SEÑAL DE VENTA",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-11T13:45:20.398Z",
-   "ticker": "TSM",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "cruza_arriba_sma200",
-    "sube_fuerte"
-   ],
-   "precio": 48.66,
-   "rsi14": 49.46,
-   "message_id": 95,
-   "analista": "SEÑAL DE COMPRA",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-11T13:45:20.934Z",
-   "ticker": "META",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "cruza_arriba_sma200",
-    "sube_fuerte"
-   ],
-   "precio": 28.43,
-   "rsi14": 48.36,
-   "message_id": 96,
-   "analista": "SEÑAL DE COMPRA",
-   "debatido": true
-  },
   {
    "ts": "2026-11-11T13:45:21.219Z",
    "ticker": "YPFD",
@@ -7895,6 +7855,43 @@
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió la resistencia de 13.26 impulsada por upgrades de JPMorgan, pero pagar tras un salto diario del 5% sin testear el quiebre",
    "radarTexto": "Radar online. ABNB vuela hoy 5,2% y rompe máximos tras subas de recomendación de JPMorgan por crecimiento en IA y perspectiva 2027, sumado al upgrade de Piper Sandler. Confirmado: subas de analistas y optimismo de mercado. Probable: continuidad alcis",
    "debatido": true
+  },
+  {
+   "ts": "2026-12-11T14:30:27.196Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m",
+    "rsi_sobrevendido"
+   ],
+   "precio": 5.54,
+   "rsi14": 29.98,
+   "message_id": 675
+  },
+  {
+   "ts": "2026-12-11T14:30:27.450Z",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "minimo_6m"
+   ],
+   "precio": 17.15,
+   "rsi14": 32.59,
+   "message_id": 677
+  },
+  {
+   "ts": "2026-12-11T14:30:27.698Z",
+   "ticker": "AMD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 42.99,
+   "rsi14": 40.41,
+   "message_id": 678
   }
  ]
 }
