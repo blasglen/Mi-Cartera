@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-11",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -11,7 +11,6 @@
   "YPFD:stop_ppc_30": "2026-12-02",
   "NVDA:stop_ppc_30": "2026-12-03",
   "BABA:stop_ppc_20": "2026-12-03",
-  "UBER:en_soporte_3m": "2026-12-09",
   "CRM:rsi_sobrevendido": "2026-12-09",
   "TSM:stop_ppc_20": "2026-12-10",
   "CRM:en_soporte_3m": "2026-12-10",
@@ -7867,7 +7866,11 @@
    ],
    "precio": 5.54,
    "rsi14": 29.98,
-   "message_id": 675
+   "message_id": 675,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI sobrevendido y soporte de tres meses intacto, a pesar de la salida del CEO y la corrección general. Plan: entrada US$ 5,53 · stop US$ 5,20 · objetivo US$ 8,29 Riesgo: Alta volatilidad tecnológicamente concentrada y capitulación de mercado aún sin piso definitivo. Confianza: baja",
+   "radarTexto": "RADAR reportando. Confirmado por titulares: la salida del CEO Jensen Huang y la caída del mercado arrastraron a la acción, borrando las ganancias previas. Probable: la baja continuará hasta que los inversores capitulen por completo, según analistas.",
+   "debatido": true
   },
   {
    "ts": "2026-12-11T14:30:27.450Z",
@@ -7879,7 +7882,11 @@
    ],
    "precio": 17.15,
    "rsi14": 32.59,
-   "message_id": 677
+   "message_id": 677,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGIA marca venta técnica y Vistar cotiza al borde del soporte de 17.15 arrastrada por el riesgo pais y el castigo local. Plan: Vender toda la posicion para simplificar cartera y salir de Argentina, recomprando solo si rompe resistencia o estabiliza tendencia. Riesgo: Contagio macro local y perforacion de minimos que acelere las bajas en dolares. Confianza: media",
+   "radarTexto": "RADAR: La caída de Vist y el sector energético responde a un desplome general de acciones argentinas y al repunte del riesgo país arriba de 900 puntos. Confirmado: castigo a activos locales. Probable: efecto contagio macroeconómico a pesar de los réc",
+   "debatido": true
   },
   {
    "ts": "2026-12-11T14:30:27.698Z",
@@ -7891,7 +7898,11 @@
    ],
    "precio": 42.99,
    "rsi14": 40.41,
-   "message_id": 678
+   "message_id": 678,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte de tres meses con RSI en zona de recuperación, respaldado por la confianza de la administración en duplicar ingresos por CPU hacia 2027. Plan: entrada US$ 42,91 · stop US$ 41,00 · objetivo US$ 54,50 Riesgo: Volatilidad alta por tendencia bajista de corto plazo y debilidad en segmentos de gaming y clientes. Confianza: media",
+   "radarTexto": "RADAR. AMD a US$ 42,91 MEP (-0,3% hoy, -16,6% en la semana). Confirmado por titulares: pivote hacia centros de datos con ventas débiles en gaming y clientes, y compra de acciones por Cathie Wood. Probable: confianza de la administración en duplicar i",
+   "debatido": true
   }
  ]
 }
