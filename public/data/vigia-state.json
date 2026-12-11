@@ -12,7 +12,6 @@
   "NVDA:stop_ppc_30": "2026-12-03",
   "CRM:rsi_sobrevendido": "2026-12-09",
   "TSM:stop_ppc_20": "2026-12-10",
-  "CRM:en_soporte_3m": "2026-12-10",
   "MSFT:en_soporte_3m": "2026-12-10",
   "GOOGL:stop_ppc_20": "2026-12-10",
   "MSFT:cruza_arriba_sma200": "2026-12-11",
@@ -29,23 +28,10 @@
   "UBER:en_soporte_3m": "2026-12-11",
   "BABA:stop_ppc_20": "2026-12-11",
   "BABA:sube_fuerte": "2026-12-11",
-  "ADBE:en_soporte_3m": "2026-12-11"
+  "ADBE:en_soporte_3m": "2026-12-11",
+  "CRM:rompe_soporte_3m": "2026-12-11"
  },
  "log": [
-  {
-   "ts": "2026-11-11T13:45:27.230Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rsi_sobrevendido",
-    "minimo_6m"
-   ],
-   "precio": 20.06,
-   "rsi14": 29.93,
-   "message_id": 103,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-11T13:45:27.528Z",
    "ticker": "QQQ",
@@ -7915,6 +7901,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte de tres meses con RSI en zona de sobreventa extrema, mientras el mercado castiga injustamente por IA a un papel que Burry acumula a siete veces ganancias. Plan: entrada US$ 4.88 · stop US$ 4.50 · objetivo US$ 5.75 Riesgo: Volatilidad alta por miedo injustificado a la disrupción de la inteligencia artificial. Confianza: media",
    "radarTexto": "Confirmado: La baja responde a un pronóstico de ingresos 2027 decepcionante y dudas sobre disrupción de IA en Photoshop. Probable: El mercado castiga el papel por temores a IA, mientras Michael Burry compra más acciones a 7 veces ganancias.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-11T20:00:29.851Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 9.7,
+   "rsi14": 25.63,
+   "message_id": 686,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca no comprar tras romper soporte con caída semanal de 9,2 por ciento y dudas sobre IA, aunque opera en sobreventa con RSI de 25,6. Plan: entrada US$ 8,57 · stop US$ 7,50 · objetivo US$ 12,00 Riesgo: tendencia bajista acelerada y castigo al sector software sin confirmación de piso técnico firme. Confianza: baja",
+   "radarTexto": "RADAR: CRM cotiza a US$ 9,70 MEP tras caer 9,2% semanal y quebrar soporte, operando bajista con RSI en sobreventa. Probable: castigo al sector software y dudas sobre monetización de IA frente al silencio de la compañía. Confirmado por titulares: reco",
    "debatido": true
   }
  ]
