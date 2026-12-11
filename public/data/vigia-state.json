@@ -20,37 +20,11 @@
   "MELI:stop_ppc_20": "2026-12-10",
   "GOOGL:stop_ppc_20": "2026-12-10",
   "NVDA:en_soporte_3m": "2026-12-10",
-  "MSFT:cruza_arriba_sma200": "2026-12-11"
+  "MSFT:cruza_arriba_sma200": "2026-12-11",
+  "MSFT:rsi_sobrevendido": "2026-12-11",
+  "VIST:en_soporte_3m": "2026-12-11"
  },
  "log": [
-  {
-   "ts": "2026-11-09T13:01:09.262Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.1,
-   "rsi14": 25.61,
-   "message_id": 80,
-   "analista": "MANTENER",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-09T13:01:09.520Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.7,
-   "rsi14": 28.59,
-   "message_id": 81,
-   "analista": "MANTENER",
-   "debatido": true
-  },
   {
    "ts": "2026-11-09T13:01:09.793Z",
    "ticker": "BMA",
@@ -7885,6 +7859,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebota justo en la media de 200 ruedas a pesar del ruido temporal por la desaceleración de Copilot. Plan: entrada US$ 15,49 · stop US$ 14,00 · objetivo US$ 19,50 Riesgo: Alta volatilidad por presión regulatoria y dudas sobre la monetización de la inteligencia artificial. Confianza: media",
    "radarTexto": "Confirmado: Las caídas recientes responden a dudas sobre Microsoft 365 y Copilot, además de temores sobre la desaceleración de ventas de OpenAI. Probable: Las tensiones regulatorias y los riesgos en el negocio de inteligencia artificial también presi",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-11T13:30:30.289Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "rsi_sobrevendido"
+   ],
+   "precio": 15.41,
+   "rsi14": 29.22,
+   "message_id": 672,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en 29.22 marca sobreventa extrema sin ruidos macro recientes que justifiquen la caída. Plan: entrada US$ 15.41 · stop US$ 14.20 · objetivo US$ 18.50 Riesgo: Tendencia bajista de corto plazo y volatilidad tech sostenida. Confianza: media",
+   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-11T13:30:30.774Z",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 17.33,
+   "rsi14": 33.56,
+   "message_id": 673,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 17.15 dólares mientras el riesgo país castiga a Vist pese a récords en Vaca Muerta. Plan: Mantener lo que tiene y evaluar venta total solo si rompe soporte, ya que pesa menos del uno por ciento. Riesgo: Alta volatilidad local y presión bajista general en energéticas argentinas. Confianza: baja",
+   "radarTexto": "Titulares: Confirmado, caída general de energéticas y acciones argentinas por riesgo país arriba de 900 puntos. Probable, divergencia con récords de Vaca Muerta.",
    "debatido": true
   }
  ]
