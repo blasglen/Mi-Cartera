@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-10",
- "apertura": true,
+ "fecha": "2026-12-11",
+ "apertura": false,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -13,41 +13,16 @@
   "BABA:stop_ppc_20": "2026-12-03",
   "UBER:en_soporte_3m": "2026-12-09",
   "CRM:rsi_sobrevendido": "2026-12-09",
-  "ADBE:rompe_soporte_3m": "2026-12-10",
-  "ADBE:rsi_sobrevendido": "2026-12-10",
-  "ADBE:cae_fuerte": "2026-12-10",
-  "BBAR:en_soporte_3m": "2026-12-10",
   "TSM:stop_ppc_20": "2026-12-10",
-  "CRM:rompe_soporte_3m": "2026-12-10",
   "CRM:en_soporte_3m": "2026-12-10",
-  "AMD:cruza_arriba_sma200": "2026-12-10",
-  "SPY:cruza_arriba_sma200": "2026-12-10",
-  "MU:cruza_arriba_sma200": "2026-12-10",
-  "MU:sube_fuerte": "2026-12-10",
-  "ABNB:rompe_resistencia_3m": "2026-12-10",
   "MSFT:en_soporte_3m": "2026-12-10",
   "ADBE:en_soporte_3m": "2026-12-10",
   "MELI:stop_ppc_20": "2026-12-10",
   "GOOGL:stop_ppc_20": "2026-12-10",
-  "NVDA:rsi_sobrevendido": "2026-12-10",
-  "MSFT:rompe_soporte_3m": "2026-12-10",
-  "NVDA:en_soporte_3m": "2026-12-10"
+  "NVDA:en_soporte_3m": "2026-12-10",
+  "MSFT:cruza_arriba_sma200": "2026-12-11"
  },
  "log": [
-  {
-   "ts": "2026-11-09T13:01:08.746Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 13.28,
-   "rsi14": 31.66,
-   "message_id": 79,
-   "analista": "SEÑAL DE COMPRA",
-   "debatido": true
-  },
   {
    "ts": "2026-11-09T13:01:09.262Z",
    "ticker": "GGAL",
@@ -7894,6 +7869,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte crítico de tres meses con RSI en sobreventa extrema de 29, desafiando el ruido político y las demoras operativas. Plan: entrada US$ 5,57 · stop US$ 5,10 · objetivo US$ 8,45 Riesgo: Alta volatilidad por ruptura de medias móviles largas y cautela institucional hasta 2027. Confianza: baja",
    "radarTexto": "RADAR al habla. Los titulares confirman que el rally de Jensen Huang se desvaneció y la empresa emitió advertencias internas, sumado a ruido político por operaciones de Trump y demoras en balances. Es probable que esto alimente la cautela de Wall Str",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-11T06:53:40.208Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 15.49,
+   "rsi14": 30.59,
+   "message_id": 671,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebota justo en la media de 200 ruedas a pesar del ruido temporal por la desaceleración de Copilot. Plan: entrada US$ 15,49 · stop US$ 14,00 · objetivo US$ 19,50 Riesgo: Alta volatilidad por presión regulatoria y dudas sobre la monetización de la inteligencia artificial. Confianza: media",
+   "radarTexto": "Confirmado: Las caídas recientes responden a dudas sobre Microsoft 365 y Copilot, además de temores sobre la desaceleración de ventas de OpenAI. Probable: Las tensiones regulatorias y los riesgos en el negocio de inteligencia artificial también presi",
    "debatido": true
   }
  ]
