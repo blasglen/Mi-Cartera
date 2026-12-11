@@ -26,38 +26,12 @@
   "AMD:en_soporte_3m": "2026-12-11",
   "YPFD:en_soporte_3m": "2026-12-11",
   "GOOGL:en_soporte_3m": "2026-12-11",
-  "UBER:en_soporte_3m": "2026-12-11"
+  "UBER:en_soporte_3m": "2026-12-11",
+  "BABA:stop_ppc_20": "2026-12-11",
+  "BABA:sube_fuerte": "2026-12-11",
+  "ADBE:en_soporte_3m": "2026-12-11"
  },
  "log": [
-  {
-   "ts": "2026-11-11T13:45:26.693Z",
-   "ticker": "NVDA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m",
-    "rsi_sobrevendido",
-    "minimo_6m",
-    "cae_fuerte"
-   ],
-   "precio": 7.72,
-   "rsi14": 26.45,
-   "message_id": 100,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-11T13:45:26.961Z",
-   "ticker": "LLY",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_resistencia_3m"
-   ],
-   "precio": 26.64,
-   "rsi14": 67.29,
-   "message_id": 102,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-11T13:45:27.230Z",
    "ticker": "VIST",
@@ -7908,6 +7882,39 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte crítico de 3 meses con RSI de sobreventa y castigo excesivo por ruido de robotaxis. Plan: entrada US$ 32,16 · stop US$ 31,00 · objetivo US$ 38,00 Riesgo: Volatilidad bajista de corto plazo y presión continua en múltiplos tecnológicos. Confianza: media",
    "radarTexto": "RADAR: UBER cotiza a US$ 32,16 MEP (+1,5% hoy, pero -6,7% en la semana) y está en soporte de 3 meses. Confirmado: analistas recortaron precios objetivo, rebajaron calificaciones y bajaron estimaciones de valor justo por riesgos de crecimiento, múltip",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-11T16:15:22.462Z",
+   "ticker": "BABA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20",
+    "sube_fuerte"
+   ],
+   "precio": 10.34,
+   "rsi14": 45.17,
+   "message_id": 684,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta técnica bajo medias móviles con resistencia geopolítica por presión de EE.UU. a tecnológicas chinas. Plan: Vender toda la posición en BABA al precio actual y recomprar recién si supera la resistencia de US$ 13.50 con volumen. Riesgo: Volatilidad geopolítica y posible profundización de la tendencia bajista de largo plazo. Confianza: media",
+   "radarTexto": "RADAR al habla. Titulares confirman dudas por presión de EE.UU. a tecnológicas chinas y debate sobre si conviene comprar tras bajas acumuladas, además de mención a compras de grandes fondos. Probable ruido geopolítico afectando la confianza mientras ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-11T16:15:22.956Z",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.88,
+   "rsi14": 33.74,
+   "message_id": 685,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte de tres meses con RSI en zona de sobreventa extrema, mientras el mercado castiga injustamente por IA a un papel que Burry acumula a siete veces ganancias. Plan: entrada US$ 4.88 · stop US$ 4.50 · objetivo US$ 5.75 Riesgo: Volatilidad alta por miedo injustificado a la disrupción de la inteligencia artificial. Confianza: media",
+   "radarTexto": "Confirmado: La baja responde a un pronóstico de ingresos 2027 decepcionante y dudas sobre disrupción de IA en Photoshop. Probable: El mercado castiga el papel por temores a IA, mientras Michael Burry compra más acciones a 7 veces ganancias.",
    "debatido": true
   }
  ]
