@@ -18,7 +18,6 @@
   "MSFT:en_soporte_3m": "2026-12-10",
   "ADBE:en_soporte_3m": "2026-12-10",
   "GOOGL:stop_ppc_20": "2026-12-10",
-  "NVDA:en_soporte_3m": "2026-12-10",
   "MSFT:cruza_arriba_sma200": "2026-12-11",
   "MSFT:rsi_sobrevendido": "2026-12-11",
   "VIST:en_soporte_3m": "2026-12-11",
@@ -7891,7 +7890,11 @@
    ],
    "precio": 13.5,
    "rsi14": 60.86,
-   "message_id": 674
+   "message_id": 674,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió la resistencia de 13.26 impulsada por upgrades de JPMorgan, pero pagar tras un salto diario del 5% sin testear el quiebre",
+   "radarTexto": "Radar online. ABNB vuela hoy 5,2% y rompe máximos tras subas de recomendación de JPMorgan por crecimiento en IA y perspectiva 2027, sumado al upgrade de Piper Sandler. Confirmado: subas de analistas y optimismo de mercado. Probable: continuidad alcis",
+   "debatido": true
   }
  ]
 }
