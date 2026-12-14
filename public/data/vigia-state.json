@@ -25,23 +25,10 @@
   "MELI:stop_ppc_20": "2026-12-14",
   "NVDA:en_soporte_3m": "2026-12-14",
   "MSFT:rompe_soporte_3m": "2026-12-14",
-  "VIST:en_soporte_3m": "2026-12-14"
+  "VIST:en_soporte_3m": "2026-12-14",
+  "ADBE:en_soporte_3m": "2026-12-14"
  },
  "log": [
-  {
-   "ts": "2026-11-11T15:15:21.597Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 13.11,
-   "rsi14": 30.27,
-   "message_id": 118,
-   "analista": "SEÑAL DE COMPRA",
-   "debatido": true
-  },
   {
    "ts": "2026-11-11T15:15:22.154Z",
    "ticker": "BMA",
@@ -7934,6 +7921,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte de tres meses en diecisiete con quince y cae arrastrada por el mercado argentino sin drivers propios en contra. Plan: Mantener lo que ya tiene en cartera y activar stop si pierde de forma firme los diecisiete dólares. Riesgo: Mayor castigo a los activos locales y profundización de la tendencia bajista general. Confianza: baja",
    "radarTexto": "RADAR reporta: Los titulares confirman un fuerte castigo a las acciones argentinas con caídas del Merval y rescatan un atractivo general por precios de ganga y compras de fondos internacionales, pero no explican factores específicos de Vista Energy. ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-14T20:30:31.832Z",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.9,
+   "rsi14": 35.82,
+   "message_id": 701,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca compra en soporte de tres meses a 4.81 con RSI en sobreventa, absorbiendo el castigo injustificado por guía floja que ignoró la apuesta de Burry. Plan: entrada US$ 4.90 · stop US$ 4.50 · objetivo US$ 6.40 Riesgo: Tendencia bajista macro en medias móviles y volatilidad propia de tecnología de crecimiento a cinco años. Confianza: media",
+   "radarTexto": "RADAR. ADBE cae fuerte (-1,9% hoy, -40,3% interanual). Probable: impacto por crecimiento subpar a pesar de superar ganancias del Q4 y la fuerte apuesta del inversor Michael Burry. Confirmado: no hay otros factores operativos directos en los títulos.",
    "debatido": true
   }
  ]

@@ -15749,6 +15749,20 @@
    ],
    "precio": 17.38,
    "resultado": {}
+  },
+  {
+   "ts": "2026-12-14T20:30:31.832Z",
+   "fecha": "2026-12-14",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.9,
+   "resultado": {}
   }
  ],
  "precios": {
@@ -16642,46 +16656,46 @@
    "V": 25.24
   },
   "2026-12-14": {
-   "SPY": 12.32,
-   "BBAR": 3.17,
-   "ORCL": 34.99,
-   "PANW": 9.08,
-   "MU": 162.68,
+   "SPY": 12.31,
+   "BBAR": 3.15,
+   "ORCL": 34.7,
+   "PANW": 9.07,
+   "MU": 162.87,
    "NVDA": 5.52,
-   "AMD": 43.57,
+   "AMD": 43.62,
    "BMA": 5.8,
-   "COST": 22.78,
+   "COST": 22.86,
    "MA": 21.08,
-   "ABNB": 13.17,
-   "MELI": 12.52,
-   "META": 29.03,
-   "YPFD": 3.62,
+   "ABNB": 13.16,
+   "MELI": 12.54,
+   "META": 29.08,
+   "YPFD": 3.63,
    "CEPU": 1.16,
-   "VIST": 17.34,
+   "VIST": 17.39,
    "GGAL": 2.98,
    "AVGO": 9.5,
-   "QQQ": 33.54,
-   "TSM": 38.17,
+   "QQQ": 33.6,
+   "TSM": 38.31,
    "AMZN": 1.85,
    "LLY": 25.79,
-   "TSLA": 25.65,
-   "AAPL": 17.46,
-   "BABA": 9.98,
+   "TSLA": 25.57,
+   "AAPL": 17.45,
+   "BABA": 10.01,
    "NFLX": 1.31,
    "GOOGL": 4.88,
-   "SNOW": 9.81,
-   "CRM": 9.61,
-   "ADBE": 4.91,
+   "SNOW": 9.87,
+   "CRM": 9.63,
+   "ADBE": 4.9,
    "UBER": 31.94,
-   "PFE": 7.33,
-   "MSFT": 15.07,
-   "V": 25.17
+   "PFE": 7.35,
+   "MSFT": 15.06,
+   "V": 25.2
   }
  },
  "ultimoResumen": "2026-12-11",
  "resumen": {
-  "actualizado": "2026-12-14T20:15:22.688Z",
-  "senales": 557,
+  "actualizado": "2026-12-14T20:30:40.559Z",
+  "senales": 558,
   "porVeredicto": {
    "SEÑAL DE COMPRA": {
     "1": {
