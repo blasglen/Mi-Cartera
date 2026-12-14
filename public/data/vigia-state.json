@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-14",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -14,54 +14,14 @@
   "TSM:stop_ppc_20": "2026-12-10",
   "MSFT:en_soporte_3m": "2026-12-10",
   "GOOGL:stop_ppc_20": "2026-12-10",
-  "UBER:en_soporte_3m": "2026-12-11",
   "BABA:stop_ppc_20": "2026-12-11",
-  "CRM:en_soporte_3m": "2026-12-12"
+  "CRM:en_soporte_3m": "2026-12-12",
+  "MU:cruza_arriba_sma200": "2026-12-14",
+  "MU:sube_fuerte": "2026-12-14",
+  "AVGO:cruza_arriba_sma200": "2026-12-14",
+  "AMD:cruza_arriba_sma200": "2026-12-14"
  },
  "log": [
-  {
-   "ts": "2026-11-11T13:45:27.788Z",
-   "ticker": "TSLA",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "cruza_arriba_sma200",
-    "sube_fuerte"
-   ],
-   "precio": 27.1,
-   "rsi14": 52.66,
-   "message_id": 105,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-11T13:45:32.195Z",
-   "ticker": "COST",
-   "enCartera": false,
-   "veredicto": "ESPERAR",
-   "eventos": [
-    "rompe_resistencia_3m",
-    "rsi_sobrecomprado"
-   ],
-   "precio": 23.64,
-   "rsi14": 72.68,
-   "message_id": 106,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-11T14:00:27.482Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m",
-    "rsi_sobrevendido"
-   ],
-   "precio": 3.16,
-   "rsi14": 29.58,
-   "message_id": 107,
-   "analista": "MANTENER",
-   "debatido": true
-  },
   {
    "ts": "2026-11-11T14:30:20.129Z",
    "ticker": "MELI",
@@ -7906,6 +7866,55 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel rompió soporte de tres meses con RSI en sobreventa extrema de 25 y sin noticias bajistas propias. Plan: entrada US$ 9,65 · stop US$ 8,50 · objetivo US$ 12,50 Riesgo: Volatilidad alta por tendencia bajista vigente y arrastre del sector tecnológico. Confianza: baja",
    "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-14T15:00:31.126Z",
+   "ticker": "MU",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 168.89,
+   "rsi14": 55.09,
+   "message_id": 690,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebota fuerte tras cruzar la media de 200 por habilitación de recompra y mejores expectativas de contratos. Plan: entrada US$ 168.89 · stop US$ 147.75 · objetivo US$ 228.74 Riesgo: Alta volatilidad sectorial y dependencia del balance próximo. Confianza: media",
+   "radarTexto": "RADAR al habla. Confirmado: sube fuerte porque habilitaron recompra de acciones y analistas esperan que le gane a las estimaciones por precios de contratos. Probable: repunta por cobertura de la caída desde junio ante la previa de balances.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-14T15:00:31.352Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 9.78,
+   "rsi14": 59.04,
+   "message_id": 691,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rompió la media de 200 al alza apoyada por sólidos resultados en chips de IA y optimismo en Wall Street. Plan: entrada US$ 9.78 · stop US$ 8.89 · objetivo US$ 11.33 Riesgo: Volatilidad del sector tecnológico y posible techo en la resistencia de 10.12 dólares. Confianza: media",
+   "radarTexto": "RADAR reportando AVGO. Confirmado por titulares: fuertes resultados del Q4, iniciativas para accionistas y optimismo de Wall Street que la posiciona como nueva favorita en chips de IA. Probable: compras agresivas ante la expectativa de crecimiento ru",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-14T15:00:31.567Z",
+   "ticker": "AMD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 45.87,
+   "rsi14": 45.19,
+   "message_id": 692,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebote técnico apoyado en la media de 200 ruedas y el nuevo acuerdo de inteligencia artificial por 8.200 millones de dólares. Plan: entrada US$ 45.87 · stop US$ 42.50 · objetivo US$ 54.25 Riesgo: Volatilidad alta por el sector de chips y posible contagio bajista desde Nvidia. Confianza: media",
+   "radarTexto": "RADAR ALERTA AMD. Confirmado: subió 3,15 el lunes impulsado por un acuerdo de IA por 8.200 millones con la startup de Fei Fei Li. Probable: arrastra bajas del 19 en el mes por la turbulencia de NVIDIA y temores de burbuja en chips.",
    "debatido": true
   }
  ]
