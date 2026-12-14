@@ -20,23 +20,10 @@
   "MU:sube_fuerte": "2026-12-14",
   "AVGO:cruza_arriba_sma200": "2026-12-14",
   "AMD:cruza_arriba_sma200": "2026-12-14",
-  "MSFT:cruza_abajo_sma200": "2026-12-14"
+  "MSFT:cruza_abajo_sma200": "2026-12-14",
+  "UBER:en_soporte_3m": "2026-12-14"
  },
  "log": [
-  {
-   "ts": "2026-11-11T14:45:18.098Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "rsi_sobrevendido"
-   ],
-   "precio": 12.97,
-   "rsi14": 29.52,
-   "message_id": 111,
-   "analista": "SEÑAL DE COMPRA",
-   "debatido": true
-  },
   {
    "ts": "2026-11-11T14:45:18.368Z",
    "ticker": "YPFD",
@@ -7917,6 +7904,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta tras cruzar la media de 200 y el RSI roza sobreventa, pero el contexto de burbuja tecnológica y alto costo de IA justifica salir. Plan: Vender toda la posición en MSFT y redirigir los nuevos fondos al SPY junto al aporte mensual. Riesgo: Vender en el soporte de largo plazo y perder un rebote técnico rápido. Confianza: media",
    "radarTexto": "RADAR: El movimiento bajista se explica por la baja de acciones y recortes de exposición (confirmado), vinculado a temores de burbuja tecnológica, el costo de la inteligencia artificial y problemas operativos globales (probable).",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-14T16:45:23.207Z",
+   "ticker": "UBER",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 32.23,
+   "rsi14": 35.74,
+   "message_id": 695,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte de tres meses con RSI en zona de sobreventa y el CEO comprando, absorbiendo el castigo por el ruido de robotaxis. Plan: entrada US$ 32.23 · stop US$ 30.50 · objetivo US$ 37.90 Riesgo: Volatilidad alta y presión bajista de corto plazo si el sector tecnológico corrige más. Confianza: media",
+   "radarTexto": "RADAR reporta: La caída responde al descuento de Wells Fargo por la amenaza de robotaxis de Tesla y Waymo y a siete ruedas en baja. Como probable se menciona que cotiza barata en caja y que el CEO compró 10 millones en acciones.",
    "debatido": true
   }
  ]
