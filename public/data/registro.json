@@ -15679,6 +15679,48 @@
    ],
    "precio": 32.23,
    "resultado": {}
+  },
+  {
+   "ts": "2026-12-14T17:15:25.667Z",
+   "fecha": "2026-12-14",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": "SEÑAL DE COMPRA",
+   "eventos": [
+    "rsi_sobrevendido"
+   ],
+   "precio": 15.3,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-14T17:15:26.275Z",
+   "fecha": "2026-12-14",
+   "ticker": "MELI",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 12.54,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-14T17:15:26.521Z",
+   "fecha": "2026-12-14",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 5.54,
+   "resultado": {}
   }
  ],
  "precios": {
@@ -16572,46 +16614,46 @@
    "V": 25.24
   },
   "2026-12-14": {
-   "SPY": 12.42,
+   "SPY": 12.4,
    "BBAR": 3.21,
-   "ORCL": 35.5,
-   "PANW": 9.35,
-   "MU": 164.13,
-   "NVDA": 5.58,
-   "AMD": 44.6,
+   "ORCL": 35.42,
+   "PANW": 9.23,
+   "MU": 163.08,
+   "NVDA": 5.54,
+   "AMD": 44.29,
    "BMA": 5.88,
-   "COST": 22.86,
-   "MA": 21.13,
-   "ABNB": 13.26,
-   "MELI": 12.6,
-   "META": 29.48,
+   "COST": 22.8,
+   "MA": 21.1,
+   "ABNB": 13.25,
+   "MELI": 12.54,
+   "META": 29.39,
    "YPFD": 3.62,
    "CEPU": 1.16,
    "VIST": 17.51,
    "GGAL": 3.02,
-   "AVGO": 9.58,
-   "QQQ": 33.88,
-   "TSM": 38.56,
-   "AMZN": 1.86,
-   "LLY": 25.9,
-   "TSLA": 25.63,
-   "AAPL": 17.66,
-   "BABA": 10.04,
+   "AVGO": 9.59,
+   "QQQ": 33.79,
+   "TSM": 38.33,
+   "AMZN": 1.85,
+   "LLY": 25.86,
+   "TSLA": 25.55,
+   "AAPL": 17.62,
+   "BABA": 10.02,
    "NFLX": 1.31,
-   "GOOGL": 4.92,
-   "SNOW": 9.86,
+   "GOOGL": 4.95,
+   "SNOW": 9.88,
    "CRM": 9.75,
-   "ADBE": 5.01,
-   "UBER": 32.23,
-   "PFE": 7.32,
-   "MSFT": 15.38,
-   "V": 25.26
+   "ADBE": 5,
+   "UBER": 32.1,
+   "PFE": 7.33,
+   "MSFT": 15.3,
+   "V": 25.25
   }
  },
  "ultimoResumen": "2026-12-11",
  "resumen": {
-  "actualizado": "2026-12-14T17:00:30.622Z",
-  "senales": 552,
+  "actualizado": "2026-12-14T17:15:52.963Z",
+  "senales": 555,
   "porVeredicto": {
    "SEÑAL DE COMPRA": {
     "1": {

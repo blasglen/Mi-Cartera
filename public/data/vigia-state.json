@@ -21,51 +21,12 @@
   "AVGO:cruza_arriba_sma200": "2026-12-14",
   "AMD:cruza_arriba_sma200": "2026-12-14",
   "MSFT:cruza_abajo_sma200": "2026-12-14",
-  "UBER:en_soporte_3m": "2026-12-14"
+  "UBER:en_soporte_3m": "2026-12-14",
+  "MSFT:rsi_sobrevendido": "2026-12-14",
+  "MELI:stop_ppc_20": "2026-12-14",
+  "NVDA:en_soporte_3m": "2026-12-14"
  },
  "log": [
-  {
-   "ts": "2026-11-11T14:45:18.368Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "cae_fuerte"
-   ],
-   "precio": 3.9,
-   "rsi14": 23.53,
-   "message_id": 112,
-   "analista": "MANTENER",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-11T14:45:18.656Z",
-   "ticker": "NVDA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "stop_ppc_20"
-   ],
-   "precio": 7.56,
-   "rsi14": 25.26,
-   "message_id": 113,
-   "analista": "SEÑAL DE VENTA",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-11T14:45:18.934Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 19.82,
-   "rsi14": 29.18,
-   "message_id": 114,
-   "analista": "SEÑAL DE VENTA",
-   "debatido": true
-  },
   {
    "ts": "2026-11-11T14:45:25.485Z",
    "ticker": "BBAR",
@@ -7920,6 +7881,54 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte de tres meses con RSI en zona de sobreventa y el CEO comprando, absorbiendo el castigo por el ruido de robotaxis. Plan: entrada US$ 32.23 · stop US$ 30.50 · objetivo US$ 37.90 Riesgo: Volatilidad alta y presión bajista de corto plazo si el sector tecnológico corrige más. Confianza: media",
    "radarTexto": "RADAR reporta: La caída responde al descuento de Wells Fargo por la amenaza de robotaxis de Tesla y Waymo y a siete ruedas en baja. Como probable se menciona que cotiza barata en caja y que el CEO compró 10 millones en acciones.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-14T17:15:25.667Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "rsi_sobrevendido"
+   ],
+   "precio": 15.3,
+   "rsi14": 29.88,
+   "message_id": 696,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema y soporte clave en 15.41, aunque hay dudas en el mercado por la monetización de la inteligencia artificial. Plan: entrada US$ 15.30 · stop US$ 14.50 · objetivo US$ 19.50 Riesgo: corrección adicional por rotación de capital hacia Nvidia y demora en retornos de IA. Confianza: media",
+   "radarTexto": "Titulares: Coinciden en debate sobre valuación atractiva por caída reciente, dudas por demora en retornos de IA y posibles movimientos con OpenAI. Confirmado: debate de mercado sobre precio actual y múltiplos. Probable: presión vendedora por rotación",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-14T17:15:26.275Z",
+   "ticker": "MELI",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 12.54,
+   "rsi14": 40.32,
+   "message_id": 697,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta bajo todas las medias y hay presión por márgenes y riesgo en Brasil, pese a compras de directivos y avance de IA. Plan: Vender todo por señal técnica bajista y baja exposición a Argentina, y recomprarías si perfora soporte cerca de 11.61 o rompe al alza la SMA20 en 12.84. Riesgo: Volatilidad alta en tecnología y deterioro técnico de corto plazo que arrastre el precio a mínimos de 6 meses. Confi",
+   "radarTexto": "RADAR: MELI opera a USD 12,54 (-2,4% hoy) bajo medias móviles y con señal de VIGÍA activada. Confirmado según titulares: director compró USD 5 millones en acciones y avanza la IA Mago en fintech. Probable: caídas por debate sobre márgenes, riesgo fis",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-14T17:15:26.521Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 5.54,
+   "rsi14": 31.18,
+   "message_id": 698,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte crítico de 5.47 y RSI en 31.18 con rebote técnico, pese al ruido político y la baja de Amazon. Plan: entrada US$ 152.25 · stop US$ 5.00 · objetivo US$ 8.50 Riesgo: Volatilidad extrema por tendencia bajista y presión regulatoria de Washington. Confianza: baja",
+   "radarTexto": "RADAR reportando. Los titulares explican la baja por presiones políticas desde Washington y temores del mercado a una trampa, mientras que Amazon confirmó que desplegará 2 millones de GPUs adicionales. Es probable que el sector enfrente ajustes de gu",
    "debatido": true
   }
  ]
