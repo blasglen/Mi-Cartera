@@ -12,7 +12,6 @@
   "NVDA:stop_ppc_30": "2026-12-03",
   "CRM:rsi_sobrevendido": "2026-12-09",
   "TSM:stop_ppc_20": "2026-12-10",
-  "MSFT:en_soporte_3m": "2026-12-10",
   "GOOGL:stop_ppc_20": "2026-12-10",
   "BABA:stop_ppc_20": "2026-12-11",
   "CRM:en_soporte_3m": "2026-12-12",
@@ -24,37 +23,11 @@
   "UBER:en_soporte_3m": "2026-12-14",
   "MSFT:rsi_sobrevendido": "2026-12-14",
   "MELI:stop_ppc_20": "2026-12-14",
-  "NVDA:en_soporte_3m": "2026-12-14"
+  "NVDA:en_soporte_3m": "2026-12-14",
+  "MSFT:rompe_soporte_3m": "2026-12-14",
+  "VIST:en_soporte_3m": "2026-12-14"
  },
  "log": [
-  {
-   "ts": "2026-11-11T14:45:25.485Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rsi_sobrevendido",
-    "minimo_6m"
-   ],
-   "precio": 3.69,
-   "rsi14": 28.32,
-   "message_id": 115,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-11T14:45:26.344Z",
-   "ticker": "BMA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m",
-    "minimo_6m"
-   ],
-   "precio": 5.99,
-   "rsi14": 30.15,
-   "message_id": 116,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-11T15:15:21.597Z",
    "ticker": "MELI",
@@ -7929,6 +7902,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte crítico de 5.47 y RSI en 31.18 con rebote técnico, pese al ruido político y la baja de Amazon. Plan: entrada US$ 152.25 · stop US$ 5.00 · objetivo US$ 8.50 Riesgo: Volatilidad extrema por tendencia bajista y presión regulatoria de Washington. Confianza: baja",
    "radarTexto": "RADAR reportando. Los titulares explican la baja por presiones políticas desde Washington y temores del mercado a una trampa, mientras que Amazon confirmó que desplegará 2 millones de GPUs adicionales. Es probable que el sector enfrente ajustes de gu",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-14T17:30:28.338Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 15.22,
+   "rsi14": 29.39,
+   "message_id": 699,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGIA marca rotura de soporte en 15.41 y RADAR confirma presión vendedora por dudas en IA y rotación a Nvidia. Plan: Vender toda la posición en MSFT por debajo del 1 por ciento para simplificar y recomprar recién si supera la media de 50 en 17.82 dólares MEP. Riesgo: Continuar cayendo hacia el soporte de 12.07 por mas recortes de calificación y debilidad técnica. Confianza: baja",
+   "radarTexto": "RADAR. MSFT en 15,22 dólares MEP (-2,3%). Confirmado: caídas por recortes de calificación, ciberataques junto a Meta y dudas sobre la valuación, la IA y OpenAI. Probable: presión vendedora general por rotación hacia otras tecnológicas como Nvidia.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-14T17:30:28.852Z",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 17.38,
+   "rsi14": 33.78,
+   "message_id": 700,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte de tres meses en diecisiete con quince y cae arrastrada por el mercado argentino sin drivers propios en contra. Plan: Mantener lo que ya tiene en cartera y activar stop si pierde de forma firme los diecisiete dólares. Riesgo: Mayor castigo a los activos locales y profundización de la tendencia bajista general. Confianza: baja",
+   "radarTexto": "RADAR reporta: Los titulares confirman un fuerte castigo a las acciones argentinas con caídas del Merval y rescatan un atractivo general por precios de ganga y compras de fondos internacionales, pero no explican factores específicos de Vista Energy. ",
    "debatido": true
   }
  ]
