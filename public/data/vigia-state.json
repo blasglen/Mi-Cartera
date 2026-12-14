@@ -19,24 +19,10 @@
   "MU:cruza_arriba_sma200": "2026-12-14",
   "MU:sube_fuerte": "2026-12-14",
   "AVGO:cruza_arriba_sma200": "2026-12-14",
-  "AMD:cruza_arriba_sma200": "2026-12-14"
+  "AMD:cruza_arriba_sma200": "2026-12-14",
+  "MSFT:cruza_abajo_sma200": "2026-12-14"
  },
  "log": [
-  {
-   "ts": "2026-11-11T14:30:20.129Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m",
-    "minimo_6m"
-   ],
-   "precio": 13.08,
-   "rsi14": 30.12,
-   "message_id": 108,
-   "analista": "SEÑAL DE VENTA",
-   "debatido": true
-  },
   {
    "ts": "2026-11-11T14:45:18.098Z",
    "ticker": "MELI",
@@ -7915,6 +7901,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebote técnico apoyado en la media de 200 ruedas y el nuevo acuerdo de inteligencia artificial por 8.200 millones de dólares. Plan: entrada US$ 45.87 · stop US$ 42.50 · objetivo US$ 54.25 Riesgo: Volatilidad alta por el sector de chips y posible contagio bajista desde Nvidia. Confianza: media",
    "radarTexto": "RADAR ALERTA AMD. Confirmado: subió 3,15 el lunes impulsado por un acuerdo de IA por 8.200 millones con la startup de Fei Fei Li. Probable: arrastra bajas del 19 en el mes por la turbulencia de NVIDIA y temores de burbuja en chips.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-14T15:30:35.824Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "cruza_abajo_sma200"
+   ],
+   "precio": 15.45,
+   "rsi14": 30.95,
+   "message_id": 694,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta tras cruzar la media de 200 y el RSI roza sobreventa, pero el contexto de burbuja tecnológica y alto costo de IA justifica salir. Plan: Vender toda la posición en MSFT y redirigir los nuevos fondos al SPY junto al aporte mensual. Riesgo: Vender en el soporte de largo plazo y perder un rebote técnico rápido. Confianza: media",
+   "radarTexto": "RADAR: El movimiento bajista se explica por la baja de acciones y recortes de exposición (confirmado), vinculado a temores de burbuja tecnológica, el costo de la inteligencia artificial y problemas operativos globales (probable).",
    "debatido": true
   }
  ]
