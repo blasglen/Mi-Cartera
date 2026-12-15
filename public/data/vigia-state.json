@@ -29,25 +29,11 @@
   "MSFT:rsi_sobrevendido": "2026-12-15",
   "YPFD:stop_ppc_30": "2026-12-15",
   "VIST:en_soporte_3m": "2026-12-15",
-  "TSM:en_soporte_3m": "2026-12-15"
+  "TSM:en_soporte_3m": "2026-12-15",
+  "PFE:rompe_soporte_3m": "2026-12-15",
+  "PFE:cae_fuerte": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-12T14:00:25.796Z",
-   "ticker": "BABA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 11.29,
-   "rsi14": 40.22,
-   "message_id": 144,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte técnico de 11.45 dólares y el castigo por restricciones de EE.UU. a chips de IA invalida la tesis de crecimiento. Plan: Vender todo hoy y reciclar capital fuera de Argentina; recompraría recién si consolida arriba de la SMA50 en 12.52 dólares. Riesgo: Intervención geopolítica y desliste o mayores restricciones regulatorias en el sector tecnológico chino. Confianza: alta",
-   "radarTexto": "Confirmado por titulares: caida fuerte por temores a controles de EE.UU. al acceso remoto a chips de IA y endurecimiento de escrutinio. Probable: efecto contagio por tensiones con Nvidia en el sector tecnologico chino.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T14:15:18.890Z",
    "ticker": "AMZN",
@@ -7946,6 +7932,23 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca el soporte de 36.8 con RSI casi en sobreventa y la baja responde al arrastre de Taiwán y dudas por ca",
    "radarTexto": "RADAR reportando. El movimiento responde a capex elevado que devora retornos y a una fuerte caída general del mercado taiwanés. Es probable que influya también la tensión por la demanda de chips, a pesar de planearse subas de precios. No hay datos co",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T16:45:23.455Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m",
+    "cae_fuerte"
+   ],
+   "precio": 7.03,
+   "rsi14": 35.07,
+   "message_id": 721,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGIA marca venta tras romper soporte de 7.12 por patentes vencidas y flojas proyecciones a 2027. Plan: Vender todo por regla de simplificar posiciones bajistas, recompraría si consolida arriba de SMA200. Riesgo: Caída mayor a mínimos de 6.09 si el mercado profundiza la corrección. Confianza: baja",
+   "radarTexto": "RADAR. PFE cotiza a US$ 7,03 MEP, abajo 5,1% hoy y rompiendo soporte por pronósticos de ganancias flojas para 2027. Confirmado por los titulares: pesan los fuertes impactos por vencimientos de patentes y proyecciones negativas para 2027. Probable: la",
    "debatido": true
   }
  ]
