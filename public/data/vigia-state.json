@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-14",
- "apertura": true,
+ "fecha": "2026-12-15",
+ "apertura": false,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -15,48 +15,15 @@
   "GOOGL:stop_ppc_20": "2026-12-10",
   "BABA:stop_ppc_20": "2026-12-11",
   "CRM:en_soporte_3m": "2026-12-12",
-  "MU:cruza_arriba_sma200": "2026-12-14",
-  "MU:sube_fuerte": "2026-12-14",
-  "AVGO:cruza_arriba_sma200": "2026-12-14",
-  "AMD:cruza_arriba_sma200": "2026-12-14",
-  "MSFT:cruza_abajo_sma200": "2026-12-14",
   "UBER:en_soporte_3m": "2026-12-14",
   "MSFT:rsi_sobrevendido": "2026-12-14",
   "MELI:stop_ppc_20": "2026-12-14",
   "NVDA:en_soporte_3m": "2026-12-14",
-  "MSFT:rompe_soporte_3m": "2026-12-14",
   "VIST:en_soporte_3m": "2026-12-14",
-  "ADBE:en_soporte_3m": "2026-12-14"
+  "MSFT:en_soporte_3m": "2026-12-15",
+  "TSM:cruce_muerte": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-11T15:15:22.154Z",
-   "ticker": "BMA",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 6.17,
-   "rsi14": 35.02,
-   "message_id": 119,
-   "analista": "MANTENER",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-11T15:30:24.836Z",
-   "ticker": "LLY",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "sube_fuerte"
-   ],
-   "precio": 26.71,
-   "rsi14": 67.65,
-   "message_id": 121,
-   "analista": "MANTENER",
-   "debatido": true
-  },
   {
    "ts": "2026-11-11T15:45:17.947Z",
    "ticker": "BBAR",
@@ -7937,6 +7904,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca compra en soporte de tres meses a 4.81 con RSI en sobreventa, absorbiendo el castigo injustificado por guía floja que ignoró la apuesta de Burry. Plan: entrada US$ 4.90 · stop US$ 4.50 · objetivo US$ 6.40 Riesgo: Tendencia bajista macro en medias móviles y volatilidad propia de tecnología de crecimiento a cinco años. Confianza: media",
    "radarTexto": "RADAR. ADBE cae fuerte (-1,9% hoy, -40,3% interanual). Probable: impacto por crecimiento subpar a pesar de superar ganancias del Q4 y la fuerte apuesta del inversor Michael Burry. Confirmado: no hay otros factores operativos directos en los títulos.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T11:05:00.360Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 15.08,
+   "rsi14": 28.46,
+   "message_id": 702,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extremo a 28 y toque de soporte de 3 meses, desafiando ruidos temporales en Azure y dudas sobre IA. Plan: entrada US$ 15,08 · stop US$ 12,00 · objetivo US$ 19,50 Riesgo: Volatilidad de corto plazo por demora en monetización de inteligencia artificial y presión general en Big Tech. Confianza: media",
+   "radarTexto": "RADAR: La caída responde a cortes en Azure y a una baja general del 20% desde máximos históricos confirmadas por los medios. Es probable que también pese el debate sobre valuaciones atractivas frente a la demora en el retorno de la inteligencia artif",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T11:05:00.781Z",
+   "ticker": "TSM",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "cruce_muerte"
+   ],
+   "precio": 38.13,
+   "rsi14": 37.68,
+   "message_id": 703,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca cruce de muerte y venta con el papel abajo de todas las medias, presionado por la caída de Taiwán y el castigo al capex infinito. Plan: Vender toda la posición actual en TSM para simplificar cartera, y recomprar en el soporte de 36,8 dólares o si frena la sangría. Riesgo: Volatilidad geopolítica y compresión de múltiplos por mayores inversiones en capacidad. Confianza: media",
+   "radarTexto": "RADAR reporta: La caída de TSM a US$ 38,13 (-19% mensual, cruce de muerte, RSI 37.68) se explica confirmado por la fuerte baja general del mercado taiwanés (-1.000 puntos) y la presión del capex infinito sobre los retornos del accionista; y probable ",
    "debatido": true
   }
  ]
