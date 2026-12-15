@@ -25,55 +25,12 @@
   "CRM:rompe_soporte_3m": "2026-12-15",
   "ADBE:en_soporte_3m": "2026-12-15",
   "YPFD:stop_ppc_20": "2026-12-15",
-  "AMD:en_soporte_3m": "2026-12-15"
+  "AMD:en_soporte_3m": "2026-12-15",
+  "MSFT:rsi_sobrevendido": "2026-12-15",
+  "YPFD:stop_ppc_30": "2026-12-15",
+  "VIST:en_soporte_3m": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-12T13:45:18.737Z",
-   "ticker": "COST",
-   "enCartera": false,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "sube_fuerte"
-   ],
-   "precio": 24.2,
-   "rsi14": 75.97,
-   "message_id": 140,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-12T14:00:24.927Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 13.15,
-   "rsi14": 30.55,
-   "message_id": 141,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta por tendencia bajista y quiebre de mínimos, a pesar de la sobreventa y la apuesta de Burry. Plan: Vender toda la posición en MELI por estar abajo del 1% y romper tesis, y reasignar a tecnología global. Riesgo: Volatilidad alta y pérdida de capital si el margen presiona más el precio. Confianza: media",
-   "radarTexto": "RADAR: MELI cae a US$ 13,15 (-19,1% mensual) tocando mínimo de 6 meses. Confirmado por titulares: presión en márgenes tras el balance del Q3 y fuerte baja acumulada. Probable: sobreventa extrema (RSI 30,55) atrayendo apuestas grandes como la de Micha",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-12T14:00:25.347Z",
-   "ticker": "CEPU",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m",
-    "rsi_sobrevendido"
-   ],
-   "precio": 1.06,
-   "rsi14": 29.65,
-   "message_id": 142,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Está tocando soporte técnico en 1.04 y sobrevendido por pánico local, pese a buenos fundamentos. Plan: Mantener CEPU evaluando si perfora el soporte operativo. Riesgo: Volatilidad regulatoria argentina y derrumbe general de activos locales. Confianza: Media",
-   "radarTexto": "RADAR reportando. Los titulares confirman que CEPU cayó por el desplome general de acciones argentinas en Wall Street y el dato de inflación. Es probable que también influya una toma de ganancias generalizada en el sector energético tras bajas mensua",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T14:00:25.568Z",
    "ticker": "AMZN",
@@ -7940,6 +7897,54 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel toca soporte de tres meses en cuarenta y dos con cincuenta y dos y Cathie Wood aprovecha la baja para acumular tras duplicar su valor anual. Plan: entrada US$ 43.09 · stop US$ 41.50 · objetivo US$ 54.00 Riesgo: Tendencia bajista de corto plazo y posible ruptura del soporte si el mercado extiende la corrección tecnológica. Confianza: media",
    "radarTexto": "RADAR al habla. Los titulares confirman que Cathie Wood compró once millones en acciones mientras el papel hunde veinticinco por ciento en un mes y analizan si conviene frente a Broadcom. Es probable que la caída responda a toma de ganancias tras dup",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T15:15:26.031Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "rsi_sobrevendido"
+   ],
+   "precio": 15.17,
+   "rsi14": 29.32,
+   "message_id": 717,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extremo y rebote técnico avalado por compra institucional de JPMorgan pese a la baja mensual. Plan: entrada US$ 15.17 · stop US$ 14.20 · objetivo US$ 17.50 Riesgo: Volatilidad de corto plazo y posible ruptura de soporte si profundiza la corrección general de tecnológicas. Confianza: media",
+   "radarTexto": "RADAR AL HABER: MSFT baja 18 por ciento mensual por caídas en ráfaga y toque de mínimos desde julio tras fallas técnicas consecutivas. Es probable que esto alimente la tormenta perfecta y la corrección del 20 por ciento desde máximos, mientras que es",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T15:15:26.514Z",
+   "ticker": "YPFD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_30"
+   ],
+   "precio": 3.66,
+   "rsi14": 43.26,
+   "message_id": 718,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta y la tendencia es bajista pese al rebote técnico y las recompras en Vaca Muerta. Plan: Vender toda la posición en YPFD al precio actual de US$ 3,66 para simplificar la cartera y bajar exposición a Argentina. Riesgo: Volatilidad local y riesgo país elevado que pueden hundir el papel si cede el soporte de US$ 3,34. Confianza: media",
+   "radarTexto": "RADAR informando. Confirmado: las acciones locales rebotan pese a la suba del riesgo país y hay recompras corporativas tras el derrumbe. Probable: optimismo por Vaca Muerta y apuestas de Wall Street para 2027 sostienen los precios.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T15:15:26.762Z",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 17.49,
+   "rsi14": 35.14,
+   "message_id": 719,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 17.15 con RSI en 35, mientras fondos internacionales vuelven al país. Plan: Mantener lo que ya tiene y vender entero si perfora los 17.15 dólares. Riesgo: Tendencia bajista de corto plazo con las medias móviles ubicadas arriba del precio actual. Confianza: baja",
+   "radarTexto": "Confirmado por titulares: fondos internacionales vuelven a mirar acciones argentinas tras la caída bursátil y hay recompras de empresas. Probable: Vaca Muerta atrae interés por su potencial, aunque los titulares no vinculan esto directamente con la r",
    "debatido": true
   }
  ]
