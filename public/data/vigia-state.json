@@ -34,25 +34,10 @@
   "PFE:cae_fuerte": "2026-12-15",
   "MSFT:rompe_soporte_3m": "2026-12-15",
   "UBER:rompe_soporte_3m": "2026-12-15",
-  "UBER:rsi_sobrevendido": "2026-12-15"
+  "UBER:rsi_sobrevendido": "2026-12-15",
+  "PFE:cruza_abajo_sma200": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-12T14:30:20.293Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 19.72,
-   "rsi14": 28.84,
-   "message_id": 147,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta tras romper soporte de 20.08 y caer 20 por ciento semanal, sin noticias que justifiquen el desplome. Plan: Vender toda la posición en Vist hoy mismo para simplificar y limpiar exposición argentina. Riesgo: Vender en mínimo por capitulación si el petróleo rebota fuerte. Confianza: alta",
-   "radarTexto": "RADAR al habla. Los titulares no explican la caída de VIST, solo mencionan un contexto general de euforia en Wall Street, baja del riesgo país a la zona de 853 puntos y rebote del Brent. Como probable, se vincula con la toma de ganancias generalizada",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T14:30:20.774Z",
    "ticker": "MA",
@@ -7953,6 +7938,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca sobreventa y ruptura de soporte por ruido de robotaxis, pero la tendencia es bajista y las manos grandes se pelean. Plan: entrada US$ 30,83 · stop US$ 28,50 · objetivo US$ 38,00 Riesgo: corrección sectorial profunda por competencia de Tesla y salida de grandes fondos. Confianza: baja",
    "radarTexto": "RADAR reportando. Confirmado: la baja se debe a rebajas de analistas, temores por los precios del Cybercab de Tesla y la presión sobre las acciones de robotaxis. Probable: diferencias entre grandes inversores, ya que Soros vendió y Ackman mantiene su",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T20:00:36.044Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "cruza_abajo_sma200"
+   ],
+   "precio": 7.02,
+   "rsi14": 34.84,
+   "message_id": 726,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta tras cruzar la SMA200 y el informe de RADAR confirma problemas estructurales por expiración de patentes y fin de COVID. Plan: Vender toda la posición en PFE al precio actual de mercado y destinar esos fondos al SPY junto al aporte mensual. Riesgo: Caída adicional por debilidad fundamental y pérdida de soporte clave, sumado a la regla de simplificar posiciones menores. Confianza: media",
+   "radarTexto": "RADAR al habla. La baja se explica porque Pfizer pronosticó un 2027 flojo y un año difícil, confirmado por sus reportes. Es probable que esto ocurra por la expiración de patentes como la de Eliquis, que generará un golpe de 5 mil millones, sumado al ",
    "debatido": true
   }
  ]
