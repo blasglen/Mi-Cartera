@@ -7,15 +7,11 @@
   "BMA:rompe_soporte_3m": "2026-11-11",
   "BMA:minimo_6m": "2026-11-11",
   "BMA:en_soporte_3m": "2026-11-11",
-  "CEPU:stop_ppc_20": "2026-12-01",
-  "YPFD:stop_ppc_30": "2026-12-02",
   "NVDA:stop_ppc_30": "2026-12-03",
   "CRM:rsi_sobrevendido": "2026-12-09",
   "TSM:stop_ppc_20": "2026-12-10",
   "GOOGL:stop_ppc_20": "2026-12-10",
   "BABA:stop_ppc_20": "2026-12-11",
-  "UBER:en_soporte_3m": "2026-12-14",
-  "VIST:en_soporte_3m": "2026-12-14",
   "MSFT:en_soporte_3m": "2026-12-15",
   "TSM:cruce_muerte": "2026-12-15",
   "MELI:stop_ppc_20": "2026-12-15",
@@ -27,41 +23,11 @@
   "TSLA:cruza_arriba_sma200": "2026-12-15",
   "NVDA:en_soporte_3m": "2026-12-15",
   "CRM:rompe_soporte_3m": "2026-12-15",
-  "ADBE:en_soporte_3m": "2026-12-15"
+  "ADBE:en_soporte_3m": "2026-12-15",
+  "YPFD:stop_ppc_20": "2026-12-15",
+  "AMD:en_soporte_3m": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-12T13:45:18.173Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 20.02,
-   "rsi14": 29.79,
-   "message_id": 138,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: RSI en sobreventa extrema y toque exacto del soporte de tres meses en 20,02 dólares, mientras la baja responde a mera toma de ganancias sectoriales. Plan: Mantener lo que ya tiene en cartera sin sumar nuevos fondos, evaluando venta total si rompe los 20 dólares para cumplir la regla de simplificación. Riesgo: Alta volatilidad sectorial y continuación de la tendencia bajista de corto plazo por debajo de todas las media",
-   "radarTexto": "RADAR reporta: Los titulares confirman un clima bursátil alcista general con caída del riesgo país abajo de 900 puntos y rebote del Brent, pero no explican la fuerte baja semanal propia de VIST. Es probable que la sangría responde a toma de ganancias",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-12T13:45:18.465Z",
-   "ticker": "BABA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m",
-    "cae_fuerte"
-   ],
-   "precio": 11.39,
-   "rsi14": 40.99,
-   "message_id": 139,
-   "analistaTexto": "Hoy no pude pensar: la IA gratuita no respondió (cupo agotado o error). Vuelvo en la próxima corrida.",
-   "radarTexto": "RADAR alerta: BABA se hunde 10,9% en pesos (MEP) a US$ 11,39 por temores de restricciones de EE.UU. al acceso remoto de chips de IA, reportado por múltiples medios. Es probable que esto explique la caída y la baja de Tencent, mientras que la extensió",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T13:45:18.737Z",
    "ticker": "COST",
@@ -7942,6 +7908,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte de tres meses con RSI en zona de sobreventa y sobrecorrección bajista injustificada por el mercado pese al ruido en IA. Plan: entrada US$ 4.79 · stop US$ 4.45 · objetivo US$ 5.75 Riesgo: Volatilidad alta por tendencia bajista de cortazo y dudas sobre monetización de inteligencia artificial. Confianza: media",
    "radarTexto": "RADAR. ADBE cae a US$ 4,79 MEP (-3,0% hoy, -18% mensual). Confirmado por titulares: baja por rebajas de calificación por crecimiento lento y riesgos de IA (Phillip Securities) y dudas sobre si retener o vender tras resultados del Q4. Probable: sobrec",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T15:00:32.606Z",
+   "ticker": "YPFD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 3.69,
+   "rsi14": 44.45,
+   "message_id": 715,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta técnica y el papel rompió medias móviles clave, a pesar del rebote semanal por Vaca Muerta. Plan: Vender todo por regla de simplificación y riesgo argentino, recomprando recién si rompe la resistencia de US$ 5,99. Riesgo: Volatilidad local y riesgo país arriba de 950 puntos afectando la tendencia bajista de fondo. Confianza: media",
+   "radarTexto": "RADAR al habla. Las acciones resisten y rebotan un 1,5% diario y 8% semanal tras el derrumbe bursátil, impulsadas por compras de empresas y el atractivo de Vaca Muerta para Wall Street (confirmado). Es probable que este rebote ocurra a pesar de la su",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T15:00:33.050Z",
+   "ticker": "AMD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 43.09,
+   "rsi14": 41.14,
+   "message_id": 716,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel toca soporte de tres meses en cuarenta y dos con cincuenta y dos y Cathie Wood aprovecha la baja para acumular tras duplicar su valor anual. Plan: entrada US$ 43.09 · stop US$ 41.50 · objetivo US$ 54.00 Riesgo: Tendencia bajista de corto plazo y posible ruptura del soporte si el mercado extiende la corrección tecnológica. Confianza: media",
+   "radarTexto": "RADAR al habla. Los titulares confirman que Cathie Wood compró once millones en acciones mientras el papel hunde veinticinco por ciento en un mes y analizan si conviene frente a Broadcom. Es probable que la caída responda a toma de ganancias tras dup",
    "debatido": true
   }
  ]
