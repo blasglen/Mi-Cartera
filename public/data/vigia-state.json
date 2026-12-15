@@ -7934,7 +7934,11 @@
    ],
    "precio": 7.22,
    "rsi14": 39.62,
-   "message_id": 707
+   "message_id": 707,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA da compra por estar en soporte de corto plazo, pero RADAR avisa que la guía 2027 floja y el bache de patentes van a generar presión vendedora. Plan: entrada US$ 6.80 · stop US$ 6.00 · objetivo US$ 8.10 Riesgo: que la salida de inversores impacientes hunda el precio y rompa el soporte técnico. Confianza: baja",
+   "radarTexto": "RADAR PFE. Confirmado: Pfizer presentó una guía de ganancias e ingresos para 2027 por debajo de las expectativas del mercado debido al impacto de vencimientos de patentes y un dolor de cabeza por patentes de 5 mil millones de dólares. Probable: que e",
+   "debatido": true
   }
  ]
 }
