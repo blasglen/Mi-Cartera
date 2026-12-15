@@ -31,25 +31,10 @@
   "VIST:en_soporte_3m": "2026-12-15",
   "TSM:en_soporte_3m": "2026-12-15",
   "PFE:rompe_soporte_3m": "2026-12-15",
-  "PFE:cae_fuerte": "2026-12-15"
+  "PFE:cae_fuerte": "2026-12-15",
+  "MSFT:rompe_soporte_3m": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-12T14:15:18.890Z",
-   "ticker": "AMZN",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "sube_fuerte"
-   ],
-   "precio": 1.99,
-   "rsi14": 61.69,
-   "message_id": 145,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sigue la tendencia alcista apoyada en la fuerza de AWS y expectativas de mercado, sin romper soportes clave. Plan: Mantener la posición actual sin sumar, con stop técnico en 1.77 dólares MEP. Riesgo: Volatilidad de corto plazo por rumores sin confirmación dura y cercanía a la resistencia de 2. Confianza: media",
-   "radarTexto": "RADAR reporta: AMZN vuela +5% hoy y +12,2% en la semana en MEP. Los titulares apuntan como probable a expectativas por anuncios para el 19 de noviembre y el motor rentable de AWS, sin confirmaciones de hechos duros nuevos.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T14:15:19.311Z",
    "ticker": "BBAR",
@@ -7949,6 +7934,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGIA marca venta tras romper soporte de 7.12 por patentes vencidas y flojas proyecciones a 2027. Plan: Vender todo por regla de simplificar posiciones bajistas, recompraría si consolida arriba de SMA200. Riesgo: Caída mayor a mínimos de 6.09 si el mercado profundiza la corrección. Confianza: baja",
    "radarTexto": "RADAR. PFE cotiza a US$ 7,03 MEP, abajo 5,1% hoy y rompiendo soporte por pronósticos de ganancias flojas para 2027. Confirmado por los titulares: pesan los fuertes impactos por vencimientos de patentes y proyecciones negativas para 2027. Probable: la",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T17:30:27.153Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 14.96,
+   "rsi14": 27.63,
+   "message_id": 724,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por ruptura de soporte con tendencia bajista y fallas técnicas operativas que anulan el soporte. Plan: Vender todo por regla de simplificación y reinvertir en SPY o tech global; recompro si retoma la SMA200 en 15.48. Riesgo: Caída adicional hacia mínimos de 6 meses en 12.07 por pánico operativo. Confianza: media",
+   "radarTexto": "Confirmado: la caída reciente se vio golpeada por dos fallas del servicio técnico en solo dos días. Probable: estos problemas operativos generaron una sobreventa excesiva que la llevó a mínimos de varios meses, aunque firmas como JPMorgan ya la ven b",
    "debatido": true
   }
  ]
