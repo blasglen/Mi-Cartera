@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-15",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -14,7 +14,6 @@
   "TSM:stop_ppc_20": "2026-12-10",
   "GOOGL:stop_ppc_20": "2026-12-10",
   "BABA:stop_ppc_20": "2026-12-11",
-  "CRM:en_soporte_3m": "2026-12-12",
   "UBER:en_soporte_3m": "2026-12-14",
   "VIST:en_soporte_3m": "2026-12-14",
   "MSFT:en_soporte_3m": "2026-12-15",
@@ -25,58 +24,12 @@
   "PFE:en_soporte_3m": "2026-12-15",
   "NVDA:rompe_soporte_3m": "2026-12-15",
   "NVDA:rsi_sobrevendido": "2026-12-15",
-  "TSLA:cruza_arriba_sma200": "2026-12-15"
+  "TSLA:cruza_arriba_sma200": "2026-12-15",
+  "NVDA:en_soporte_3m": "2026-12-15",
+  "CRM:rompe_soporte_3m": "2026-12-15",
+  "ADBE:en_soporte_3m": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-11T21:00:34.042Z",
-   "ticker": "LLY",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rompe_resistencia_3m"
-   ],
-   "precio": 27.24,
-   "rsi14": 69.98,
-   "message_id": 134,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió resistencia técnica de 26,87 impulsada por excelentes datos de ensayos clínicos confirmados en medios. Plan: Mantener la posición actual sin sumar, con stop loss técnico en la zona de la media de 50 ruedas en 22,82. Riesgo: Alta volatilidad y sobrecompra de corto plazo con RSI en 70, además de concentración sectorial en crecimiento. Confianza: alta",
-   "radarTexto": "RADAR reporta a LLY en US$ 27,24 MEP, con suba de 6,1% y ruptura de resistencia tras nuevos datos de ensayos clínicos. Es confirmado el impulso por ensayos y máximos de 52 semanas según CNBC y Scrip; es probable que influya la recuperación general de",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-12T13:45:17.273Z",
-   "ticker": "NVDA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "stop_ppc_20"
-   ],
-   "precio": 7.02,
-   "rsi14": 21.88,
-   "message_id": 136,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta y cruce técnico bajista por desplome del 14,5 por ciento, sumado al rumor no confirmado de destitución del CEO que destruye la tesis de crecimiento. Plan: Vender toda la posición de NVDA en Argentina para limpiar la cartera, y reasignar esos fondos y los 250 dólares nuevos al SPY y tecnología global sólida. Riesgo: Volatilidad extrema por riesgo de gobernanza y posible recuperación violenta si ",
-   "radarTexto": "RADAR alerta. El derrumbe de NVDA responde a rumores periodísticos (WSJ, NYT, Forbes) sobre que el directorio prepara la destitución del CEO Jensen Huang por una supuesta relación con una ejecutiva. Es probable la remoción según los medios, pero no h",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-12T13:45:17.893Z",
-   "ticker": "LLY",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rompe_resistencia_3m",
-    "rsi_sobrecomprado"
-   ],
-   "precio": 27.56,
-   "rsi14": 71.22,
-   "message_id": 137,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompe resistencia con alta demanda por la aprobación de Orforglipron en China, aunque el RSI de 71 avisa pausa. Plan: Mantener posición actual; stop técnico en la media de 20 en 24,81 dólares para asegurar ganancias. Riesgo: Sobrecompra de corto plazo y alta volatilidad global. Confianza: alta",
-   "radarTexto": "RADAR reportando. Confirmado: sube fuerte porque China aprobó su pastilla oral Orforglipron para bajar de peso, dándole ventaja de primer jugador en ese mercado. Probable: impulso por máximos históricos y optimismo de fondos en sus fármacos Mounjaro ",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T13:45:18.173Z",
    "ticker": "VIST",
@@ -7941,6 +7894,54 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra técnica cruzando al alza la SMA200 y Radar confirma la aprobación en la Unión Europea para conducción autónoma. Plan: entrada US$ 26,56 · stop US$ 23,79 · objetivo US$ 29,98 Riesgo: Alta volatilidad sectorial y baja de 14 por ciento interanual que exige paciencia a largo plazo. Confianza: media",
    "radarTexto": "Confirmado: Tesla sube por conseguir la aprobación de la Unión Europea para su software de conducción asistida y autónoma. Probable: también influyen una actualización sobre China y coletazos del mercado estadounidense en premarket.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T14:45:27.361Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 5.45,
+   "rsi14": 30.34,
+   "message_id": 711,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en zona de sobreventa extrema perforando soporte clave, mientras el mercado castiga a Huang y descuenta un rebote estructural para 2027. Plan: entrada US$ 5.45 · stop US$ 4.80 · objetivo US$ 8.10 Riesgo: Volatilidad elevada de corto plazo y ruptura de mínimos que obligue a testear niveles inferiores. Confianza: media",
+   "radarTexto": "RADAR reportando. Los titulares confirman que la acción cae por nuevos mínimos y baja del 30% en 2026, con scrutinio sobre el CEO Huang, y señalan como probable un rebote o compra atractiva hacia 2027.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T14:45:27.642Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 9.53,
+   "rsi14": 24.37,
+   "message_id": 712,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de tres meses con RSI en sobreventa extrema y castigo de mercado sin gatillos alcistas nuevos. Plan: venta total · stop N/A · objetivo N/A Riesgo: Tendencia bajista consolidada bajo todas las medias móviles con riesgo de mayor deterioro. Confianza: media",
+   "radarTexto": "RADAR ALERTA CRM (Salesforce): US$ 9,53 MEP (-1,6% hoy, -25,5% mensual). Rompió soporte de 3 meses. Probable según titulares: fuerte castigo de mercado y recorte de precios objetivo pese a sostener recomendación general de compra y valuaciones atract",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T14:45:27.920Z",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.79,
+   "rsi14": 33.61,
+   "message_id": 713,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte de tres meses con RSI en zona de sobreventa y sobrecorrección bajista injustificada por el mercado pese al ruido en IA. Plan: entrada US$ 4.79 · stop US$ 4.45 · objetivo US$ 5.75 Riesgo: Volatilidad alta por tendencia bajista de cortazo y dudas sobre monetización de inteligencia artificial. Confianza: media",
+   "radarTexto": "RADAR. ADBE cae a US$ 4,79 MEP (-3,0% hoy, -18% mensual). Confirmado por titulares: baja por rebajas de calificación por crecimiento lento y riesgos de IA (Phillip Securities) y dudas sobre si retener o vender tras resultados del Q4. Probable: sobrec",
    "debatido": true
   }
  ]
