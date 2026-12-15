@@ -28,25 +28,10 @@
   "AMD:en_soporte_3m": "2026-12-15",
   "MSFT:rsi_sobrevendido": "2026-12-15",
   "YPFD:stop_ppc_30": "2026-12-15",
-  "VIST:en_soporte_3m": "2026-12-15"
+  "VIST:en_soporte_3m": "2026-12-15",
+  "TSM:en_soporte_3m": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-12T14:00:25.568Z",
-   "ticker": "AMZN",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_resistencia_3m"
-   ],
-   "precio": 1.96,
-   "rsi14": 59.68,
-   "message_id": 143,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sube por AWS y optimismo, pero técnico en resistencia de tres meses en uno noventa y seis. Plan: Mantener lo que tiene en Amazon sin sumar, stop loss en uno setenta y seis si quiebra la media de doscientos. Riesgo: Corrección de corto por zona de resistencia y volatilidad general. Confianza: media",
-   "radarTexto": "RADAR reportando. AMZN sube a US$ 1,96 MEP impulsada por optimismo general sobre AWS y expectativas de nuevos máximos. Confirmado por titulares: anuncios positivos del CEO Andy Jassy y desarrollos en la nube. Probable: especulación ante catalizadores",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T14:00:25.796Z",
    "ticker": "BABA",
@@ -7945,6 +7930,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 17.15 con RSI en 35, mientras fondos internacionales vuelven al país. Plan: Mantener lo que ya tiene y vender entero si perfora los 17.15 dólares. Riesgo: Tendencia bajista de corto plazo con las medias móviles ubicadas arriba del precio actual. Confianza: baja",
    "radarTexto": "Confirmado por titulares: fondos internacionales vuelven a mirar acciones argentinas tras la caída bursátil y hay recompras de empresas. Probable: Vaca Muerta atrae interés por su potencial, aunque los titulares no vinculan esto directamente con la r",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T16:00:36.792Z",
+   "ticker": "TSM",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 37.51,
+   "rsi14": 36.46,
+   "message_id": 720,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca el soporte de 36.8 con RSI casi en sobreventa y la baja responde al arrastre de Taiwán y dudas por ca",
+   "radarTexto": "RADAR reportando. El movimiento responde a capex elevado que devora retornos y a una fuerte caída general del mercado taiwanés. Es probable que influya también la tensión por la demanda de chips, a pesar de planearse subas de precios. No hay datos co",
    "debatido": true
   }
  ]
