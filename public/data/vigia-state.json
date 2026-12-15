@@ -37,41 +37,11 @@
   "UBER:rsi_sobrevendido": "2026-12-15",
   "PFE:cruza_abajo_sma200": "2026-12-15",
   "GOOGL:en_soporte_3m": "2026-12-15",
-  "AAPL:en_soporte_3m": "2026-12-15"
+  "AAPL:en_soporte_3m": "2026-12-15",
+  "SPY:en_soporte_3m": "2026-12-15",
+  "VIST:rompe_soporte_3m": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-12T14:45:18.026Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "cae_fuerte"
-   ],
-   "precio": 3.8,
-   "rsi14": 22.36,
-   "message_id": 151,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: VIGÍA marca mantener y el RSI en 22 indica sobreventa extrema pese al castigo general del mercado y del crudo. Plan: Mantener la posición actual; activar venta total si perfora el soporte de 3,80 dólares. Riesgo: Volatilidad local extrema y continuidad de la tendencia bajista general en activos argentinos. Confianza: media",
-   "radarTexto": "RADAR INFORMA. Confirmado: la caída de YPFD responde al retroceso general de la bolsa porteña por cuarta rueda, la baja de acciones argentinas en Wall Street y la caída previa del petróleo. Probable: impacto por la inflación en Estados Unidos y la ca",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-12T14:45:18.246Z",
-   "ticker": "CEPU",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 1.04,
-   "rsi14": 26.15,
-   "message_id": 152,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta y el papel rompió mínimos de seis meses a pesar de buenos balances. Plan: Vender todo ahora y recomprar si consolida arriba de 1,21 dólares. Riesgo: Volatilidad local y tendencia bajista profunda bajo todas las medias móviles. Confianza: alta",
-   "radarTexto": "Radar al habla. Confirmado por titulares: las acciones argentinas y energéticas sufren desplomes y caen en Wall Street por datos de inflación y días negros en los mercados. Probable: CEPU toca mínimos y queda a precio de compra tras superar estimacio",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T14:45:18.472Z",
    "ticker": "AVGO",
@@ -7955,6 +7925,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca compra en soporte de tres meses pese al ruido bajista por valuación de IA y rotación sectorial. Plan: entrada US$ 17,34 · stop US$ 16,00 · objetivo US$ 19,22 Riesgo: Volatilidad de corto plazo por presión en tecnológicas y ruptura de medias móviles rápidas. Confianza: media",
    "radarTexto": "RADAR acá. Movimiento bajista (-1,8% hoy, -8% mensual) en zona de soporte de 3 meses. Titulares confirman escrutinio a acciones de IA y dudas sobre valuación (CNBC, Motley Fool), mientras Citi actualiza targets para 2027. Es probable que pese la rota",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T20:45:22.618Z",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 12.11,
+   "rsi14": 35.88,
+   "message_id": 729,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel tocó soporte de 3 meses con RSI de 35.88, operando en tendencia bajista pero absorbiendo la cautela generalizada de Wall Street por petróleo y metas a la baja. Plan: entrada US$ 12,11 · stop US$ 11,50 · objetivo US$ 13,64 Riesgo: Volatilidad alcista de crudo profundizando la corrección general en EE.UU. Confianza: media",
+   "radarTexto": "Confirmado por titulares: la baja de acciones de EE.UU. por presión del petróleo y la pérdida de fuerza del rally bursátil que llevó a bajas de metas por parte de JPMorgan y Jefferies. Probable: cautela generalizada en Wall Street frente a un mercado",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T20:45:23.152Z",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 16.9,
+   "rsi14": 31.02,
+   "message_id": 730,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió el soporte de 17.15 perforando todas las medias con RSI en 31, arrastrada por el Merval a pesar de no haber noticias negativas propias de la compañía. Plan: Vender todo por regla de simplificación de cartera y exposición a Argentina, con orden de recompra si recupera y consolida arriba de 18.00. Riesgo: Vender en el mínimo del rango de seis meses justo antes de que los fondos internacionales retomen compr",
+   "radarTexto": "RADAR informando. Los titulares no explican el movimiento puntual de Vista ni mencionan su cotización. Es probable que la baja se vincule al derrumbe bursátil del Merval y a la debilidad general de las empresas argentinas, aunque los fondos internaci",
    "debatido": true
   }
  ]
