@@ -22,25 +22,10 @@
   "TSM:cruce_muerte": "2026-12-15",
   "MELI:stop_ppc_20": "2026-12-15",
   "NVDA:minimo_6m": "2026-12-15",
-  "VIST:minimo_6m": "2026-12-15"
+  "VIST:minimo_6m": "2026-12-15",
+  "PFE:en_soporte_3m": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-11T18:45:18.094Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 19.91,
-   "rsi14": 29.45,
-   "message_id": 131,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: RSI en sobreventa extrema y tocando soporte de tres meses sin noticias negativas que justifiquen la caída. Plan: Mantener la posición actual de VIST en cartera sin promediar a la baja por ahora. Riesgo: Volatilidad sectorial y dependencia del contexto macro local argentino. Confianza: media",
-   "radarTexto": "Titulares: Los titulares no explican la caída de Vista. Confirmado: Nada sobre la empresa en las noticias. Probable: Contexto macro local positivo (riesgo país abajo de 900 y Vaca Muerta acelerando con el RIGI), pero sin impacto directo aparente en l",
-   "debatido": true
-  },
   {
    "ts": "2026-11-11T19:00:21.312Z",
    "ticker": "CEPU",
@@ -7938,6 +7923,18 @@
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta y perforó el soporte al tocar mínimo de seis meses por arrastre del Merval, sin drivers bajistas propios. Plan: Vender todo por regla de simplificar exposición a Argentina y buscar recomprar abajo de 15 dólares. Riesgo: Mayor volatilidad local y caída libre sin piso técnico claro en el corto plazo. Confianza: media",
    "radarTexto": "RADAR VIST. Mueve a US$ 17,09 (-1,6% hoy) tocando mínimo de 6 meses. Titulares confirmados: ninguna noticia explica la baja propia, solo mencionan derrumbe bursátil general y recompras de acciones. Probable: arrastre por la caída general del Merval y",
    "debatido": true
+  },
+  {
+   "ts": "2026-12-15T14:00:34.526Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 7.22,
+   "rsi14": 39.62,
+   "message_id": 707
   }
  ]
 }
