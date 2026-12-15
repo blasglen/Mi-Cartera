@@ -35,42 +35,11 @@
   "MSFT:rompe_soporte_3m": "2026-12-15",
   "UBER:rompe_soporte_3m": "2026-12-15",
   "UBER:rsi_sobrevendido": "2026-12-15",
-  "PFE:cruza_abajo_sma200": "2026-12-15"
+  "PFE:cruza_abajo_sma200": "2026-12-15",
+  "GOOGL:en_soporte_3m": "2026-12-15",
+  "AAPL:en_soporte_3m": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-12T14:30:20.774Z",
-   "ticker": "MA",
-   "enCartera": false,
-   "veredicto": "ESPERAR",
-   "eventos": [
-    "rompe_resistencia_3m",
-    "rsi_sobrecomprado"
-   ],
-   "precio": 21.62,
-   "rsi14": 74.53,
-   "message_id": 148,
-   "analista": "ESPERAR",
-   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca sobrecompra técnica con RSI en 74 y ruptura de resistencia, impulsado por optimismo de analistas sin confirmación oficial de la empresa. Plan: Mantener la posición actual, no sumar liquidez nueva en este activo hasta que descomprima indicadores. Riesgo: Corrección de corto plazo por sobreextensión técnica tras el rally reciente de casi veinte por ciento mensual. Confianza: media",
-   "radarTexto": "RADAR reportando. El movimiento alcista es probable que se deba al optimismo de analistas (Bernstein, Motley Fool y CNBC) destacando a Mastercard para inversión y exposición a pagos. No hay confirmación oficial de la compañía sobre este salto de prec",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-12T14:45:17.798Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 13.09,
-   "rsi14": 30.17,
-   "message_id": 150,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de tres meses con fuerte presión bajista en márgenes tras el último balance. Plan: Vender toda la posición en MELI hoy y destinar esos fondos al SPY o tecnología global. Riesgo: Pérdida temporal de upside si rebota desde mínimos de seis meses. Confianza: alta",
-   "radarTexto": "RADAR reporta: MELI cae 1,1% hoy y rompe soporte de 3 meses operando a US$ 13,09 MEP. Confirmado por titulares: presión en márgenes tras el balance del Q3 y la caída acumulada de casi 12% desde entonces. Probable: el mercado duda de su valuación a co",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T14:45:18.026Z",
    "ticker": "YPFD",
@@ -7954,6 +7923,38 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta tras cruzar la SMA200 y el informe de RADAR confirma problemas estructurales por expiración de patentes y fin de COVID. Plan: Vender toda la posición en PFE al precio actual de mercado y destinar esos fondos al SPY junto al aporte mensual. Riesgo: Caída adicional por debilidad fundamental y pérdida de soporte clave, sumado a la regla de simplificar posiciones menores. Confianza: media",
    "radarTexto": "RADAR al habla. La baja se explica porque Pfizer pronosticó un 2027 flojo y un año difícil, confirmado por sus reportes. Es probable que esto ocurra por la expiración de patentes como la de Eliquis, que generará un golpe de 5 mil millones, sumado al ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T20:15:27.186Z",
+   "ticker": "GOOGL",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.8,
+   "rsi14": 36.78,
+   "message_id": 727,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Testea soporte clave de 3 meses con RSI de sobreventa y ruido infundado de mercado pese al respaldo institucional. Plan: entrada US$ 4,80 · stop US$ 4,50 · objetivo US$ 5,60 Riesgo: Caída adicional del sector tecnológico o profundización de dudas regulatorias sobre el buscador. Confianza: media",
+   "radarTexto": "RADAR reporta: GOOGL cotiza a US$ 4,80 MEP (-1,9% hoy) testeando soporte de 3 meses. Confirmado por titulares: acumula bajas recientes y mínimos desde octubre de 2025, a pesar de mantener fuerte respaldo analista y optimismo institucional de largo pl",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T20:15:27.822Z",
+   "ticker": "AAPL",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 17.34,
+   "rsi14": 36.75,
+   "message_id": 728,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca compra en soporte de tres meses pese al ruido bajista por valuación de IA y rotación sectorial. Plan: entrada US$ 17,34 · stop US$ 16,00 · objetivo US$ 19,22 Riesgo: Volatilidad de corto plazo por presión en tecnológicas y ruptura de medias móviles rápidas. Confianza: media",
+   "radarTexto": "RADAR acá. Movimiento bajista (-1,8% hoy, -8% mensual) en zona de soporte de 3 meses. Titulares confirman escrutinio a acciones de IA y dudas sobre valuación (CNBC, Motley Fool), mientras Citi actualiza targets para 2027. Es probable que pese la rota",
    "debatido": true
   }
  ]
