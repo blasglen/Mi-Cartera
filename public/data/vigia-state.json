@@ -16,48 +16,18 @@
   "BABA:stop_ppc_20": "2026-12-11",
   "CRM:en_soporte_3m": "2026-12-12",
   "UBER:en_soporte_3m": "2026-12-14",
-  "NVDA:en_soporte_3m": "2026-12-14",
   "VIST:en_soporte_3m": "2026-12-14",
   "MSFT:en_soporte_3m": "2026-12-15",
   "TSM:cruce_muerte": "2026-12-15",
   "MELI:stop_ppc_20": "2026-12-15",
   "NVDA:minimo_6m": "2026-12-15",
   "VIST:minimo_6m": "2026-12-15",
-  "PFE:en_soporte_3m": "2026-12-15"
+  "PFE:en_soporte_3m": "2026-12-15",
+  "NVDA:rompe_soporte_3m": "2026-12-15",
+  "NVDA:rsi_sobrevendido": "2026-12-15",
+  "TSLA:cruza_arriba_sma200": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-11T19:00:21.312Z",
-   "ticker": "CEPU",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rsi_sobrevendido"
-   ],
-   "precio": 1.07,
-   "rsi14": 29.99,
-   "message_id": 132,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: RSI al límite de sobreventa en 29.99 sugiere rebote técnico, mientras la macro local sufre por el arrastre externo de EE.UU. y petróleo. Plan: Mantener CEPU y poner venta total si quiebra el soporte de 1.04 dólares por riesgo país y baja de exposición. Riesgo: Alta volatilidad cambiaria local y profundización de la tendencia bajista si perfora mínimos. Confianza: media",
-   "radarTexto": "RADAR: Las caídas recientes en Wall Street se explican por el dato de inflación en EE.UU. y la baja del petróleo (confirmado). Es probable que este contexto afecte a las acciones locales y al Merval, aunque los titulares no detallan el impacto especí",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-11T19:30:20.432Z",
-   "ticker": "CEPU",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 1.06,
-   "rsi14": 29.4,
-   "message_id": 133,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 1.04 dólares y está sobrevendida con RSI en 29.4, aguantando pese al castigo local por riesgo país en 850 puntos. Plan: Mantener lo que ya tiene en CEPU y vender entero si perfora los 1.04 dólares para cumplir la regla de simplificar y bajar exposición a Argentina. Riesgo: Volatilidad local y riesgo regulatorio en un contexto bajista donde las medias móviles superan al precio actual. Confianza:",
-   "radarTexto": "RADAR reportando. Los titulares confirman caídas generalizadas en Wall Street por el dato de inflación y cautela local con riesgo país en 850 puntos; es probable que el Merval siga castigado y buscando recuperar terreno tras desplomes recientes.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-11T21:00:34.042Z",
    "ticker": "LLY",
@@ -7938,6 +7908,39 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA da compra por estar en soporte de corto plazo, pero RADAR avisa que la guía 2027 floja y el bache de patentes van a generar presión vendedora. Plan: entrada US$ 6.80 · stop US$ 6.00 · objetivo US$ 8.10 Riesgo: que la salida de inversores impacientes hunda el precio y rompa el soporte técnico. Confianza: baja",
    "radarTexto": "RADAR PFE. Confirmado: Pfizer presentó una guía de ganancias e ingresos para 2027 por debajo de las expectativas del mercado debido al impacto de vencimientos de patentes y un dolor de cabeza por patentes de 5 mil millones de dólares. Probable: que e",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T14:30:29.217Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m",
+    "rsi_sobrevendido"
+   ],
+   "precio": 5.4,
+   "rsi14": 29.96,
+   "message_id": 708,
+   "analista": "VENTA PARCIAL",
+   "analistaTexto": "VEREDICTO: VENTA PARCIAL Por qué: Vigía marca venta por ruptura de soporte y sobreventa con caída mensual de 25 por ciento, pero Radar muestra dudas de mercado y ruido sobre el CEO. Plan: Vender la mitad para liberar liquidez, meter los 152.25 dólares libres al SPY y recomprar recién si cruza la SMA20. Riesgo: Quedar atrapados en una trampa de valor tecnológica con tendencia bajista consolidada. Confianza: media",
+   "radarTexto": "RADAR reporta: NVDA cae fuerte a US$ 5,40 MEP (-25,1% mensual) rompiendo su soporte de 3 meses y con RSI en sobreventa. Confirmado por titulares: caídas a nuevos mínimos en 2026, mayor escrutinio sobre el CEO Huang y fuertes swings en la cotización. ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T14:30:29.740Z",
+   "ticker": "TSLA",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 26.56,
+   "rsi14": 49.14,
+   "message_id": 709,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra técnica cruzando al alza la SMA200 y Radar confirma la aprobación en la Unión Europea para conducción autónoma. Plan: entrada US$ 26,56 · stop US$ 23,79 · objetivo US$ 29,98 Riesgo: Alta volatilidad sectorial y baja de 14 por ciento interanual que exige paciencia a largo plazo. Confianza: media",
+   "radarTexto": "Confirmado: Tesla sube por conseguir la aprobación de la Unión Europea para su software de conducción asistida y autónoma. Probable: también influyen una actualización sobre China y coletazos del mercado estadounidense en premarket.",
    "debatido": true
   }
  ]

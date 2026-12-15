@@ -16248,6 +16248,35 @@
    ],
    "precio": 7.22,
    "resultado": {}
+  },
+  {
+   "ts": "2026-12-15T14:30:29.217Z",
+   "fecha": "2026-12-15",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": "VENTA PARCIAL",
+   "eventos": [
+    "rompe_soporte_3m",
+    "rsi_sobrevendido"
+   ],
+   "precio": 5.4,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-15T14:30:29.740Z",
+   "fecha": "2026-12-15",
+   "ticker": "TSLA",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 26.56,
+   "resultado": {}
   }
  ],
  "precios": {
@@ -17177,46 +17206,46 @@
    "V": 25.14
   },
   "2026-12-15": {
-   "SPY": 12.4,
-   "BBAR": 3.2,
-   "ORCL": 36.26,
-   "PANW": 9.28,
-   "MU": 160.35,
-   "NVDA": 5.47,
-   "AMD": 43.66,
-   "BMA": 5.84,
+   "SPY": 12.38,
+   "BBAR": 3.21,
+   "ORCL": 37.04,
+   "PANW": 9.24,
+   "MU": 161.25,
+   "NVDA": 5.4,
+   "AMD": 43.5,
+   "BMA": 5.82,
    "COST": 22.89,
-   "MA": 21.25,
-   "ABNB": 13.29,
+   "MA": 21.08,
+   "ABNB": 13.16,
    "MELI": 12.58,
-   "META": 29.68,
-   "YPFD": 3.63,
+   "META": 29.71,
+   "YPFD": 3.62,
    "CEPU": 1.17,
-   "VIST": 17.48,
-   "GGAL": 3.04,
+   "VIST": 17.21,
+   "GGAL": 3.02,
    "AVGO": 9.57,
    "QQQ": 33.77,
-   "TSM": 38.05,
-   "AMZN": 1.89,
-   "LLY": 25.84,
-   "TSLA": 26.31,
-   "AAPL": 17.57,
-   "BABA": 10,
+   "TSM": 37.88,
+   "AMZN": 1.9,
+   "LLY": 25.81,
+   "TSLA": 26.56,
+   "AAPL": 17.58,
+   "BABA": 10.07,
    "NFLX": 1.31,
-   "GOOGL": 4.91,
-   "SNOW": 9.99,
-   "CRM": 9.71,
-   "ADBE": 4.94,
-   "UBER": 31.95,
+   "GOOGL": 4.92,
+   "SNOW": 10.02,
+   "CRM": 9.74,
+   "ADBE": 4.91,
+   "UBER": 31.94,
    "PFE": 7.23,
-   "MSFT": 15.32,
-   "V": 25.3
+   "MSFT": 15.37,
+   "V": 25.23
   }
  },
  "ultimoResumen": "2026-12-11",
  "resumen": {
-  "actualizado": "2026-12-15T14:15:41.304Z",
-  "senales": 564,
+  "actualizado": "2026-12-15T14:31:00.976Z",
+  "senales": 566,
   "porVeredicto": {
    "SEÑAL DE COMPRA": {
     "1": {
