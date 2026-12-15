@@ -32,25 +32,11 @@
   "TSM:en_soporte_3m": "2026-12-15",
   "PFE:rompe_soporte_3m": "2026-12-15",
   "PFE:cae_fuerte": "2026-12-15",
-  "MSFT:rompe_soporte_3m": "2026-12-15"
+  "MSFT:rompe_soporte_3m": "2026-12-15",
+  "UBER:rompe_soporte_3m": "2026-12-15",
+  "UBER:rsi_sobrevendido": "2026-12-15"
  },
  "log": [
-  {
-   "ts": "2026-11-12T14:15:19.311Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.75,
-   "rsi14": 31.01,
-   "message_id": 146,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de tres meses con RSI en sobreventa de treinta y uno, aguantando pese al ruido local y la caída general del Merval. Plan: Mantener la posición actual en BBAR; vender si pierde los tres dólares con setenta centavos para simplificar cartera y bajar exposición argentina. Riesgo: Alta exposición al riesgo regulatorio y macroeconómico local en un contexto de tendencia bajista estructural. Confianza: me",
-   "radarTexto": "RADAR reportando. Movimiento bajista confirmado por caídas generales en Wall Street y Merval tras datos de inflación, suba del riesgo país y tomas de ganancias en noviembre. Es probable que influya un clima generalizado de incertidumbre local, aunque",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T14:30:20.293Z",
    "ticker": "VIST",
@@ -7950,6 +7936,23 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por ruptura de soporte con tendencia bajista y fallas técnicas operativas que anulan el soporte. Plan: Vender todo por regla de simplificación y reinvertir en SPY o tech global; recompro si retoma la SMA200 en 15.48. Riesgo: Caída adicional hacia mínimos de 6 meses en 12.07 por pánico operativo. Confianza: media",
    "radarTexto": "Confirmado: la caída reciente se vio golpeada por dos fallas del servicio técnico en solo dos días. Probable: estos problemas operativos generaron una sobreventa excesiva que la llevó a mínimos de varios meses, aunque firmas como JPMorgan ya la ven b",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-15T17:45:27.674Z",
+   "ticker": "UBER",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "rompe_soporte_3m",
+    "rsi_sobrevendido"
+   ],
+   "precio": 30.83,
+   "rsi14": 29.92,
+   "message_id": 725,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca sobreventa y ruptura de soporte por ruido de robotaxis, pero la tendencia es bajista y las manos grandes se pelean. Plan: entrada US$ 30,83 · stop US$ 28,50 · objetivo US$ 38,00 Riesgo: corrección sectorial profunda por competencia de Tesla y salida de grandes fondos. Confianza: baja",
+   "radarTexto": "RADAR reportando. Confirmado: la baja se debe a rebajas de analistas, temores por los precios del Cybercab de Tesla y la presión sobre las acciones de robotaxis. Probable: diferencias entre grandes inversores, ya que Soros vendió y Ackman mantiene su",
    "debatido": true
   }
  ]
