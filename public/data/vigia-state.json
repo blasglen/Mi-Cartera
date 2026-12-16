@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-16",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -28,41 +28,11 @@
   "MU:cruza_arriba_sma200": "2026-12-16",
   "MU:sube_fuerte": "2026-12-16",
   "AVGO:cruza_arriba_sma200": "2026-12-16",
-  "GOOGL:en_soporte_3m": "2026-12-16"
+  "GOOGL:en_soporte_3m": "2026-12-16",
+  "YPFD:stop_ppc_30": "2026-12-16",
+  "VIST:en_soporte_3m": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-12T17:45:19.496Z",
-   "ticker": "AMZN",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rompe_resistencia_3m"
-   ],
-   "precio": 1.98,
-   "rsi14": 60.99,
-   "message_id": 165,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió la resistencia de 3 meses con tendencia alcista sólida respaldada por el optimismo en AWS. Plan: Mantener la posición actual de AMZN y fijar stop loss en 1.76 alineado con la SMA200. Riesgo: Volatilidad general del mercado tecnológico y sobrecompra moderada por el RSI en 60. Confianza: alta",
-   "radarTexto": "RADAR reportando. AMZN a US$ 1,98 MEP, arriba de las medias con tendencia alcista y rompiendo resistencia de 3 meses. Los titulares confirman optimismo por el rol de AWS en la rentabilidad futura y la recuperación tras el balance, y señalan como prob",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-12T18:30:20.891Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rsi_sobrevendido"
-   ],
-   "precio": 3.15,
-   "rsi14": 29.27,
-   "message_id": 166,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: RSI sobrevendido en 29 y rebote por caída del riesgo país, pese al mal clima externo. Plan: Mantener lo que tiene, stop loss estricto si perfora soporte de US$ 3,10. Riesgo: Alto por tendencia bajista de 12 meses y volatilidad macro local. Confianza: media",
-   "radarTexto": "RADAR al habla. Confirmado por titulares: las acciones argentinas cayeron en Wall Street arrastradas por la baja del petróleo, el dato de inflación de Estados Unidos y un clima general de desplome en los mercados, aunque también hubo una rueda aislad",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T18:45:15.969Z",
    "ticker": "LLY",
@@ -7954,6 +7924,30 @@
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte de tres meses con RSI de 37 y el castigo del sector por IA ya está descontado. Plan: entrada US$ 4,80 · stop US$ 4,50 · objetivo US$ 6,40 Riesgo: Tendencia bajista de fondo y ruptura del soporte si el mercado profundiza la caída. Confianza: media",
    "radarTexto": "RADAR reporta: Los titulares confirman que Google cae arrastrado junto al sector de comunicaciones y por debilidad general del año. Es probable que su potencial en inteligencia artificial y la visión optimista de analistas contengan las pérdidas.",
    "debatido": true
+  },
+  {
+   "ts": "2026-12-16T14:45:33.910Z",
+   "ticker": "YPFD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_30"
+   ],
+   "precio": 3.68,
+   "rsi14": 44.53,
+   "message_id": 742
+  },
+  {
+   "ts": "2026-12-16T14:45:34.230Z",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 17.14,
+   "rsi14": 33.36,
+   "message_id": 743
   }
  ]
 }
