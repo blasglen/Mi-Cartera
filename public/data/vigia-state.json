@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-15",
- "apertura": true,
+ "fecha": "2026-12-16",
+ "apertura": false,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -13,65 +13,25 @@
   "GOOGL:stop_ppc_20": "2026-12-10",
   "BABA:stop_ppc_20": "2026-12-11",
   "MSFT:en_soporte_3m": "2026-12-15",
-  "TSM:cruce_muerte": "2026-12-15",
   "MELI:stop_ppc_20": "2026-12-15",
   "NVDA:minimo_6m": "2026-12-15",
   "VIST:minimo_6m": "2026-12-15",
   "PFE:en_soporte_3m": "2026-12-15",
-  "NVDA:rompe_soporte_3m": "2026-12-15",
   "NVDA:rsi_sobrevendido": "2026-12-15",
-  "TSLA:cruza_arriba_sma200": "2026-12-15",
   "NVDA:en_soporte_3m": "2026-12-15",
-  "CRM:rompe_soporte_3m": "2026-12-15",
   "ADBE:en_soporte_3m": "2026-12-15",
-  "YPFD:stop_ppc_20": "2026-12-15",
-  "AMD:en_soporte_3m": "2026-12-15",
   "MSFT:rsi_sobrevendido": "2026-12-15",
   "YPFD:stop_ppc_30": "2026-12-15",
   "VIST:en_soporte_3m": "2026-12-15",
   "TSM:en_soporte_3m": "2026-12-15",
-  "PFE:rompe_soporte_3m": "2026-12-15",
-  "PFE:cae_fuerte": "2026-12-15",
-  "MSFT:rompe_soporte_3m": "2026-12-15",
-  "UBER:rompe_soporte_3m": "2026-12-15",
   "UBER:rsi_sobrevendido": "2026-12-15",
-  "PFE:cruza_abajo_sma200": "2026-12-15",
   "GOOGL:en_soporte_3m": "2026-12-15",
   "AAPL:en_soporte_3m": "2026-12-15",
   "SPY:en_soporte_3m": "2026-12-15",
-  "VIST:rompe_soporte_3m": "2026-12-15"
+  "UBER:en_soporte_3m": "2026-12-16",
+  "CRM:en_soporte_3m": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-12T14:45:18.472Z",
-   "ticker": "AVGO",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "cruza_arriba_sma200",
-    "sube_fuerte"
-   ],
-   "precio": 9.84,
-   "rsi14": 57.79,
-   "message_id": 153,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cruza al alza la SMA200 con suba fuerte por rotación desde Nvidia y optimismo en semiconductores e IA. Plan: entrada US$ 9,84 · stop US$ 9,00 · objetivo US$ 11,24 Riesgo: Alta volatilidad sectorial y posible reversión si se pincha el rally de IA. Confianza: alta",
-   "radarTexto": "RADAR reporta: AVGO vuela 24,6% en MEP (US$ 9,84) cruzando la SMA200 con fuerte impulso comprador. Confirmado por titulares: capital rotando desde Nvidia hacia Broadcom y AMD tras caídas y rumores sobre Jensen Huang, sumado a optimismo general por se",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-12T14:45:22.813Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "cae_fuerte"
-   ],
-   "precio": 19.16,
-   "rsi14": 27.26,
-   "message_id": 154,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-12T14:45:23.439Z",
    "ticker": "GGAL",
@@ -7957,6 +7917,38 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió el soporte de 17.15 perforando todas las medias con RSI en 31, arrastrada por el Merval a pesar de no haber noticias negativas propias de la compañía. Plan: Vender todo por regla de simplificación de cartera y exposición a Argentina, con orden de recompra si recupera y consolida arriba de 18.00. Riesgo: Vender en el mínimo del rango de seis meses justo antes de que los fondos internacionales retomen compr",
    "radarTexto": "RADAR informando. Los titulares no explican el movimiento puntual de Vista ni mencionan su cotización. Es probable que la baja se vincule al derrumbe bursátil del Merval y a la debilidad general de las empresas argentinas, aunque los fondos internaci",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T06:51:50.763Z",
+   "ticker": "UBER",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 30.22,
+   "rsi14": 27.99,
+   "message_id": 731,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema tocando soporte clave, a pesar del ruido bajista por robotaxis y recortes. Plan: entrada US$ 30.22 · stop US$ 27.50 · objetivo US$ 37.00 Riesgo: Volatilidad alta por competencia tecnológica y posible profundización de la tendencia bajista general. Confianza: media",
+   "radarTexto": "RADAR: El derrumbe del papel responde, según los titulares, a temores confirmados por la baja de calificaciones de analistas y preocupaciones sobre precios de los robotaxis de Tesla, además de la salida de George Soros frente al rojo. Como probable y",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T06:51:51.253Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 9.4,
+   "rsi14": 23.49,
+   "message_id": 732,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en 23.49 marca sobreventa extrema en soporte técnico mientras las dudas por IA exageran la caída. Plan: entrada US$ 9.40 · stop US$ 8.50 · objetivo US$ 12.30 Riesgo: volatilidad alta por tendencia bajista y desaceleración de ingresos. Confianza: media",
+   "radarTexto": "RADAR al habla. Los titulares confirman dudas sobre la desaceleración de sus ingresos y la presión del mercado ante la apuesta de Benioff por la inteligencia artificial. Es probable que la masiva cantidad de recomendaciones de compra alimente el deba",
    "debatido": true
   }
  ]
