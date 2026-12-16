@@ -5,7 +5,7 @@
  "resumenDia": "2026-12-16",
  "offset": 108194055,
  "cerrado": false,
- "sugeridoLibre": "PFE+MSFT",
+ "sugeridoLibre": "PFE",
  "privado": -5575931272,
  "plan": [
   {
@@ -94,13 +94,11 @@
  },
  "ultimoAviso": {},
  "elegido": {
-  "ticker": "PFE+MSFT",
+  "ticker": "PFE",
   "partes": [
-   "PFE",
-   "MSFT"
+   "PFE"
   ],
-  "nombre": "PFE + MSFT (US$ 76,13 c/u)",
-  "desde": "2026-12-15",
-  "sumado": "2026-12-16"
+  "nombre": "PFE",
+  "desde": "2026-12-16"
  }
 }
