@@ -30,41 +30,11 @@
   "AVGO:cruza_arriba_sma200": "2026-12-16",
   "GOOGL:en_soporte_3m": "2026-12-16",
   "YPFD:stop_ppc_30": "2026-12-16",
-  "VIST:en_soporte_3m": "2026-12-16"
+  "VIST:en_soporte_3m": "2026-12-16",
+  "NVDA:en_soporte_3m": "2026-12-16",
+  "UBER:rompe_soporte_3m": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-12T18:45:15.969Z",
-   "ticker": "LLY",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_resistencia_3m"
-   ],
-   "precio": 27.2,
-   "rsi14": 69.88,
-   "message_id": 167,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sigue en tendencia alcista firme por encima de sus medias y rompió resistencia gracias a la aprobación en China de su pastilla para bajar de peso. Plan: Mantener la posición actual, colocar stop loss en US$ 22,90 y vender si cae a esa zona. Riesgo: Volatilidad alta por valuación exigida y posible impacto financiero a corto plazo de sus nuevas plantas. Confianza: alta",
-   "radarTexto": "RADAR: LLY sube 0,9% hoy y toca máximos impulsada por la confirmación de China aprobando su pastilla para bajar de peso Orforglipron y un nuevo acuerdo en Hungría. Como probable, se menciona el impacto financiero de sus nuevas fábricas frente a su ca",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-12T18:45:16.363Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rsi_sobrevendido"
-   ],
-   "precio": 19.85,
-   "rsi14": 30,
-   "message_id": 168,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: RSI en 30 sobrevendido y soporte en 19,69, en línea con el rebote energético pese al derrumbe mensual. Plan: Mantener VIST; vender entera si pierde el soporte de 19,69 para simplificar la cartera. Riesgo: Volatilidad alta del sector y tendencia bajista de corto plazo bajo las medias móviles. Confianza: media",
-   "radarTexto": "RADAR reportando. Titulares confirmados: Los medios destacan el desplome del riesgo país abajo de 900 puntos y oportunidades de compra en energéticas tras fuertes caídas en octubre. Causa probable: El derrumbe del riesgo país y el rebote en Wall Stre",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T19:30:18.759Z",
    "ticker": "MELI",
@@ -7935,7 +7905,11 @@
    ],
    "precio": 3.68,
    "rsi14": 44.53,
-   "message_id": 742
+   "message_id": 742,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Aunque el anuncio de GNL trajo un rebote, el papel sigue en tendencia bajista bajo la SMA50 y buscás achicar Argentina. Plan: Vender toda la posición en US$ 3,67 para simplificar cartera; recomprar solo si quiebra con volumen la SMA200 en US$ 4,70. Riesgo: Que el optimismo por el FMI y el acuerdo de GNL extiendan el rebote de corto plazo hacia los US$ 4,38. Confianza: baja",
+   "radarTexto": "Titulares recientes: • Precio de acciones, noticias, cotización e historial de YPF Sociedad Anónima (YPFD.BA) - Yahoo (Yahoo) • Bonos y acciones suben: el riesgo país retrocede tras el acuerdo con el FMI y EE.UU. - Diario TAG (Diario TAG) • Acciones ",
+   "debatido": true
   },
   {
    "ts": "2026-12-16T14:45:34.230Z",
@@ -7947,7 +7921,43 @@
    ],
    "precio": 17.14,
    "rsi14": 33.36,
-   "message_id": 743
+   "message_id": 743,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Está tocando el soporte de dieciséis noventa y ocho en medio del castigo a activos argentinos, mientras Vaca Muerta sigue con respaldo de Wall Street. Plan: Mantener lo que ya tiene en cartera; vender si pierde los dieciséis con noventa y ocho. Riesgo: Volatilidad local y profundización de la tendencia bajista de corto plazo. Confianza: media",
+   "radarTexto": "RADAR reporta: VIST cotiza a US$ 17,15 MEP (+1,0% hoy, -13,2% mensual) y está en zona de soporte técnico de 3 meses. Confirmado por titulares: Hay un derrumbe bursátil reciente que llevó a empresas argentinas a recomprar acciones, y Vaca Muerta manti",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T15:00:40.390Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 5.36,
+   "rsi14": 30.78,
+   "message_id": 745,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en 30 y toque de soporte de 3 meses validan el rebote técnico a pesar del ruido en márgenes y cobranzas que reporta Radar. Plan: entrada US$ 5,36 · stop US$ 5,00 · objetivo US$ 8,00 Riesgo: Alta volatilidad sectorial y posible deterioro en plazos de pago de clientes clave. Confianza: baja",
+   "radarTexto": "RADAR Informa. Los titulares explican la baja por menores márgenes o demoras de pago de clientes y nuevos riesgos por financiamiento más flexible de chips. Confirmado: presiones por plazos de cobro y riesgo crediticio de clientes. Probable: impacto e",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T15:00:41.013Z",
+   "ticker": "UBER",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 29.97,
+   "rsi14": 27.21,
+   "message_id": 746,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió soporte de 3 meses por pánico al Cybercab de Tesla, y opera con tendencia bajista aunque en sobreventa extrema por RSI. Plan: entrada US$ 28.50 · stop US$ 27.00 · objetivo US$ 37.00 Riesgo: Profundización de la caída por soporte roto y alta volatilidad tecnológica en el corto plazo. Confianza: baja",
+   "radarTexto": "RADAR al habla. Confirmado por titulares: Uber toca mínimo de 52 semanas arrastrada por preocupaciones sobre los precios del Cybercab de Tesla. Probable: el mercado debate si está barata para comprar la baja de cara a 2027 o si seguirá cayendo.",
+   "debatido": true
   }
  ]
 }
