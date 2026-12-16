@@ -34,25 +34,10 @@
   "UBER:rompe_soporte_3m": "2026-12-16",
   "NVDA:rsi_sobrevendido": "2026-12-16",
   "NVDA:minimo_6m": "2026-12-16",
-  "VIST:minimo_6m": "2026-12-16"
+  "VIST:minimo_6m": "2026-12-16",
+  "PFE:rsi_sobrevendido": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-13T13:45:17.944Z",
-   "ticker": "SPY",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA PARCIAL",
-   "eventos": [
-    "en_resistencia_3m"
-   ],
-   "precio": 13.51,
-   "rsi14": 52.8,
-   "message_id": 172,
-   "analista": "VENTA PARCIAL",
-   "analistaTexto": "VEREDICTO: VENTA PARCIAL Por qué: VIGÍA marca salida técnica en resistencia de tres meses pese a la proyección alcista de Goldman para tecnología. Plan: Vender un 10 por ciento de SPY, poner stop en 12.66 y recomprar al testear soporte de 12.92. Riesgo: Recorte mayor por volatilidad en semiconductores si Nvidia profundiza su ruido reciente. Confianza: media",
-   "radarTexto": "RADAR reporta: Los titulares confirman volatilidad reciente tras caídas y ruido en torno a Nvidia, pero Goldman proyecta subas por valoraciones tecnológicas atractivas. Es probable que el mercado debata entre mínimos y nuevos máximos frente a este es",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T13:45:18.186Z",
    "ticker": "AMZN",
@@ -7959,6 +7944,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta técnica perforando mínimos de 6 meses con precio en 16,91 y contexto bajista local sin respaldo fundamental directo. Plan: Vender todo ahora para simplificar cartera y salir de riesgo argentino, recomprando solo si supera la SMA20 en 17,88. Riesgo: Profundización de la tendencia bajista en activos argentinos y pérdida total de la posición. Confianza: media",
    "radarTexto": "RADAR al habla. Los titulares no explican el movimiento bajista actual de Vist (US$ 16,91). Probable (por contexto general de mercado): derrumbe bursátil y recompra de acciones por parte de empresas argentinas. Confirmado por titulares: nada directo ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T19:00:32.922Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "rsi_sobrevendido"
+   ],
+   "precio": 6.76,
+   "rsi14": 29.9,
+   "message_id": 766,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema y soporte cercano, aunque pesa la advertencia bajista para 2027 y dudas sobre el dividendo. Plan: entrada US$ 6.76 · stop US$ 6.00 · objetivo US$ 8.00 Riesgo: Alta volatilidad sectorial y posible recorte de dividendo que atente contra la tesis de crecimiento. Confianza: baja",
+   "radarTexto": "Che, según los titulares, la baja de Pfizer está confirmada por una advertencia sobre el 2027 que hizo caer la acción y arrastró al sector salud, mientras que es probable que influya la preocupación por la seguridad de su dividendo y la constante caí",
    "debatido": true
   }
  ]
