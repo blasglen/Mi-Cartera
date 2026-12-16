@@ -34,22 +34,11 @@
   "VIST:minimo_6m": "2026-12-16",
   "PFE:rsi_sobrevendido": "2026-12-16",
   "MELI:stop_ppc_20": "2026-12-16",
-  "ADBE:en_soporte_3m": "2026-12-16"
+  "ADBE:en_soporte_3m": "2026-12-16",
+  "TSM:stop_ppc_20": "2026-12-16",
+  "TSM:sube_fuerte": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-13T13:45:18.664Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.72,
-   "rsi14": 29.46,
-   "message_id": 175,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-13T13:45:23.023Z",
    "ticker": "AAPL",
@@ -7958,6 +7947,23 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza testeando soporte de tres meses con RSI en zona de sobreventa y entrada confirmada de Michael Burry tras un castigo excesivo. Plan: entrada US$ 4.82 · stop US$ 4.45 · objetivo US$ 6.40 Riesgo: Tendencia bajista de fondo y volatilidad propia del estilo crecimiento. Confianza: media",
    "radarTexto": "RADAR reporta: Confirmado, el castigo al papel desató atención masiva, mejoras de analistas por piso cercano y entrada de Michael Burry; probable, castigo excesivo del mercado tras el balance.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T21:00:33.973Z",
+   "ticker": "TSM",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20",
+    "sube_fuerte"
+   ],
+   "precio": 39.23,
+   "rsi14": 42.12,
+   "message_id": 771,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta por tendencia bajista y cotizar bajo las medias, a pesar del optimismo institucional que reporta RADAR. Plan: Vender todo por señal técnica y recortar exposición según tu regla de simplificación; recompraría si supera la SMA20 de 40.74 USD. Riesgo: Volatilidad alta en tecnología y ruptura del soporte de 36.8 USD. Confianza: baja",
+   "radarTexto": "RADAR informando. Confirmado: suba por compra del Fondo de Estabilización, suba de precio objetivo de Goldman Sachs a US$ 700, fuerte demanda de silicio y plan de expansión en Texas por US$ 22.600 millones. Probable: rebote técnico tras reciente vent",
    "debatido": true
   }
  ]
