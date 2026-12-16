@@ -34,25 +34,10 @@
   "NVDA:en_soporte_3m": "2026-12-16",
   "UBER:rompe_soporte_3m": "2026-12-16",
   "NVDA:rsi_sobrevendido": "2026-12-16",
-  "NVDA:minimo_6m": "2026-12-16"
+  "NVDA:minimo_6m": "2026-12-16",
+  "VIST:minimo_6m": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-13T13:45:17.505Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 13.19,
-   "rsi14": 30.76,
-   "message_id": 171,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en zona de sobreventa y soporte de tres meses intacto, sumado a una posible venta exagerada tras el balance que atrae grandes jugadores. Plan: entrada US$ 13,17 · stop US$ 12,00 · objetivo US$ 17,33 Riesgo: Alta volatilidad por presión en márgenes y tendencia técnica bajista de corto plazo. Confianza: media",
-   "radarTexto": "Confirmado: la caída tras el balance del Q3 genera presión en márgenes y desplome de precios. Probable: venta exagerada por agotamiento de tendencia, mientras Michael Burry apuesta fuerte por el papel tras salir de Nvidia.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T13:45:17.944Z",
    "ticker": "SPY",
@@ -7959,6 +7944,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por mínimo de 6 meses con RSI en sobreventa, respaldado por ruido sobre Jensen Huang y dudas de minoristas. Plan: Vender todo ahora y recomprar cuando cruce al alza la SMA20. Los 101.5 de SPY van a su destino habitual y el resto queda en liquidez. Riesgo: Volatilidad extrema en tecnología y pérdida de soporte clave que acelere la caída. Confianza: baja",
    "radarTexto": "RADAR reportando. Según los titulares, es probable que la baja se explique por desafíos crecientes, revelaciones complejas sobre el CEO Jensen Huang y dudas de los inversores minoristas sobre una recuperación larga. No hay causas confirmadas oficialm",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T16:45:21.550Z",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "minimo_6m"
+   ],
+   "precio": 16.91,
+   "rsi14": 31.09,
+   "message_id": 755,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta técnica perforando mínimos de 6 meses con precio en 16,91 y contexto bajista local sin respaldo fundamental directo. Plan: Vender todo ahora para simplificar cartera y salir de riesgo argentino, recomprando solo si supera la SMA20 en 17,88. Riesgo: Profundización de la tendencia bajista en activos argentinos y pérdida total de la posición. Confianza: media",
+   "radarTexto": "RADAR al habla. Los titulares no explican el movimiento bajista actual de Vist (US$ 16,91). Probable (por contexto general de mercado): derrumbe bursátil y recompra de acciones por parte de empresas argentinas. Confirmado por titulares: nada directo ",
    "debatido": true
   }
  ]
