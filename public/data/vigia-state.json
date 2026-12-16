@@ -14,8 +14,6 @@
   "BABA:stop_ppc_20": "2026-12-11",
   "MSFT:en_soporte_3m": "2026-12-15",
   "MELI:stop_ppc_20": "2026-12-15",
-  "NVDA:minimo_6m": "2026-12-15",
-  "VIST:minimo_6m": "2026-12-15",
   "NVDA:rsi_sobrevendido": "2026-12-15",
   "NVDA:en_soporte_3m": "2026-12-15",
   "ADBE:en_soporte_3m": "2026-12-15",
@@ -29,25 +27,10 @@
   "CRM:en_soporte_3m": "2026-12-16",
   "PFE:rompe_soporte_3m": "2026-12-16",
   "AMD:cruza_arriba_sma200": "2026-12-16",
-  "CRM:rompe_soporte_3m": "2026-12-16"
+  "CRM:rompe_soporte_3m": "2026-12-16",
+  "SPY:en_soporte_3m": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-12T15:00:26.079Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.1,
-   "rsi14": 25.63,
-   "message_id": 160,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 3,10 con RSI en sobreventa extrema de 25, aguantando pese al ruido externo de Wall Street y petróleo. Plan: Mantener GGAL actual sin sumar más, listo para vender toda la posición si perfora los 3,10 dólares para cumplir la regla de simplificación. Riesgo: Volatilidad local y derrumbe sistémico externo que rompa el piso de los 3,10. Confianza: Media",
-   "radarTexto": "RADAR informando. Según los titulares, es probable que la caída responda al desplome del petróleo, un mal dato de inflación en EE.UU. y una tendencia general a la baja en Wall Street, aunque algunos medios también mencionan un rebote aislado tras la ",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T16:15:18.080Z",
    "ticker": "SPY",
@@ -7916,7 +7899,11 @@
    ],
    "precio": 6.91,
    "rsi14": 32.58,
-   "message_id": 733
+   "message_id": 733,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta tras romper soporte de tres meses y radar confirma el golpe por caída de guías y patentes. Plan: Vender todo por regla de simplificación de cartera y recortar exposición a activos rezagados; recompraría solo si supera la media de 200 en 7,03 dólares. Riesgo: Caída mayor hacia mínimos de 6,09 dólares por ajuste de analistas en sector salud. Confianza: media",
+   "radarTexto": "RADAR reporta: PFE cotiza a US$ 6,83 MEP y cae un 2,2% diario arrastrada por la baja sectorial. Es confirmado que el desplome responde a las flojas proyecciones para 2027 y al vencimiento de patentes que golpearon la guía de Wall Street. Es probable ",
+   "debatido": true
   },
   {
    "ts": "2026-12-16T13:30:28.901Z",
@@ -7928,7 +7915,11 @@
    ],
    "precio": 45.96,
    "rsi14": 46.01,
-   "message_id": 734
+   "message_id": 734,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebote técnico desde la SMA200 con RSI en zona neutral respaldado por compras de oportunidad tras el castigo mensual. Plan: entrada US$ 46,32 · stop US$ 42,00 · objetivo US$ 55,00 Riesgo: Alta volatilidad sectorial y ventas de insiders que podrían limitar la recuperación a corto plazo. Confianza: media",
+   "radarTexto": "RADAR: AMD subió 4,4% a US$ 46,32 MEP cruzando la SMA200 y rebotando tras señales de compra en medios. Confirmado: BofA mantiene compra pese a recorte de precio y directivos vendieron acciones por más de 3,1 millones. Probable: el rebote responde a c",
+   "debatido": true
   },
   {
    "ts": "2026-12-16T13:30:29.134Z",
@@ -7940,7 +7931,27 @@
    ],
    "precio": 9.27,
    "rsi14": 22.61,
-   "message_id": 735
+   "message_id": 735,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca ruptura de soporte con RSI en sobreventa extrema de 22 y sin noticias negativas frescas que justifiquen el desplome. Plan: entrada US$ 9,26 · stop US$ 8,50 · objetivo US$ 12,30 Riesgo: tendencia bajista violenta y perforación de mínimos de seis meses que puede acelerar las pérdidas. Confianza: baja",
+   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T13:45:27.578Z",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 12.1,
+   "rsi14": 35.68,
+   "message_id": 736,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca entrada técnica en soporte de tres meses con RSI en zona de sobreventa, a pesar del ruido bajista de JPMorgan. Plan: entrada US$ 101.50 · stop US$ 11.50 · objetivo US$ 13.50 Riesgo: Volatilidad de corto plazo por contexto energético y ruptura de medias móviles largas. Confianza: media",
+   "radarTexto": "Acá RADAR. Lo que explican los titulares: confirmado, el mercado cayó arrastrado por el sector energético y tocando su nivel más bajo desde abril. Probable, la persistencia de dudas sobre proyecciones bajistas para 2027, con JPMorgan marcando el obje",
+   "debatido": true
   }
  ]
 }
