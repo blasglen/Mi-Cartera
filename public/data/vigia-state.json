@@ -27,25 +27,10 @@
   "YPFD:stop_ppc_20": "2026-12-16",
   "MU:cruza_arriba_sma200": "2026-12-16",
   "MU:sube_fuerte": "2026-12-16",
-  "AVGO:cruza_arriba_sma200": "2026-12-16"
+  "AVGO:cruza_arriba_sma200": "2026-12-16",
+  "GOOGL:en_soporte_3m": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-12T17:45:18.962Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.99,
-   "rsi14": 26.37,
-   "message_id": 164,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Está tocando el soporte crítico de 3,93 dólares pero el contexto local bajista y la cautela general frenan cualquier compra nueva. Plan: Mantener lo que ya tiene sin sumar más; vender toda la posición si perfora los 3,93 dólares para simplificar y sacar Argentina. Riesgo: Volatilidad local y riesgo regulatorio hundiendo el precio por debajo del soporte. Confianza: Media",
-   "radarTexto": "RADAR reportando. Los titulares confirman una caída general de la bolsa porteña y de las acciones argentinas en Wall Street por cautela del mercado. Es probable que esto arrastre a YPFD a pesar del rebote del Brent y la baja del riesgo país.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T17:45:19.496Z",
    "ticker": "AMZN",
@@ -7952,6 +7937,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rompió la media de 200 ruedas al alza avalada por compras récord de chips de IA por parte de gigantes tecnológicos. Plan: entrada US$ 9.85 · stop US$ 9.08 · objetivo US$ 11.33 Riesgo: Volatilidad alta del sector tecnológico y resistencia cercana en 10.12 dólares. Confianza: media",
    "radarTexto": "RADAR: AVGO vuela +3,1% hoy y +18,1% en la semana impulsada por compras récord de Anthropic, OpenAI y Alphabet en chips de IA. Es probable que sea el favorito de los analistas para 2027, restándole mercado a Nvidia, y está confirmado que rompió la me",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T14:30:29.163Z",
+   "ticker": "GOOGL",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.8,
+   "rsi14": 37.06,
+   "message_id": 740,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza en soporte de tres meses con RSI de 37 y el castigo del sector por IA ya está descontado. Plan: entrada US$ 4,80 · stop US$ 4,50 · objetivo US$ 6,40 Riesgo: Tendencia bajista de fondo y ruptura del soporte si el mercado profundiza la caída. Confianza: media",
+   "radarTexto": "RADAR reporta: Los titulares confirman que Google cae arrastrado junto al sector de comunicaciones y por debilidad general del año. Es probable que su potencial en inteligencia artificial y la visión optimista de analistas contengan las pérdidas.",
    "debatido": true
   }
  ]
