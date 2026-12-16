@@ -35,25 +35,10 @@
   "NVDA:rsi_sobrevendido": "2026-12-16",
   "NVDA:minimo_6m": "2026-12-16",
   "VIST:minimo_6m": "2026-12-16",
-  "PFE:rsi_sobrevendido": "2026-12-16"
+  "PFE:rsi_sobrevendido": "2026-12-16",
+  "MELI:stop_ppc_20": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-13T13:45:18.186Z",
-   "ticker": "AMZN",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rompe_resistencia_3m"
-   ],
-   "precio": 1.99,
-   "rsi14": 61.95,
-   "message_id": 173,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió resistencia a 1,99 dólares MEP impulsada por Anthropic, aunque opera sobrecomprada cerca de la zona alta del rango. Plan: Mantener la posición actual de Amazon y no sumar más capital este mes. Riesgo: Volatilidad de corto plazo si se concreta el desarme de posición de Cathie Wood. Confianza: media",
-   "radarTexto": "RADAR reporta: AMZN pica en punta a US$ 1,99 MEP tras romper resistencia, impulsada por analistas evaluando si es compra de noviembre y el impacto de un posible IPO de Anthropic. Confirmado por titulares: debate sobre su valuación y desarme de posici",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T13:45:18.420Z",
    "ticker": "LLY",
@@ -7960,6 +7945,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema y soporte cercano, aunque pesa la advertencia bajista para 2027 y dudas sobre el dividendo. Plan: entrada US$ 6.76 · stop US$ 6.00 · objetivo US$ 8.00 Riesgo: Alta volatilidad sectorial y posible recorte de dividendo que atente contra la tesis de crecimiento. Confianza: baja",
    "radarTexto": "Che, según los titulares, la baja de Pfizer está confirmada por una advertencia sobre el 2027 que hizo caer la acción y arrastró al sector salud, mientras que es probable que influya la preocupación por la seguridad de su dividendo y la constante caí",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T19:30:25.603Z",
+   "ticker": "MELI",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 12.49,
+   "rsi14": 41.16,
+   "message_id": 767,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por ruptura de medias móviles y Jefferies debate valuaciones altas con ruido fiscal en Brasil. Plan: Vender todo por señal bajista y regla de simplificar si toca mínimos; recomprar si supera la media de 20 en 12.78. Riesgo: Volatilidad, presión bajista adicional y competencia global con Coupang. Confianza: media",
+   "radarTexto": "RADAR ALERTA. Confirmado: Jefferies mantuvo su recomendación de compra y se debate en medios si MELI está sobrevalorada pese a riesgos fiscales en Brasil y valuaciones a 33x ganancias. Probable: La atención se centra en la competencia global con Coup",
    "debatido": true
   }
  ]
