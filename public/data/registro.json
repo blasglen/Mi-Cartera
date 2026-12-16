@@ -17104,6 +17104,48 @@
    ],
    "precio": 9.4,
    "resultado": {}
+  },
+  {
+   "ts": "2026-12-16T13:30:28.327Z",
+   "fecha": "2026-12-16",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 6.91,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-16T13:30:28.901Z",
+   "fecha": "2026-12-16",
+   "ticker": "AMD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 45.96,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-16T13:30:29.134Z",
+   "fecha": "2026-12-16",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 9.27,
+   "resultado": {}
   }
  ],
  "precios": {
@@ -18069,46 +18111,46 @@
    "V": 24.27
   },
   "2026-12-16": {
-   "SPY": 12.08,
+   "SPY": 12.16,
    "BBAR": 3.28,
    "ORCL": 37.99,
    "PANW": 9.23,
-   "MU": 156.96,
+   "MU": 162.93,
    "NVDA": 5.25,
-   "AMD": 44.17,
-   "BMA": 5.97,
+   "AMD": 45.96,
+   "BMA": 6.03,
    "COST": 22.2,
-   "MA": 20.35,
+   "MA": 20.44,
    "ABNB": 12.59,
-   "MELI": 12.2,
+   "MELI": 12.26,
    "META": 28.9,
-   "YPFD": 3.59,
+   "YPFD": 3.62,
    "CEPU": 1.22,
-   "VIST": 16.91,
-   "GGAL": 3.14,
-   "AVGO": 9.51,
-   "QQQ": 32.99,
-   "TSM": 37.28,
+   "VIST": 16.93,
+   "GGAL": 3.17,
+   "AVGO": 9.63,
+   "QQQ": 33.47,
+   "TSM": 37.98,
    "AMZN": 1.82,
-   "LLY": 25.29,
-   "TSLA": 25.61,
+   "LLY": 25.12,
+   "TSLA": 25.78,
    "AAPL": 17.19,
    "BABA": 9.66,
    "NFLX": 1.28,
    "GOOGL": 4.76,
    "SNOW": 9.85,
-   "CRM": 9.4,
+   "CRM": 9.27,
    "ADBE": 4.71,
    "UBER": 30.22,
-   "PFE": 6.96,
-   "MSFT": 14.79,
-   "V": 24.27
+   "PFE": 6.91,
+   "MSFT": 14.74,
+   "V": 24.21
   }
  },
  "ultimoResumen": "2026-12-11",
  "resumen": {
-  "actualizado": "2026-12-16T13:15:24.556Z",
-  "senales": 585,
+  "actualizado": "2026-12-16T13:31:00.088Z",
+  "senales": 588,
   "porVeredicto": {
    "SEÑAL DE COMPRA": {
     "1": {

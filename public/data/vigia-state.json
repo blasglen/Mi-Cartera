@@ -16,67 +16,22 @@
   "MELI:stop_ppc_20": "2026-12-15",
   "NVDA:minimo_6m": "2026-12-15",
   "VIST:minimo_6m": "2026-12-15",
-  "PFE:en_soporte_3m": "2026-12-15",
   "NVDA:rsi_sobrevendido": "2026-12-15",
   "NVDA:en_soporte_3m": "2026-12-15",
   "ADBE:en_soporte_3m": "2026-12-15",
   "MSFT:rsi_sobrevendido": "2026-12-15",
   "YPFD:stop_ppc_30": "2026-12-15",
   "VIST:en_soporte_3m": "2026-12-15",
-  "TSM:en_soporte_3m": "2026-12-15",
   "UBER:rsi_sobrevendido": "2026-12-15",
   "GOOGL:en_soporte_3m": "2026-12-15",
   "AAPL:en_soporte_3m": "2026-12-15",
-  "SPY:en_soporte_3m": "2026-12-15",
   "UBER:en_soporte_3m": "2026-12-16",
-  "CRM:en_soporte_3m": "2026-12-16"
+  "CRM:en_soporte_3m": "2026-12-16",
+  "PFE:rompe_soporte_3m": "2026-12-16",
+  "AMD:cruza_arriba_sma200": "2026-12-16",
+  "CRM:rompe_soporte_3m": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-12T14:45:23.439Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m",
-    "minimo_6m"
-   ],
-   "precio": 3.06,
-   "rsi14": 24.87,
-   "message_id": 155,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-12T14:45:23.883Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m",
-    "rsi_sobrevendido",
-    "minimo_6m"
-   ],
-   "precio": 3.64,
-   "rsi14": 27.43,
-   "message_id": 157,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-12T15:00:25.617Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 13.17,
-   "rsi14": 30.65,
-   "message_id": 159,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa y toque de soporte técnico confluyen con el castigo exagerado por márgenes que atrae grandes manos. Plan: entrada US$ 13,17 · stop US$ 11,80 · objetivo US$ 17,30 Riesgo: volatilidad de corto plazo por compresión de márgenes confirmada. Confianza: alta",
-   "radarTexto": "RADAR informando. La caída post Q3 y la compresión de márgenes están confirmadas por los analistas. Es probable que la fuerte baja atraiga apuestas de grandes inversores como Michael Burry y visiones optimistas a largo plazo, pese al castigo bursátil",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T15:00:26.079Z",
    "ticker": "GGAL",
@@ -7950,6 +7905,42 @@
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en 23.49 marca sobreventa extrema en soporte técnico mientras las dudas por IA exageran la caída. Plan: entrada US$ 9.40 · stop US$ 8.50 · objetivo US$ 12.30 Riesgo: volatilidad alta por tendencia bajista y desaceleración de ingresos. Confianza: media",
    "radarTexto": "RADAR al habla. Los titulares confirman dudas sobre la desaceleración de sus ingresos y la presión del mercado ante la apuesta de Benioff por la inteligencia artificial. Es probable que la masiva cantidad de recomendaciones de compra alimente el deba",
    "debatido": true
+  },
+  {
+   "ts": "2026-12-16T13:30:28.327Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 6.91,
+   "rsi14": 32.58,
+   "message_id": 733
+  },
+  {
+   "ts": "2026-12-16T13:30:28.901Z",
+   "ticker": "AMD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 45.96,
+   "rsi14": 46.01,
+   "message_id": 734
+  },
+  {
+   "ts": "2026-12-16T13:30:29.134Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 9.27,
+   "rsi14": 22.61,
+   "message_id": 735
   }
  ]
 }
