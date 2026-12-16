@@ -14,69 +14,22 @@
   "BABA:stop_ppc_20": "2026-12-11",
   "MSFT:en_soporte_3m": "2026-12-15",
   "MELI:stop_ppc_20": "2026-12-15",
-  "NVDA:en_soporte_3m": "2026-12-15",
   "ADBE:en_soporte_3m": "2026-12-15",
   "MSFT:rsi_sobrevendido": "2026-12-15",
-  "YPFD:stop_ppc_30": "2026-12-15",
-  "VIST:en_soporte_3m": "2026-12-15",
   "UBER:rsi_sobrevendido": "2026-12-15",
-  "GOOGL:en_soporte_3m": "2026-12-15",
   "AAPL:en_soporte_3m": "2026-12-15",
   "UBER:en_soporte_3m": "2026-12-16",
   "CRM:en_soporte_3m": "2026-12-16",
   "PFE:rompe_soporte_3m": "2026-12-16",
   "AMD:cruza_arriba_sma200": "2026-12-16",
   "CRM:rompe_soporte_3m": "2026-12-16",
-  "SPY:en_soporte_3m": "2026-12-16"
+  "SPY:en_soporte_3m": "2026-12-16",
+  "YPFD:stop_ppc_20": "2026-12-16",
+  "MU:cruza_arriba_sma200": "2026-12-16",
+  "MU:sube_fuerte": "2026-12-16",
+  "AVGO:cruza_arriba_sma200": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-12T16:15:18.080Z",
-   "ticker": "SPY",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA PARCIAL",
-   "eventos": [
-    "en_resistencia_3m",
-    "sube_fuerte"
-   ],
-   "precio": 13.47,
-   "rsi14": 51.92,
-   "message_id": 161,
-   "analistaTexto": "Hoy no pude pensar: la IA gratuita no respondió (cupo agotado o error). Vuelvo en la próxima corrida.",
-   "radarTexto": "RADAR reporta: SPY sube 4,3% a US$ 13,47 por MEP, con tendencia alcista firme. Confirmado por titulares: Ruido en tecnológicas por salida del CEO de Nvidia y temores sobre acciones de IA. Probable: Presión bajista general y riesgo de pérdidas en el S",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-12T16:15:18.777Z",
-   "ticker": "CEPU",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "sube_fuerte"
-   ],
-   "precio": 1.14,
-   "rsi14": 41.92,
-   "message_id": 162,
-   "analistaTexto": "Hoy no pude pensar: la IA gratuita no respondió (cupo agotado o error). Vuelvo en la próxima corrida.",
-   "radarTexto": "RADAR al habla. Confirmado: CEPU metió fuerte suba hoy (+8,4%) tras presentar excelentes resultados en el tercer trimestre con sólidos márgenes y entrar en zona de precios de compra según analistas. Probable: el papel rebotó fuerte aprovechando la ga",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-12T16:15:19.077Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "sube_fuerte"
-   ],
-   "precio": 3.23,
-   "rsi14": 33.37,
-   "message_id": 163,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: VIGÍA marca rebote técnico tras castigo mensual y RADAR ve al Merval buscando recuperar terreno. Plan: Mantener GGAL en cartera evaluando venta total si rompe soporte para simplificar a menos del uno por ciento. Riesgo: Volatilidad local y dependencia del contexto internacional adverso. Confianza: Media",
-   "radarTexto": "RADAR reportando. Confirmado: las acciones argentinas sufrieron caídas recientes en Wall Street por la baja del petróleo y el dato de inflación de EEUU, aunque con un rebote posterior del 4% y riesgo país bajo 900 puntos. Probable: la necesidad del M",
-   "debatido": true
-  },
   {
    "ts": "2026-11-12T17:45:18.962Z",
    "ticker": "YPFD",
@@ -7950,6 +7903,55 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca entrada técnica en soporte de tres meses con RSI en zona de sobreventa, a pesar del ruido bajista de JPMorgan. Plan: entrada US$ 101.50 · stop US$ 11.50 · objetivo US$ 13.50 Riesgo: Volatilidad de corto plazo por contexto energético y ruptura de medias móviles largas. Confianza: media",
    "radarTexto": "Acá RADAR. Lo que explican los titulares: confirmado, el mercado cayó arrastrado por el sector energético y tocando su nivel más bajo desde abril. Probable, la persistencia de dudas sobre proyecciones bajistas para 2027, con JPMorgan marcando el obje",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T14:15:32.441Z",
+   "ticker": "YPFD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 3.74,
+   "rsi14": 46.98,
+   "message_id": 737,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta y perforó promedios clave pese al humo del acuerdo LNG. Plan: Vender todo ahora a 3.74 dólares y recomprar recién si rompe la resistencia de 4.38. Riesgo: Exposición bajista en Argentina y tendencia de fondo rota. Confianza: media",
+   "radarTexto": "Titulares recientes: • Precio de acciones, noticias, cotización e historial de YPF Sociedad Anónima (YPFD.BA) - Yahoo (Yahoo) • Acciones de YPF se dispararon en Wall Street tras el histórico acuerdo Argentina LNG - iProfesional (iProfesional) • Bank ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T14:15:32.889Z",
+   "ticker": "MU",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 168.05,
+   "rsi14": 55.09,
+   "message_id": 738,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Viga marca compra y los precios cruzan la sma200 impulsados por la expectativa de demanda de memoria para IA antes del balance. Plan: entrada US$ 168,05 · stop US$ 147,66 · objetivo US$ 228,74 Riesgo: alta volatilidad previa a resultados y analistas divididos sobre el balance. Confianza: media",
+   "radarTexto": "RADAR: MU vuela 6,6% hoy y 17,9% en la semana por la expectativa previa a su presentación de resultados de este jueves. Probable: optimismo por la demanda de memoria para IA y noticias favorables de medios, aunque hay analistas divididos y dudas sobr",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T14:15:33.131Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 9.85,
+   "rsi14": 59.83,
+   "message_id": 739,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rompió la media de 200 ruedas al alza avalada por compras récord de chips de IA por parte de gigantes tecnológicos. Plan: entrada US$ 9.85 · stop US$ 9.08 · objetivo US$ 11.33 Riesgo: Volatilidad alta del sector tecnológico y resistencia cercana en 10.12 dólares. Confianza: media",
+   "radarTexto": "RADAR: AVGO vuela +3,1% hoy y +18,1% en la semana impulsada por compras récord de Anthropic, OpenAI y Alphabet en chips de IA. Es probable que sea el favorito de los analistas para 2027, restándole mercado a Nvidia, y está confirmado que rompió la me",
    "debatido": true
   }
  ]
