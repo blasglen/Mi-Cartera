@@ -9,7 +9,6 @@
   "BMA:en_soporte_3m": "2026-11-11",
   "NVDA:stop_ppc_30": "2026-12-03",
   "CRM:rsi_sobrevendido": "2026-12-09",
-  "TSM:stop_ppc_20": "2026-12-10",
   "GOOGL:stop_ppc_20": "2026-12-10",
   "BABA:stop_ppc_20": "2026-12-11",
   "MSFT:en_soporte_3m": "2026-12-15",
@@ -34,26 +33,10 @@
   "NVDA:minimo_6m": "2026-12-16",
   "VIST:minimo_6m": "2026-12-16",
   "PFE:rsi_sobrevendido": "2026-12-16",
-  "MELI:stop_ppc_20": "2026-12-16"
+  "MELI:stop_ppc_20": "2026-12-16",
+  "ADBE:en_soporte_3m": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-13T13:45:18.420Z",
-   "ticker": "LLY",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rompe_resistencia_3m",
-    "rsi_sobrecomprado"
-   ],
-   "precio": 27.25,
-   "rsi14": 70.08,
-   "message_id": 174,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Tendencia alcista intacta sobre medias y máximos por la aprobación en China de su fármaco para la obesidad. Plan: Mantener lo que ya tiene de LLY sin sumar más, aprovechando la suba. Riesgo: Volatilidad por costos de plantas y RSI sobrecomprado tras el rally. Confianza: alta",
-   "radarTexto": "RADAR: LLY vuela un 23,4% mensual y toca máximo por ruptura de resistencia. Confirmado por titulares: China aprobó su pastilla para adelgazar Orforglipron y hay optimismo por nuevos máximos y listas de mejores acciones. Probable: que mantenga la rach",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T13:45:18.664Z",
    "ticker": "BBAR",
@@ -7959,6 +7942,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por ruptura de medias móviles y Jefferies debate valuaciones altas con ruido fiscal en Brasil. Plan: Vender todo por señal bajista y regla de simplificar si toca mínimos; recomprar si supera la media de 20 en 12.78. Riesgo: Volatilidad, presión bajista adicional y competencia global con Coupang. Confianza: media",
    "radarTexto": "RADAR ALERTA. Confirmado: Jefferies mantuvo su recomendación de compra y se debate en medios si MELI está sobrevalorada pese a riesgos fiscales en Brasil y valuaciones a 33x ganancias. Probable: La atención se centra en la competencia global con Coup",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T20:45:25.638Z",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.82,
+   "rsi14": 35.82,
+   "message_id": 770,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza testeando soporte de tres meses con RSI en zona de sobreventa y entrada confirmada de Michael Burry tras un castigo excesivo. Plan: entrada US$ 4.82 · stop US$ 4.45 · objetivo US$ 6.40 Riesgo: Tendencia bajista de fondo y volatilidad propia del estilo crecimiento. Confianza: media",
+   "radarTexto": "RADAR reporta: Confirmado, el castigo al papel desató atención masiva, mejoras de analistas por piso cercano y entrada de Michael Burry; probable, castigo excesivo del mercado tras el balance.",
    "debatido": true
   }
  ]
