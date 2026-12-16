@@ -33,25 +33,10 @@
   "VIST:en_soporte_3m": "2026-12-16",
   "NVDA:en_soporte_3m": "2026-12-16",
   "UBER:rompe_soporte_3m": "2026-12-16",
-  "NVDA:rsi_sobrevendido": "2026-12-16"
+  "NVDA:rsi_sobrevendido": "2026-12-16",
+  "NVDA:minimo_6m": "2026-12-16"
  },
  "log": [
-  {
-   "ts": "2026-11-12T20:45:18.285Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 19.63,
-   "rsi14": 28.59,
-   "message_id": 170,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta y perforó el soporte mínimo de seis meses en 19,63 dólares, sin fundamentos bajistas propios que invaliden el desplome técnico. Plan: Vender todo hoy mismo y recomprar en un rebote consolidado arriba de 23,15 dólares, o si cae un 25% adicional desde este punto. Riesgo: Mayor daño bajista en el corto plazo por pérdida de la media de 200 ruedas. Confianza: media",
-   "radarTexto": "RADAR reportando. Los titulares no explican el desplome actual de VIST. Como probable, se menciona un contexto general de bajas recientes en energéticas que analistas ven a precio de compra, y un mercado local impulsado por la baja del riesgo país ab",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T13:45:17.505Z",
    "ticker": "MELI",
@@ -7958,6 +7943,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en zona de sobreventa extrema marcando rebote técnico, aunque la noticia pesa con demoras de cobro y dudas sobre la gestión. Plan: entrada US$ 5,30 · stop US$ 4,90 · objetivo US$ 7,00 Riesgo: Alta volatilidad sectorial y posible profundización de la caída por ruido fundamental hacia 2027. Confianza: baja",
    "radarTexto": "Confirmado: los medios reportan que el papel viene golpeado por clientes que demoran más en pagar y llamados abiertos de analistas a vender. Probable: la debilidad se profundiza por dudas sobre la estrategia de Jensen Huang y proyecciones bajistas qu",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-16T16:15:33.352Z",
+   "ticker": "NVDA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "minimo_6m"
+   ],
+   "precio": 5.25,
+   "rsi14": 28.74,
+   "message_id": 750,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por mínimo de 6 meses con RSI en sobreventa, respaldado por ruido sobre Jensen Huang y dudas de minoristas. Plan: Vender todo ahora y recomprar cuando cruce al alza la SMA20. Los 101.5 de SPY van a su destino habitual y el resto queda en liquidez. Riesgo: Volatilidad extrema en tecnología y pérdida de soporte clave que acelere la caída. Confianza: baja",
+   "radarTexto": "RADAR reportando. Según los titulares, es probable que la baja se explique por desafíos crecientes, revelaciones complejas sobre el CEO Jensen Huang y dudas de los inversores minoristas sobre una recuperación larga. No hay causas confirmadas oficialm",
    "debatido": true
   }
  ]
