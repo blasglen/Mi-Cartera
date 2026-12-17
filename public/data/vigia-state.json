@@ -11,12 +11,6 @@
   "CRM:rsi_sobrevendido": "2026-12-09",
   "BABA:stop_ppc_20": "2026-12-11",
   "AAPL:en_soporte_3m": "2026-12-15",
-  "PFE:rompe_soporte_3m": "2026-12-16",
-  "AMD:cruza_arriba_sma200": "2026-12-16",
-  "CRM:rompe_soporte_3m": "2026-12-16",
-  "MU:cruza_arriba_sma200": "2026-12-16",
-  "MU:sube_fuerte": "2026-12-16",
-  "AVGO:cruza_arriba_sma200": "2026-12-16",
   "TSM:sube_fuerte": "2026-12-16",
   "MELI:stop_ppc_20": "2026-12-17",
   "AVGO:en_resistencia_3m": "2026-12-17",
@@ -26,42 +20,11 @@
   "AVGO:sube_fuerte": "2026-12-17",
   "YPFD:stop_ppc_20": "2026-12-17",
   "GOOGL:stop_ppc_20": "2026-12-17",
-  "GOOGL:sube_fuerte": "2026-12-17"
+  "GOOGL:sube_fuerte": "2026-12-17",
+  "PFE:en_soporte_3m": "2026-12-17",
+  "CRM:en_soporte_3m": "2026-12-17"
  },
  "log": [
-  {
-   "ts": "2026-11-13T15:45:15.432Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m",
-    "rsi_sobrevendido"
-   ],
-   "precio": 13.04,
-   "rsi14": 29.8,
-   "message_id": 185,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta tras romper soporte de tres meses con RSI en sobreventa, coincidiendo con castigo al e-commerce y presión en márgenes. Plan: Vender toda la posición en MELI hoy mismo para simplificar y sacar riesgo argentino, destinando esos fondos a la estrategia global. Riesgo: Volatilidad de corto plazo y perder un rebote técnico si el mercado absorbe rápido la noticia. Confianza: alta",
-   "radarTexto": "RADAR AL TOQUE: MELI cae a mínimos por presión en márgenes tras el Q3 y castigo generalizado a e-commerce (confirmado), mientras Michael Burry apuesta fuerte y se debate su valuación justa (probable).",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-13T15:45:15.885Z",
-   "ticker": "AMZN",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_resistencia_3m"
-   ],
-   "precio": 1.94,
-   "rsi14": 58.23,
-   "message_id": 186,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Cotiza a 1,94 pegado a la resistencia de 1,96 y hay cautela por dudas en IA, pero la tendencia alcista sobre sus medias valida retener. Plan: Mantener lo que tiene en AMZN; activar venta si perfora el soporte de 1,77. Riesgo: Volatilidad por tomas de ganancia en zona de resistencia y ruidos sectoriales sobre inteligencia artificial. Confianza: media",
-   "radarTexto": "RADAR: AMZN opera a US$ 1,94 MEP (+0,3% hoy) pegado a su resistencia de 3 meses en 1,96. Confirmado por titulares: debate en el mercado sobre si es compra en noviembre, comparativas con Google, venta de acciones por Cathie Wood y dudas sobre riesgos ",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T15:45:16.383Z",
    "ticker": "VIST",
@@ -7969,6 +7932,30 @@
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca salida técnica y rompió medias, a pesar del rebote de hoy por soporte y noticias de IA. Plan: Vender todo ahora, liberar liquidez para SPY y recomprar si consolida arriba de 5.08 o si cae 25 por ciento. Riesgo: Presión por costos en inteligencia artificial y tendencia bajista estructural de mediano plazo. Confianza: baja",
    "radarTexto": "RADAR alerta GOOGL. Confirmado: rebote fuerte del 5,3% desde mínimos de 52 semanas tras tocar soporte en US$ 4,72. Probable: compras de oportunidad por fuerte caída anual y optimismo por Google Cloud y chips de IA, aunque persiste la presión por cost",
    "debatido": true
+  },
+  {
+   "ts": "2026-12-17T16:00:33.043Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 6.77,
+   "rsi14": 30.94,
+   "message_id": 784
+  },
+  {
+   "ts": "2026-12-17T16:00:33.588Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 9.22,
+   "rsi14": 22.64,
+   "message_id": 785
   }
  ]
 }

@@ -5,7 +5,7 @@
  "resumenDia": "2026-12-17",
  "offset": 108194055,
  "cerrado": false,
- "sugeridoLibre": "MSFT",
+ "sugeridoLibre": "PFE",
  "privado": -5575931272,
  "plan": [
   {
@@ -90,8 +90,15 @@
  "regla": "Aporte base US$ 250 en 2026-11, +1.5% por mes compuesto; 40% a SPY, el resto solo ante una oportunidad excelente.",
  "verde": {
   "spy": true,
-  "libre": false
+  "libre": true
  },
  "ultimoAviso": {},
- "elegido": null
+ "elegido": {
+  "ticker": "PFE",
+  "partes": [
+   "PFE"
+  ],
+  "nombre": "PFE",
+  "desde": "2026-12-17"
+ }
 }
