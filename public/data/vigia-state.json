@@ -24,26 +24,10 @@
   "CRM:en_soporte_3m": "2026-12-17",
   "PFE:rsi_sobrevendido": "2026-12-17",
   "MSFT:cruza_arriba_sma200": "2026-12-17",
-  "MSFT:sube_fuerte": "2026-12-17"
+  "MSFT:sube_fuerte": "2026-12-17",
+  "AAPL:en_soporte_3m": "2026-12-17"
  },
  "log": [
-  {
-   "ts": "2026-11-13T16:15:21.012Z",
-   "ticker": "PANW",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m",
-    "cae_fuerte"
-   ],
-   "precio": 6.7,
-   "rsi14": 37.48,
-   "message_id": 190,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel toca soporte de tres meses con RSI en 37 y el mercado convalida la baja como oportunidad por IA. Plan: entrada US$ 6,70 · stop US$ 6,30 · objetivo US$ 8,20 Riesgo: Volatilidad de corto plazo y ruptura de la media de 200 ruedas. Confianza: alta",
-   "radarTexto": "RADAR reportando. PANW cae fuerte hoy y acumula -23,5% mensual por una fuerte corrección. Confirmado por titulares: KeyBanc mejoró la calificación y ve la baja como oportunidad de compra, impulsado por su herramienta de IA y presupuestos de cibersegu",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T16:30:20.730Z",
    "ticker": "NFLX",
@@ -7965,6 +7949,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebota fuerte +4,2% testeando la media de 200 ruedas y el respaldo de bancos como top pick a 2027 anula ruido bajista. Plan: entrada US$ 15,53 · stop US$ 14,80 · objetivo US$ 17,60 Riesgo: Volatilidad de corto plazo y ruptura falsa del soporte de 200 ruedas si profundiza la corrección. Confianza: media",
    "radarTexto": "RADAR reportando. El rebote de MSFT a US$ 15,53 MEP (+4,2%) no tiene un catalizador confirmado en los titulares, más allá de menciones genéricas sobre flujos de caja razonables. Es probable que influya el respaldo de Morgan Stanley y JPMorgan posicio",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-17T18:30:29.623Z",
+   "ticker": "AAPL",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 17.42,
+   "rsi14": 38.99,
+   "message_id": 790,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel toca soporte de tres meses con RSI en zona baja y tendencia alcista de fondo, absorbiendo los recortes de ventas del Vision Pro. Plan: entrada US$ 17,42 · stop US$ 16,00 · objetivo US$ 19,22 Riesgo: Volatilidad de corto plazo por ruido regulatorio y menor demanda en hardware. Confianza: media",
+   "radarTexto": "RADAR al habla. Los titulares confirman recortes en ventas del Vision Pro y mínimos de cotización; es probable que pesen también dudas sobre riesgos futuros para 2027 y demoras en relojes. Los datos de mercado muestran corrección tocando soporte de t",
    "debatido": true
   }
  ]
