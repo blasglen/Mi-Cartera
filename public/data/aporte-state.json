@@ -2,7 +2,7 @@
  "mes": "2026-12",
  "spy": null,
  "libre": null,
- "resumenDia": "2026-12-16",
+ "resumenDia": "2026-12-17",
  "offset": 108194055,
  "cerrado": false,
  "sugeridoLibre": "MSFT",
@@ -90,15 +90,8 @@
  "regla": "Aporte base US$ 250 en 2026-11, +1.5% por mes compuesto; 40% a SPY, el resto solo ante una oportunidad excelente.",
  "verde": {
   "spy": true,
-  "libre": true
+  "libre": false
  },
  "ultimoAviso": {},
- "elegido": {
-  "ticker": "MSFT",
-  "partes": [
-   "MSFT"
-  ],
-  "nombre": "MSFT",
-  "desde": "2026-12-16"
- }
+ "elegido": null
 }

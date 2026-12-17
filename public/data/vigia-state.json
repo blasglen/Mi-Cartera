@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-17",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -23,22 +23,10 @@
   "TSM:sube_fuerte": "2026-12-16",
   "MELI:stop_ppc_20": "2026-12-17",
   "AVGO:en_resistencia_3m": "2026-12-17",
-  "TSLA:cruza_arriba_sma200": "2026-12-17"
+  "TSLA:cruza_arriba_sma200": "2026-12-17",
+  "ADBE:en_soporte_3m": "2026-12-17"
  },
  "log": [
-  {
-   "ts": "2026-11-13T14:00:25.080Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 3.67,
-   "rsi14": 28.25,
-   "message_id": 179,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-13T14:30:28.539Z",
    "ticker": "YPFD",
@@ -7960,6 +7948,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca compra por cruce al alza de la SMA200 en 26,33, respaldado por la aprobación de conducción autónoma en la UE. Plan: entrada US$ 26,36 · stop US$ 23,79 · objetivo US$ 29,98 Riesgo: Volatilidad sectorial tecnológica y resistencia previa en 29,98. Confianza: media",
    "radarTexto": "RADAR ALERTA. TSLA cotiza a US$ 26,36 MEP (+2,5% hoy), cruzando al alza la SMA200 con RSI en 48,53. Confirmado por titulares: sube por el impulso del rally tecnológico y la aprobación en la UE del software de conducción autónoma. Probable: especulaci",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-17T14:45:20.658Z",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.79,
+   "rsi14": 34.83,
+   "message_id": 776,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebota en soporte de tres meses con RSI en zona de sobreventa, mientras el mercado debate si la caída post ganancias fue exagerada. Plan: entrada US$ 4.79 · stop US$ 4.50 · objetivo US$ 5.70 Riesgo: Tendencia general bajista por debajo de todas las medias móviles con posibilidad de nuevos mínimos. Confianza: baja",
+   "radarTexto": "RADAR AL HABLA. Confirmado: Adobe viene de presentar ganancias del Q4 y el mercado sigue discutiendo si la castigaron de más o si hay más bajas. Probable: Analistas señalan que está cerca de mínimos anuales con baja perspectiva de más caídas, mientra",
    "debatido": true
   }
  ]
