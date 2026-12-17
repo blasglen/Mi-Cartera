@@ -23,25 +23,11 @@
   "GOOGL:sube_fuerte": "2026-12-17",
   "PFE:en_soporte_3m": "2026-12-17",
   "CRM:en_soporte_3m": "2026-12-17",
-  "PFE:rsi_sobrevendido": "2026-12-17"
+  "PFE:rsi_sobrevendido": "2026-12-17",
+  "MSFT:cruza_arriba_sma200": "2026-12-17",
+  "MSFT:sube_fuerte": "2026-12-17"
  },
  "log": [
-  {
-   "ts": "2026-11-13T16:00:29.264Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 19.55,
-   "rsi14": 28.32,
-   "message_id": 189,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 19.55 en medio de toma de ganancias sectorial, pero los fundamentals del shale oil resisten. Plan: Mantener la posición actual en VIST sin agregar capital; vender toda la posición si perfora los 19 dólares para simplificar cartera. Riesgo: Alta volatilidad y profundización de la corrección bajista si el petróleo sigue cediendo. Confianza: media",
-   "radarTexto": "RADAR reportando. Lo confirmado según titulares: caídas sectoriales recientes y atención del mercado en energéticas tras bajas de octubre. Lo probable: toma de ganancias alineada con el rebote del Brent y la reconfiguración de carteras en noviembre.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T16:15:21.012Z",
    "ticker": "PANW",
@@ -7963,6 +7949,23 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía marca compra por RSI sobrevendido en 29.92 y precio en soporte, pese a los malos pronósticos de patentes para 2027. Plan: entrada US$ 6.74 · stop US$ 6.05 · objetivo US$ 7.56 Riesgo: Caída adicional si se confirma el recorte del dividendo y la debilidad estructural del sector. Confianza: baja",
    "radarTexto": "RADAR reporta: PFE cotiza a US$ 6,74 MEP (+0,2% hoy, -9% semanal) con tendencia bajista y RSI sobrevendido (29,92). Confirmado: cae por pronósticos flojos para 2027 y el fuerte impacto del vencimiento de patentes (cliff). Probable: dudas sobre la seg",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-17T16:45:29.128Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 15.53,
+   "rsi14": 37.82,
+   "message_id": 789,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebota fuerte +4,2% testeando la media de 200 ruedas y el respaldo de bancos como top pick a 2027 anula ruido bajista. Plan: entrada US$ 15,53 · stop US$ 14,80 · objetivo US$ 17,60 Riesgo: Volatilidad de corto plazo y ruptura falsa del soporte de 200 ruedas si profundiza la corrección. Confianza: media",
+   "radarTexto": "RADAR reportando. El rebote de MSFT a US$ 15,53 MEP (+4,2%) no tiene un catalizador confirmado en los titulares, más allá de menciones genéricas sobre flujos de caja razonables. Es probable que influya el respaldo de Morgan Stanley y JPMorgan posicio",
    "debatido": true
   }
  ]
