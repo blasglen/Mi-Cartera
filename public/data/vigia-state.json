@@ -22,26 +22,10 @@
   "GOOGL:stop_ppc_20": "2026-12-17",
   "GOOGL:sube_fuerte": "2026-12-17",
   "PFE:en_soporte_3m": "2026-12-17",
-  "CRM:en_soporte_3m": "2026-12-17"
+  "CRM:en_soporte_3m": "2026-12-17",
+  "PFE:rsi_sobrevendido": "2026-12-17"
  },
  "log": [
-  {
-   "ts": "2026-11-13T15:45:16.383Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m",
-    "minimo_6m"
-   ],
-   "precio": 19.48,
-   "rsi14": 28.12,
-   "message_id": 187,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por rotura de soporte e hizo mínimo de seis meses, y Radar confirma castigo local a energéticas que anula la tesis. Plan: Vender toda la posición de VIST hoy a mercado y reasignar esos fondos a crecimiento global según tu perfil. Riesgo: Materializar una pérdida temporal si el sector petrolero local rebota rápido desde estos mínimos técnicos. Confianza: alta",
-   "radarTexto": "RADAR reporta: Los titulares no explican el movimiento bajista actual de VIST. Como probable, el castigo general a energéticas locales tras caídas de octubre y el foco en bonos/riesgo país desvían la atención de la acción.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T16:00:29.264Z",
    "ticker": "VIST",
@@ -7943,7 +7927,11 @@
    ],
    "precio": 6.77,
    "rsi14": 30.94,
-   "message_id": 784
+   "message_id": 784,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da compra por soporte técnico en 6.74, pero Radar confirma pronósticos flojos para 2027 y riesgo de dividendo. Plan: entrada US$ 0 · stop US$ 0 · objetivo US$ 0 Riesgo: Destrucción de valor a largo plazo por vencimiento de patentes y deterioro fundamental. Confianza: baja",
+   "radarTexto": "RADAR reportando. El derrumbe de Pfizer se explica por pronósticos flojos para 2027 y la fuerte caída por vencimiento de patentes. Confirmado: Citi mantiene su recomendación de mantener y la empresa proyecta un 2027 a la baja. Probable: dudas sobre l",
+   "debatido": true
   },
   {
    "ts": "2026-12-17T16:00:33.588Z",
@@ -7955,7 +7943,27 @@
    ],
    "precio": 9.22,
    "rsi14": 22.64,
-   "message_id": 785
+   "message_id": 785,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en 28 tocando soporte de 3 meses tras castigo exagerado por miedos infundados sobre IA al SaaS. Plan: entrada US$ 9.23 · stop US$ 8.50 · objetivo US$ 12.20 Riesgo: Que el mercado mantenga el castigo a los modelos SaaS tradicionales por la transición a inteligencia artificial. Confianza: media",
+   "radarTexto": "RADAR: La baja se explica por rebajas de calificación y temor a que la IA afecte su modelo de negocio SaaS, según titulares (Confirmado). Es probable que también pesen dudas sobre si la IA competirá con su negocio tradicional y si rezagará a sus riva",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-17T16:15:29.159Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "rsi_sobrevendido"
+   ],
+   "precio": 6.74,
+   "rsi14": 29.92,
+   "message_id": 788,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía marca compra por RSI sobrevendido en 29.92 y precio en soporte, pese a los malos pronósticos de patentes para 2027. Plan: entrada US$ 6.74 · stop US$ 6.05 · objetivo US$ 7.56 Riesgo: Caída adicional si se confirma el recorte del dividendo y la debilidad estructural del sector. Confianza: baja",
+   "radarTexto": "RADAR reporta: PFE cotiza a US$ 6,74 MEP (+0,2% hoy, -9% semanal) con tendencia bajista y RSI sobrevendido (29,92). Confirmado: cae por pronósticos flojos para 2027 y el fuerte impacto del vencimiento de patentes (cliff). Probable: dudas sobre la seg",
+   "debatido": true
   }
  ]
 }
