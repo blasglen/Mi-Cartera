@@ -5,7 +5,7 @@
  "resumenDia": "2026-12-17",
  "offset": 108194055,
  "cerrado": false,
- "sugeridoLibre": "PFE",
+ "sugeridoLibre": "PFE+AAPL",
  "privado": -5575931272,
  "plan": [
   {
@@ -94,11 +94,13 @@
  },
  "ultimoAviso": {},
  "elegido": {
-  "ticker": "PFE",
+  "ticker": "PFE+AAPL",
   "partes": [
-   "PFE"
+   "PFE",
+   "AAPL"
   ],
-  "nombre": "PFE",
-  "desde": "2026-12-17"
+  "nombre": "PFE + AAPL (US$ 76,13 c/u)",
+  "desde": "2026-12-17",
+  "sumado": "2026-12-17"
  }
 }
