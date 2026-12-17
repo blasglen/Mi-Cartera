@@ -12,9 +12,7 @@
   "GOOGL:stop_ppc_20": "2026-12-10",
   "BABA:stop_ppc_20": "2026-12-11",
   "MSFT:en_soporte_3m": "2026-12-15",
-  "MSFT:rsi_sobrevendido": "2026-12-15",
   "AAPL:en_soporte_3m": "2026-12-15",
-  "UBER:en_soporte_3m": "2026-12-16",
   "PFE:rompe_soporte_3m": "2026-12-16",
   "AMD:cruza_arriba_sma200": "2026-12-16",
   "CRM:rompe_soporte_3m": "2026-12-16",
@@ -23,36 +21,11 @@
   "AVGO:cruza_arriba_sma200": "2026-12-16",
   "YPFD:stop_ppc_30": "2026-12-16",
   "PFE:rsi_sobrevendido": "2026-12-16",
-  "TSM:stop_ppc_20": "2026-12-16",
-  "TSM:sube_fuerte": "2026-12-16"
+  "TSM:sube_fuerte": "2026-12-16",
+  "MELI:stop_ppc_20": "2026-12-17",
+  "AVGO:en_resistencia_3m": "2026-12-17"
  },
  "log": [
-  {
-   "ts": "2026-11-13T13:45:23.023Z",
-   "ticker": "AAPL",
-   "enCartera": false,
-   "veredicto": "ESPERAR",
-   "eventos": [
-    "rompe_resistencia_3m"
-   ],
-   "precio": 18.97,
-   "rsi14": 62.67,
-   "message_id": 176,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-13T14:00:24.337Z",
-   "ticker": "LLY",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_resistencia_3m"
-   ],
-   "precio": 27.16,
-   "rsi14": 69.69,
-   "message_id": 177,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-13T14:00:24.790Z",
    "ticker": "GGAL",
@@ -7952,6 +7925,38 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta por tendencia bajista y cotizar bajo las medias, a pesar del optimismo institucional que reporta RADAR. Plan: Vender todo por señal técnica y recortar exposición según tu regla de simplificación; recompraría si supera la SMA20 de 40.74 USD. Riesgo: Volatilidad alta en tecnología y ruptura del soporte de 36.8 USD. Confianza: baja",
    "radarTexto": "RADAR informando. Confirmado: suba por compra del Fondo de Estabilización, suba de precio objetivo de Goldman Sachs a US$ 700, fuerte demanda de silicio y plan de expansión en Texas por US$ 22.600 millones. Probable: rebote técnico tras reciente vent",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-17T13:45:20.269Z",
+   "ticker": "MELI",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 12.53,
+   "rsi14": 41.65,
+   "message_id": 772,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca salida técnica por debajo de medias móviles sin fundamentos bajistas en las noticias. Plan: Vender toda la posición en MELI por señal y buscar recompra si perfora los once dólares sesenta y uno. Riesgo: Volatilidad de corto plazo y posible costo de oportunidad si el mercado rebota antes de tiempo. Confianza: baja",
+   "radarTexto": "Titulares sin relación con el movimiento diario. Probable: ruido de mercado con análisis de largo plazo y cobertura de IA. Confirmado: no hay datos en los titulares que expliquen la suba de hoy.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-17T13:45:20.682Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 9.92,
+   "rsi14": 60.46,
+   "message_id": 773,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sube 19 por ciento semanal por proyecciones de IA y rinde firme arriba de sus medias a pesar del ruido sobre SpaceX. Plan: Mantener lo que ya tiene en Broadcom sin sumar más por ahora. Riesgo: Volatilidad alta si el mercado corrige y testea nuevamente los soportes inferiores. Confianza: media",
+   "radarTexto": "RADAR reporta: El subidón semanal del 19 por ciento se explica por proyecciones fuertes de IA para 2027 y análisis que la ubican entre las favoritas de los expertos. Como probable se menciona el desarrollo de un chip de IA con SpaceX, aunque Musk sal",
    "debatido": true
   }
  ]
