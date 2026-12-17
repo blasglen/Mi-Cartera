@@ -17,7 +17,6 @@
   "MU:cruza_arriba_sma200": "2026-12-16",
   "MU:sube_fuerte": "2026-12-16",
   "AVGO:cruza_arriba_sma200": "2026-12-16",
-  "PFE:rsi_sobrevendido": "2026-12-16",
   "TSM:sube_fuerte": "2026-12-16",
   "MELI:stop_ppc_20": "2026-12-17",
   "AVGO:en_resistencia_3m": "2026-12-17",
@@ -25,25 +24,11 @@
   "ADBE:en_soporte_3m": "2026-12-17",
   "AVGO:rompe_resistencia_3m": "2026-12-17",
   "AVGO:sube_fuerte": "2026-12-17",
-  "YPFD:stop_ppc_20": "2026-12-17"
+  "YPFD:stop_ppc_20": "2026-12-17",
+  "GOOGL:stop_ppc_20": "2026-12-17",
+  "GOOGL:sube_fuerte": "2026-12-17"
  },
  "log": [
-  {
-   "ts": "2026-11-13T14:45:20.167Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rsi_sobrevendido"
-   ],
-   "precio": 19.81,
-   "rsi14": 29.74,
-   "message_id": 183,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: RSI en sobreventa extrema y soporte clave en 19.69 frente a una baja sin fundamentos operativos sólidos. Plan: Mantener la posición actual en VIST y esperar estabilización sin promediar a la baja todavía. Riesgo: Volatilidad sectorial y perforación de soportes mínimos. Confianza: media",
-   "radarTexto": "Titulares: No explican nada concreto sobre la baja diaria de Vista. Probable: Ajusta por el castigo general a energéticas de octubre y lectura de oportunidad (El Cronista). Confirmado: Nada en las noticias recientes justifica el -0,6% de hoy.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T15:45:15.432Z",
    "ticker": "MELI",
@@ -7966,6 +7951,23 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: La tendencia de fondo es bajista bajo la SMA50 y el rebote por Vaca Muerta te da salida limpia para bajar Argentina. Plan: Vender toda la posición a US$ 3,70 para simplificar la cartera; recomprar únicamente arriba de US$ 4,70 superando la SMA200. Riesgo: Que la compresión del riesgo país estire el rebote técnico hacia la resistencia de la SMA50 en US$ 4,38. Confianza: baja",
    "radarTexto": "RADAR REPORTE YPFD Movimiento: US$ 3,70 (+2,4% hoy, +8,3% semana, -7,7% mes). Confirmado por titulares: el papel resiste y sube impulsado por el optimismo general de Wall Street en Argentina, la baja del riesgo país y el atractivo de Vaca Muerta. Pro",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-17T15:30:35.440Z",
+   "ticker": "GOOGL",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20",
+    "sube_fuerte"
+   ],
+   "precio": 5.04,
+   "rsi14": 45.27,
+   "message_id": 782,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca salida técnica y rompió medias, a pesar del rebote de hoy por soporte y noticias de IA. Plan: Vender todo ahora, liberar liquidez para SPY y recomprar si consolida arriba de 5.08 o si cae 25 por ciento. Riesgo: Presión por costos en inteligencia artificial y tendencia bajista estructural de mediano plazo. Confianza: baja",
+   "radarTexto": "RADAR alerta GOOGL. Confirmado: rebote fuerte del 5,3% desde mínimos de 52 semanas tras tocar soporte en US$ 4,72. Probable: compras de oportunidad por fuerte caída anual y optimismo por Google Cloud y chips de IA, aunque persiste la presión por cost",
    "debatido": true
   }
  ]
