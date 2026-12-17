@@ -9,7 +9,6 @@
   "BMA:en_soporte_3m": "2026-11-11",
   "NVDA:stop_ppc_30": "2026-12-03",
   "CRM:rsi_sobrevendido": "2026-12-09",
-  "GOOGL:stop_ppc_20": "2026-12-10",
   "BABA:stop_ppc_20": "2026-12-11",
   "AAPL:en_soporte_3m": "2026-12-15",
   "PFE:rompe_soporte_3m": "2026-12-16",
@@ -18,7 +17,6 @@
   "MU:cruza_arriba_sma200": "2026-12-16",
   "MU:sube_fuerte": "2026-12-16",
   "AVGO:cruza_arriba_sma200": "2026-12-16",
-  "YPFD:stop_ppc_30": "2026-12-16",
   "PFE:rsi_sobrevendido": "2026-12-16",
   "TSM:sube_fuerte": "2026-12-16",
   "MELI:stop_ppc_20": "2026-12-17",
@@ -26,25 +24,10 @@
   "TSLA:cruza_arriba_sma200": "2026-12-17",
   "ADBE:en_soporte_3m": "2026-12-17",
   "AVGO:rompe_resistencia_3m": "2026-12-17",
-  "AVGO:sube_fuerte": "2026-12-17"
+  "AVGO:sube_fuerte": "2026-12-17",
+  "YPFD:stop_ppc_20": "2026-12-17"
  },
  "log": [
-  {
-   "ts": "2026-11-13T14:45:19.882Z",
-   "ticker": "NVDA",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "cae_fuerte"
-   ],
-   "precio": 7.2,
-   "rsi14": 22.69,
-   "message_id": 182,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: RSI en sobreventa extrema y tendencia bajista confirmada por la salida de Jensen Huang. Plan: Mantener la posición actual de NVDA sin promediar a la baja por ahora. Riesgo: Cambio estructural en la gestión y pérdida de liderazgo tecnológico. Confianza: media",
-   "radarTexto": "RADAR reportando. Confirmado por titulares: la baja de Nvidia responde a la renuncia de Jensen Huang como CEO, generando incertidumbre sobre el futuro de la empresa sin su liderazgo. Probable: la salida de millonarios como KoGuan y la evaluación de n",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T14:45:20.167Z",
    "ticker": "VIST",
@@ -7967,6 +7950,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió la resistencia de tres meses apoyado por excelentes guías de IA y rumores de alianza con SpaceX. Plan: Mantener la posición actual sin sumar, con stop loss dinámico si quiebra la media de 20 ruedas. Riesgo: Alta volatilidad tecnológica y posible corrección tras subas superiores al veinte por ciento semanal. Confianza: media",
    "radarTexto": "RADAR reportando. El movimiento alcista se explica por la presentación de resultados con sólidas guías para 2027 impulsadas por IA (confirmado) y por los reportes sobre una posible alianza con SpaceX de Musk, aunque esto último tuvo cruces de version",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-17T15:15:26.458Z",
+   "ticker": "YPFD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 3.7,
+   "rsi14": 45.24,
+   "message_id": 781,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: La tendencia de fondo es bajista bajo la SMA50 y el rebote por Vaca Muerta te da salida limpia para bajar Argentina. Plan: Vender toda la posición a US$ 3,70 para simplificar la cartera; recomprar únicamente arriba de US$ 4,70 superando la SMA200. Riesgo: Que la compresión del riesgo país estire el rebote técnico hacia la resistencia de la SMA50 en US$ 4,38. Confianza: baja",
+   "radarTexto": "RADAR REPORTE YPFD Movimiento: US$ 3,70 (+2,4% hoy, +8,3% semana, -7,7% mes). Confirmado por titulares: el papel resiste y sube impulsado por el optimismo general de Wall Street en Argentina, la baja del riesgo país y el atractivo de Vaca Muerta. Pro",
    "debatido": true
   }
  ]
