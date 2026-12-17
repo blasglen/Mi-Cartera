@@ -11,7 +11,6 @@
   "CRM:rsi_sobrevendido": "2026-12-09",
   "GOOGL:stop_ppc_20": "2026-12-10",
   "BABA:stop_ppc_20": "2026-12-11",
-  "MSFT:en_soporte_3m": "2026-12-15",
   "AAPL:en_soporte_3m": "2026-12-15",
   "PFE:rompe_soporte_3m": "2026-12-16",
   "AMD:cruza_arriba_sma200": "2026-12-16",
@@ -23,22 +22,10 @@
   "PFE:rsi_sobrevendido": "2026-12-16",
   "TSM:sube_fuerte": "2026-12-16",
   "MELI:stop_ppc_20": "2026-12-17",
-  "AVGO:en_resistencia_3m": "2026-12-17"
+  "AVGO:en_resistencia_3m": "2026-12-17",
+  "TSLA:cruza_arriba_sma200": "2026-12-17"
  },
  "log": [
-  {
-   "ts": "2026-11-13T14:00:24.790Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 3.1,
-   "rsi14": 27.08,
-   "message_id": 178,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-13T14:00:25.080Z",
    "ticker": "BBAR",
@@ -7957,6 +7944,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Sube 19 por ciento semanal por proyecciones de IA y rinde firme arriba de sus medias a pesar del ruido sobre SpaceX. Plan: Mantener lo que ya tiene en Broadcom sin sumar más por ahora. Riesgo: Volatilidad alta si el mercado corrige y testea nuevamente los soportes inferiores. Confianza: media",
    "radarTexto": "RADAR reporta: El subidón semanal del 19 por ciento se explica por proyecciones fuertes de IA para 2027 y análisis que la ubican entre las favoritas de los expertos. Como probable se menciona el desarrollo de un chip de IA con SpaceX, aunque Musk sal",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-17T14:30:30.353Z",
+   "ticker": "TSLA",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 26.36,
+   "rsi14": 48.53,
+   "message_id": 774,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca compra por cruce al alza de la SMA200 en 26,33, respaldado por la aprobación de conducción autónoma en la UE. Plan: entrada US$ 26,36 · stop US$ 23,79 · objetivo US$ 29,98 Riesgo: Volatilidad sectorial tecnológica y resistencia previa en 29,98. Confianza: media",
+   "radarTexto": "RADAR ALERTA. TSLA cotiza a US$ 26,36 MEP (+2,5% hoy), cruzando al alza la SMA200 con RSI en 48,53. Confirmado por titulares: sube por el impulso del rally tecnológico y la aprobación en la UE del software de conducción autónoma. Probable: especulaci",
    "debatido": true
   }
  ]
