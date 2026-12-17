@@ -24,25 +24,11 @@
   "MELI:stop_ppc_20": "2026-12-17",
   "AVGO:en_resistencia_3m": "2026-12-17",
   "TSLA:cruza_arriba_sma200": "2026-12-17",
-  "ADBE:en_soporte_3m": "2026-12-17"
+  "ADBE:en_soporte_3m": "2026-12-17",
+  "AVGO:rompe_resistencia_3m": "2026-12-17",
+  "AVGO:sube_fuerte": "2026-12-17"
  },
  "log": [
-  {
-   "ts": "2026-11-13T14:30:28.539Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 4,
-   "rsi14": 26.59,
-   "message_id": 180,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 3,93 dólares en plena caída de acciones locales y petróleo, respetando la señal técnica. Plan: Mantener lo que ya tiene de YPFD; vender si rompe y pierde el soporte de 3,93 dólares. Riesgo: Alta volatilidad local y profundización de la tendencia bajista del crudo. Confianza: media",
-   "radarTexto": "RADAR Informa. Confirmado por titulares: caída de acciones argentinas en Wall Street y bolsa porteña por baja del petróleo y cautela local. Probable: impacto de la inflación de EE.UU. en los mercados.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T14:45:19.882Z",
    "ticker": "NVDA",
@@ -7964,6 +7950,23 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebota en soporte de tres meses con RSI en zona de sobreventa, mientras el mercado debate si la caída post ganancias fue exagerada. Plan: entrada US$ 4.79 · stop US$ 4.50 · objetivo US$ 5.70 Riesgo: Tendencia general bajista por debajo de todas las medias móviles con posibilidad de nuevos mínimos. Confianza: baja",
    "radarTexto": "RADAR AL HABLA. Confirmado: Adobe viene de presentar ganancias del Q4 y el mercado sigue discutiendo si la castigaron de más o si hay más bajas. Probable: Analistas señalan que está cerca de mínimos anuales con baja perspectiva de más caídas, mientra",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-17T15:00:33.535Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rompe_resistencia_3m",
+    "sube_fuerte"
+   ],
+   "precio": 10.32,
+   "rsi14": 63.69,
+   "message_id": 780,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió la resistencia de tres meses apoyado por excelentes guías de IA y rumores de alianza con SpaceX. Plan: Mantener la posición actual sin sumar, con stop loss dinámico si quiebra la media de 20 ruedas. Riesgo: Alta volatilidad tecnológica y posible corrección tras subas superiores al veinte por ciento semanal. Confianza: media",
+   "radarTexto": "RADAR reportando. El movimiento alcista se explica por la presentación de resultados con sólidas guías para 2027 impulsadas por IA (confirmado) y por los reportes sobre una posible alianza con SpaceX de Musk, aunque esto último tuvo cruces de version",
    "debatido": true
   }
  ]
