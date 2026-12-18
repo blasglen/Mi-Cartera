@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-17",
- "apertura": true,
+ "fecha": "2026-12-18",
+ "apertura": false,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -12,19 +12,12 @@
   "BABA:stop_ppc_20": "2026-12-11",
   "TSM:sube_fuerte": "2026-12-16",
   "MELI:stop_ppc_20": "2026-12-17",
-  "AVGO:en_resistencia_3m": "2026-12-17",
-  "TSLA:cruza_arriba_sma200": "2026-12-17",
   "ADBE:en_soporte_3m": "2026-12-17",
   "AVGO:rompe_resistencia_3m": "2026-12-17",
-  "AVGO:sube_fuerte": "2026-12-17",
   "YPFD:stop_ppc_20": "2026-12-17",
   "GOOGL:stop_ppc_20": "2026-12-17",
-  "GOOGL:sube_fuerte": "2026-12-17",
   "PFE:en_soporte_3m": "2026-12-17",
   "CRM:en_soporte_3m": "2026-12-17",
-  "PFE:rsi_sobrevendido": "2026-12-17",
-  "MSFT:cruza_arriba_sma200": "2026-12-17",
-  "MSFT:sube_fuerte": "2026-12-17",
   "AAPL:en_soporte_3m": "2026-12-17",
   "UBER:en_soporte_3m": "2026-12-17"
  },
