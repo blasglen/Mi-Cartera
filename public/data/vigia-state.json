@@ -24,25 +24,10 @@
   "AAPL:en_soporte_3m": "2026-12-18",
   "PANW:rsi_sobrecomprado": "2026-12-18",
   "PANW:sube_fuerte": "2026-12-18",
-  "MU:cruza_abajo_sma200": "2026-12-18"
+  "MU:cruza_abajo_sma200": "2026-12-18",
+  "PFE:rsi_sobrevendido": "2026-12-18"
  },
  "log": [
-  {
-   "ts": "2026-11-16T13:30:36.915Z",
-   "ticker": "BABA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 10.96,
-   "rsi14": 37.18,
-   "message_id": 203,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió el soporte de tres meses a once con catorce y opera abajo de todas las medias sin noticias frescas que justifiquen la baja. Plan: Vender toda la posición en BABA ahora mismo para simplificar cartera y liberar capital de riesgo. Riesgo: Continuación de la tendencia bajista sectorial con pérdida total del soporte previo. Confianza: baja",
-   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T13:45:18.519Z",
    "ticker": "YPFD",
@@ -7963,6 +7948,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por cruce bajo la media de 200 y el mercado castigó la guía de Micron pese a buenos resultados. Plan: Vender toda la posición en MU para simplificar cartera y no mantener activos bajo presión técnica; recompraría si consolida sobre la media de 200 en 164.73 dólares. Riesgo: Volatilidad alta en tecnología y pérdida de impulso alcista en semiconductores. Confianza: media",
    "radarTexto": "RADAR reportando. Confirmado: MU cayó fuerte tras los resultados a pesar de superar las expectativas y anunciar un millonario plan de recompra de acciones. Probable: El mercado castigó la perspectiva futura por considerarla tibia frente al rally alci",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-18T15:15:28.031Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "rsi_sobrevendido"
+   ],
+   "precio": 6.74,
+   "rsi14": 29.93,
+   "message_id": 807,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema y cerca del soporte clave de 6.73, chocando con el riesgo fundamental del vencimiento de patentes en 2027. Plan: entrada US$ 6.74 · stop US$ 6.05 · objetivo US$ 7.56 Riesgo: Alto por deterioro estructural de patentes y tendencia bajista de mediano plazo. Confianza: baja",
+   "radarTexto": "RADAR: Pfizer cae por pronósticos flojos para 2027 debido al vencimiento de patentes. Confirmado: la empresa expuso un problema de patentes por 5 mil millones y proyectó un 2027 a la baja. Probable: la acción sigue cayendo y genera dudas en el mercad",
    "debatido": true
   }
  ]
