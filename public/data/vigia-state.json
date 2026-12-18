@@ -18,26 +18,10 @@
   "AAPL:en_soporte_3m": "2026-12-17",
   "UBER:en_soporte_3m": "2026-12-17",
   "AVGO:en_resistencia_3m": "2026-12-18",
-  "PANW:rompe_resistencia_3m": "2026-12-18"
+  "PANW:rompe_resistencia_3m": "2026-12-18",
+  "MELI:stop_ppc_20": "2026-12-18"
  },
  "log": [
-  {
-   "ts": "2026-11-13T17:15:17.515Z",
-   "ticker": "AVGO",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "cruza_abajo_sma200",
-    "cae_fuerte"
-   ],
-   "precio": 9.37,
-   "rsi14": 52.62,
-   "message_id": 194,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta y cruce bajista de la media de 200, mientras Broadcom cae por miedo al financiamiento de IA y toma de ganancias. Plan: Vender todo ahora mismo y recomprar en el soporte de 7.90 dólares si el mercado se estabiliza. Riesgo: Volatilidad alta en IA y pérdida temporal de capital si el rebote frena abruptamente. Confianza: alta",
-   "radarTexto": "RADAR informa: Confirmado: AVGO cae hoy arrastrada por temores sobre riesgos en el financiamiento de IA y toma de ganancias tras una fuerte racha alcista previa. Probable: El mercado reacciona a los titulares que cuestionan su exposición al sector y ",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T17:15:17.740Z",
    "ticker": "BABA",
@@ -7958,6 +7942,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió resistencia trimestral por fundamentals sólidos en ciberseguridad, pero el RSI en 67 y la falta de historial exigen prudencia. Plan: No tiene posición previa, se asigna parte de los US$ 152,25 restantes del aporte mensual recién al superar consolidación. Riesgo: Corrección de corto plazo tras una suba mensual de casi 50% y sobrecompra técnica. Confianza: media",
    "radarTexto": "RADAR: PANW vuela a US$ 9,97 MEP (+3,5% hoy, +49,7% mensual) rompiendo su resistencia trimestral. Confirmado: subas de precio objetivo por Wells Fargo y Stifel, y optimismo general de Wedbush y Barron's sobre ciberseguridad e inteligencia artificial.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-18T14:00:31.862Z",
+   "ticker": "MELI",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20"
+   ],
+   "precio": 12.54,
+   "rsi14": 41.87,
+   "message_id": 796,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta y MELI rompió todas las medias con tendencia bajista, mientras el mercado cae por ruido externo. Plan: Vender toda la posición en MELI por regla de simplificación y tendencia, reasignando el capital a SPY y crecimiento global. Riesgo: Volatilidad de corto plazo y perder un rebote técnico prematuro si el mercado se da vuelta rápido. Confianza: media",
+   "radarTexto": "Los titulares no explican el movimiento diario de hoy. Es probable que la baja responda a una venta generalizada del mercado (\"market sell-off\" y distracción por IA), mientras que los analistas sugieren aprovechar la caída del 35% como oportunidad de",
    "debatido": true
   }
  ]
