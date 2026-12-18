@@ -25,25 +25,11 @@
   "PANW:rsi_sobrecomprado": "2026-12-18",
   "PANW:sube_fuerte": "2026-12-18",
   "MU:cruza_abajo_sma200": "2026-12-18",
-  "PFE:rsi_sobrevendido": "2026-12-18"
+  "PFE:rsi_sobrevendido": "2026-12-18",
+  "AMZN:en_resistencia_3m": "2026-12-18",
+  "AMZN:sube_fuerte": "2026-12-18"
  },
  "log": [
-  {
-   "ts": "2026-11-16T13:45:18.519Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.97,
-   "rsi14": 26.79,
-   "message_id": 204,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 3,93 dólares con RSI en sobreventa extrema, aguantando pese al castigo local y caída del petróleo. Plan: Mantener la posición actual; vender si perfora 3,93 para simplificar y limpiar riesgo argentino. Riesgo: Volatilidad local y caída externa del crudo que fuercen la ruptura del soporte. Confianza: baja",
-   "radarTexto": "Confirmado: caída del petróleo Brent y volatilidad financiera internacional con suba del VIX. Probable: castigo a empresas argentinas y pérdida de valor de mercado pese a precios internacionales previos.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T13:45:19.112Z",
    "ticker": "MU",
@@ -7964,6 +7950,23 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema y cerca del soporte clave de 6.73, chocando con el riesgo fundamental del vencimiento de patentes en 2027. Plan: entrada US$ 6.74 · stop US$ 6.05 · objetivo US$ 7.56 Riesgo: Alto por deterioro estructural de patentes y tendencia bajista de mediano plazo. Confianza: baja",
    "radarTexto": "RADAR: Pfizer cae por pronósticos flojos para 2027 debido al vencimiento de patentes. Confirmado: la empresa expuso un problema de patentes por 5 mil millones y proyectó un 2027 a la baja. Probable: la acción sigue cayendo y genera dudas en el mercad",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-18T15:30:43.639Z",
+   "ticker": "AMZN",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m",
+    "sube_fuerte"
+   ],
+   "precio": 1.94,
+   "rsi14": 57.07,
+   "message_id": 808,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Operando en resistencia de tres meses con suba fuerte impulsada por opiniones de analistas sobre IA y AWS sin hechos concretos duros. Plan: Mantener la posición actual en Amazon sin sumar capital por estar en zona de resistencia técnica. Riesgo: Corrección de corto plazo si el mercado descarta el optimismo analítico y retrocede hacia la zona de medias móviles. Confianza: media",
+   "radarTexto": "RADAR: AMZN salta 5,7% a US$ 1,94 MEP operando en resistencia de 3 meses. Probable: Jim Cramer la recomienda por IA y chips, sumado al optimismo sobre el futuro de AWS. Confirmado por titulares: no hay hechos concretos recientes que expliquen la suba",
    "debatido": true
   }
  ]
