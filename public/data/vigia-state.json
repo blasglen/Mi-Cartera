@@ -27,26 +27,10 @@
   "MU:cruza_abajo_sma200": "2026-12-18",
   "PFE:rsi_sobrevendido": "2026-12-18",
   "AMZN:en_resistencia_3m": "2026-12-18",
-  "AMZN:sube_fuerte": "2026-12-18"
+  "AMZN:sube_fuerte": "2026-12-18",
+  "SPY:cruza_arriba_sma200": "2026-12-18"
  },
  "log": [
-  {
-   "ts": "2026-11-16T13:45:19.112Z",
-   "ticker": "MU",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "cruza_abajo_sma200",
-    "cae_fuerte"
-   ],
-   "precio": 155.29,
-   "rsi14": 38.78,
-   "message_id": 205,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta tras caer fuerte y romper la media de 200, mientras el mercado duda de la sostenibilidad del negocio a pesar del optimismo histórico. Plan: Vender todo lo de Micron ahora y usar los 250 dólares del mes más lo liquidado para sumar al SPY y algún ganador global; recompraría recién si supera los 180 dólares. Riesgo: Quedar fuera de un rebote rápido si el mercado interpreta la caída como ruido temp",
-   "radarTexto": "RADAR al habla. Los titulares debaten si es oportunidad de compra o si los buenos precios de memoria no alcanzan, sin confirmar un catalizador exclusivo para la caída de hoy. Probable: dudas sobre la sostenibilidad del negocio frente al optimismo de ",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T13:45:19.441Z",
    "ticker": "NVDA",
@@ -7967,6 +7951,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Operando en resistencia de tres meses con suba fuerte impulsada por opiniones de analistas sobre IA y AWS sin hechos concretos duros. Plan: Mantener la posición actual en Amazon sin sumar capital por estar en zona de resistencia técnica. Riesgo: Corrección de corto plazo si el mercado descarta el optimismo analítico y retrocede hacia la zona de medias móviles. Confianza: media",
    "radarTexto": "RADAR: AMZN salta 5,7% a US$ 1,94 MEP operando en resistencia de 3 meses. Probable: Jim Cramer la recomienda por IA y chips, sumado al optimismo sobre el futuro de AWS. Confirmado por titulares: no hay hechos concretos recientes que expliquen la suba",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-18T16:15:29.596Z",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 12.81,
+   "rsi14": 51.25,
+   "message_id": 809,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra técnica cruzando arriba la SMA200 y Radar confirma el rebote tecnológico global. Plan: entrada US$ 12,81 · stop US$ 11,89 · objetivo US$ 13,64 Riesgo: Volatilidad de corto plazo por estar operando en zona de medias móviles. Confianza: media",
+   "radarTexto": "RADAR reportando. El movimiento alcista es confirmado por rebote accionario liderado por tecnología y salto de las bolsas, mientras proyecciones alcistas hacia 2027 y rotación hacia acciones de riesgo son probables impulsos.",
    "debatido": true
   }
  ]
