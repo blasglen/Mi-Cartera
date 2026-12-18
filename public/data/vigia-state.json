@@ -23,26 +23,10 @@
   "PFE:en_soporte_3m": "2026-12-18",
   "AAPL:en_soporte_3m": "2026-12-18",
   "PANW:rsi_sobrecomprado": "2026-12-18",
-  "PANW:sube_fuerte": "2026-12-18"
+  "PANW:sube_fuerte": "2026-12-18",
+  "MU:cruza_abajo_sma200": "2026-12-18"
  },
  "log": [
-  {
-   "ts": "2026-11-16T13:30:36.118Z",
-   "ticker": "TSM",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "cruza_abajo_sma200",
-    "cae_fuerte"
-   ],
-   "precio": 45.13,
-   "rsi14": 41.5,
-   "message_id": 202,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta tras cruzar la SMA200 con baja fuerte y RADAR no ve noticias propias que lo salven. Plan: Vender toda la posición actual de TSM para simplificar cartera y recomprar en el soporte de 41,66. Riesgo: Volatilidad alta del sector tecnológico y pérdida temporal de upside si rebota antes. Confianza: baja",
-   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T13:30:36.915Z",
    "ticker": "BABA",
@@ -7963,6 +7947,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca pausa por sobrecompra con RSI en 70 y suba violenta, a pesar de los fundamentos sólidos en ciberseguridad. Plan: Mantener lo asignado y evaluar compra si la corrección busca la media de 20 en 8,66 dólares MEP. Riesgo: Volatilidad de corto plazo tras el salto vertical y riesgo de toma de ganancias generalizada. Confianza: baja",
    "radarTexto": "RADAR reportando. Palo Alto Networks vuela 8,4% hoy en CEDEARs a US$ 10,44 por máximos históricos en Wall Street, suba de precio objetivo de Wells Fargo y compra clave de seguridad para riesgos de IA. Confirmado: suba de precio objetivo y adquisición",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-18T15:00:33.003Z",
+   "ticker": "MU",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "cruza_abajo_sma200"
+   ],
+   "precio": 163.89,
+   "rsi14": 52.64,
+   "message_id": 806,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por cruce bajo la media de 200 y el mercado castigó la guía de Micron pese a buenos resultados. Plan: Vender toda la posición en MU para simplificar cartera y no mantener activos bajo presión técnica; recompraría si consolida sobre la media de 200 en 164.73 dólares. Riesgo: Volatilidad alta en tecnología y pérdida de impulso alcista en semiconductores. Confianza: media",
+   "radarTexto": "RADAR reportando. Confirmado: MU cayó fuerte tras los resultados a pesar de superar las expectativas y anunciar un millonario plan de recompra de acciones. Probable: El mercado castigó la perspectiva futura por considerarla tibia frente al rally alci",
    "debatido": true
   }
  ]
