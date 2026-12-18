@@ -28,25 +28,10 @@
   "PFE:rsi_sobrevendido": "2026-12-18",
   "AMZN:en_resistencia_3m": "2026-12-18",
   "AMZN:sube_fuerte": "2026-12-18",
-  "SPY:cruza_arriba_sma200": "2026-12-18"
+  "SPY:cruza_arriba_sma200": "2026-12-18",
+  "QQQ:cruza_arriba_sma200": "2026-12-18"
  },
  "log": [
-  {
-   "ts": "2026-11-16T13:45:19.441Z",
-   "ticker": "NVDA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 6.98,
-   "rsi14": 21.1,
-   "message_id": 206,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por ruptura de soporte con RSI en sobreventa extrema de 21, pero la renuncia confirmada del CEO Jensen Huang destruye la tesis estructural de Nvidia. Plan: Vender todo lo de Nvidia ahora mismo, sin esperar ningún rebote, y destinar esos fondos y los 150 dólares libres de este mes íntegramente a SPY para cumplir tu objetivo de bajar exposición a riesgo idiosincrático. Riesgo: Volatilidad extrema y ",
-   "radarTexto": "RADAR informando. La caída se explica por la renuncia del CEO Jensen Huang y el impacto de su salida. Es confirmado que renunció y probable que evalúe un retorno que genera ruido en el mercado.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T13:45:19.719Z",
    "ticker": "LLY",
@@ -7967,6 +7952,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra técnica cruzando arriba la SMA200 y Radar confirma el rebote tecnológico global. Plan: entrada US$ 12,81 · stop US$ 11,89 · objetivo US$ 13,64 Riesgo: Volatilidad de corto plazo por estar operando en zona de medias móviles. Confianza: media",
    "radarTexto": "RADAR reportando. El movimiento alcista es confirmado por rebote accionario liderado por tecnología y salto de las bolsas, mientras proyecciones alcistas hacia 2027 y rotación hacia acciones de riesgo son probables impulsos.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-18T16:30:30.217Z",
+   "ticker": "QQQ",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 35.68,
+   "rsi14": 55.11,
+   "message_id": 810,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cruza la SMA200 con RSI en 55 y el rebalanceo del Nasdaq por Anthropic garantiza alta demanda de fondos. Plan: entrada US$ 35.68 · stop US$ 31.50 · objetivo US$ 39.70 Riesgo: Volatilidad alta por ajuste de índices y ruptura fallida de la media de 50. Confianza: media",
+   "radarTexto": "RADAR. El movimiento del QQQ se explica por la entrada confirmada de Anthropic al Nasdaq 100 y la salida de CoreWeave. Es probable que esto genere alta demanda y volumen operativo por el rebalanceo de los fondos índice antes del 21 de diciembre.",
    "debatido": true
   }
  ]
