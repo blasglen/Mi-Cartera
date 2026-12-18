@@ -11,8 +11,6 @@
   "CRM:rsi_sobrevendido": "2026-12-09",
   "BABA:stop_ppc_20": "2026-12-11",
   "YPFD:stop_ppc_20": "2026-12-17",
-  "PFE:en_soporte_3m": "2026-12-17",
-  "AAPL:en_soporte_3m": "2026-12-17",
   "AVGO:en_resistencia_3m": "2026-12-18",
   "PANW:rompe_resistencia_3m": "2026-12-18",
   "MELI:stop_ppc_20": "2026-12-18",
@@ -20,26 +18,10 @@
   "MSFT:sube_fuerte": "2026-12-18",
   "AVGO:rompe_resistencia_3m": "2026-12-18",
   "AVGO:sube_fuerte": "2026-12-18",
-  "TSLA:cruza_arriba_sma200": "2026-12-18"
+  "TSLA:cruza_arriba_sma200": "2026-12-18",
+  "CRM:en_soporte_3m": "2026-12-18"
  },
  "log": [
-  {
-   "ts": "2026-11-13T19:00:36.831Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m",
-    "rsi_sobrevendido"
-   ],
-   "precio": 3.13,
-   "rsi14": 29.73,
-   "message_id": 198,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: RSI en sobreventa extrema y rebote en soporte de tres meses compensan la tendencia bajista general. Plan: Mantener lo que ya tiene y vender todo si pierde el soporte de US$ 3,08 para simplificar la cartera. Riesgo: Alta exposición a volatilidad local y profundización de la caída del Merval. Confianza: media",
-   "radarTexto": "RADAR reporta: GGAL en US$ 3,13, hoy +1,6% con señales de sobreventa (RSI 29,7) tocando soporte de 3 meses. Confirmado por titulares: caída previa de acciones argentinas en Wall Street por dato de inflación de EEUU y baja del petróleo. Probable: búsq",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T19:00:37.446Z",
    "ticker": "BBAR",
@@ -7960,6 +7942,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra técnica cruzando la sma200 y Radar confirma impulso por robotaxis y rally tech. Plan: entrada US$ 26,33 · stop US$ 23,79 · objetivo US$ 29,98 Riesgo: Volatilidad alta propia del sector tecnológico y sin historial previo en esta señal específica. Confianza: media",
    "radarTexto": "RADAR: TSLA operó a US$ 26,33 MEP (+2,5% hoy). Confirmado: subió impulsada por el rally tecnológico y permisos para testear robotaxis en California. Probable: expectativa de repunte en Europa para 2027 y debate sobre la escala de su flota autónoma.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-18T14:30:34.111Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 9.34,
+   "rsi14": 25.45,
+   "message_id": 800,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en zona de sobreventa extrema testeando soporte de tres meses pese a dudas recientes sobre IA. Plan: entrada US$ 9,34 · stop US$ 8,50 · objetivo US$ 12,20 Riesgo: Alta volatilidad y tendencia bajista estructural que puede romper mínimos de seis meses. Confianza: baja",
+   "radarTexto": "RADAR informa: La baja responde, según titulares, a recientes rebajas de calificación a venta y advertencias sobre dudas con la inteligencia artificial afectando las finanzas (confirmado). Es probable que esto genere presión vendedora pese a opinione",
    "debatido": true
   }
  ]
