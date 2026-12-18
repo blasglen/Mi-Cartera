@@ -2,16 +2,16 @@
   "fx": {
     "oficial": {
       "label": "Oficial",
-      "value": 1645
+      "value": 1650
     },
     "mep": {
       "label": "MEP",
-      "value": 1652.2
+      "value": 1656.9
     },
     "blue": {
       "label": "Blue",
-      "value": 1695
+      "value": 1690
     }
   },
-  "updatedAt": "2026-12-17T15:46:55.767Z"
+  "updatedAt": "2026-12-18T15:44:38.651Z"
 }
