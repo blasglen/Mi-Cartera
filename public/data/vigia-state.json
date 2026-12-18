@@ -10,67 +10,19 @@
   "NVDA:stop_ppc_30": "2026-12-03",
   "CRM:rsi_sobrevendido": "2026-12-09",
   "BABA:stop_ppc_20": "2026-12-11",
-  "ADBE:en_soporte_3m": "2026-12-17",
   "YPFD:stop_ppc_20": "2026-12-17",
-  "GOOGL:stop_ppc_20": "2026-12-17",
   "PFE:en_soporte_3m": "2026-12-17",
-  "CRM:en_soporte_3m": "2026-12-17",
   "AAPL:en_soporte_3m": "2026-12-17",
-  "UBER:en_soporte_3m": "2026-12-17",
   "AVGO:en_resistencia_3m": "2026-12-18",
   "PANW:rompe_resistencia_3m": "2026-12-18",
-  "MELI:stop_ppc_20": "2026-12-18"
+  "MELI:stop_ppc_20": "2026-12-18",
+  "MSFT:cruza_arriba_sma200": "2026-12-18",
+  "MSFT:sube_fuerte": "2026-12-18",
+  "AVGO:rompe_resistencia_3m": "2026-12-18",
+  "AVGO:sube_fuerte": "2026-12-18",
+  "TSLA:cruza_arriba_sma200": "2026-12-18"
  },
  "log": [
-  {
-   "ts": "2026-11-13T17:15:17.740Z",
-   "ticker": "BABA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 11.09,
-   "rsi14": 38.19,
-   "message_id": 195,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca compra en soporte de tres meses pese al castigo por regulaciones de chips y cercanía de balance. Plan: entrada US$ 11,09 · stop US$ 10,50 · objetivo US$ 15,00 Riesgo: alto por tensiones geopolíticas entre EE.UU. y China y volatilidad regulatoria. Confianza: media",
-   "radarTexto": "RADAR reportando. La caída se explica porque el escándalo de Jensen Huang y Nvidia genera temores de regulaciones más estrictas en EE.UU. y restricciones a los chips de IA (confirmado por Bloomberg y Barron's), mientras que es probable que la baja se",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-13T17:45:18.883Z",
-   "ticker": "MA",
-   "enCartera": false,
-   "veredicto": "ESPERAR",
-   "eventos": [
-    "rompe_resistencia_3m",
-    "rsi_sobrecomprado"
-   ],
-   "precio": 21.25,
-   "rsi14": 71.84,
-   "message_id": 196,
-   "analista": "ESPERAR",
-   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca sobrecompra técnica con RSI en 71.84 y RADAR confirma que la suba actual es por ruido de mercado sin catalyst fundamental. Plan: Mantener la posición actual sin sumar nuevos fondos hasta que descomprima indicadores y testee soportes más abajo. Riesgo: Corrección de corto plazo por sobrecompra y volatilidad tecnológica general. Confianza: media",
-   "radarTexto": "RADAR: Los titulares no explican el movimiento del día en MA. Probable: ruido de comparativas con Visa, Coinbase y SoFi, además de debates sobre valor justo. Confirmado: no hay catalyst oficial reciente que justifique la suba.",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-13T18:15:22.506Z",
-   "ticker": "CEPU",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "sube_fuerte"
-   ],
-   "precio": 1.14,
-   "rsi14": 43.48,
-   "message_id": 197,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rebote técnico desde soporte de 1.04 avalado por buenos balances y menor riesgo país, pese a tendencia bajista de fondo. Plan: Mantener CEPU sin sumar, listo para liquidar si rompe el soporte operativo y simplificar la cartera bajando exposición a Argentina. Riesgo: Alta volatilidad local y presión bajista si Wall Street profundiza su corrección. Confianza: Media",
-   "radarTexto": "RADAR reportando. Confirmado por titulares: rebote de energéticas tras castigo en octubre y balance sólido del tercer trimestre. Probable: arrastre por la baja general de Wall Street y mejora del clima financiero local con riesgo país en baja.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T19:00:36.831Z",
    "ticker": "GGAL",
@@ -7958,6 +7910,56 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta y MELI rompió todas las medias con tendencia bajista, mientras el mercado cae por ruido externo. Plan: Vender toda la posición en MELI por regla de simplificación y tendencia, reasignando el capital a SPY y crecimiento global. Riesgo: Volatilidad de corto plazo y perder un rebote técnico prematuro si el mercado se da vuelta rápido. Confianza: media",
    "radarTexto": "Los titulares no explican el movimiento diario de hoy. Es probable que la baja responda a una venta generalizada del mercado (\"market sell-off\" y distracción por IA), mientras que los analistas sugieren aprovechar la caída del 35% como oportunidad de",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-18T14:15:24.775Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 15.6,
+   "rsi14": 38.77,
+   "message_id": 797,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebota sobre la SMA200 con driver institucional alcista de Morgan Stanley que anula la duda de Copilot. Plan: entrada US$ 15,60 · stop US$ 14,80 · objetivo US$ 19,50 Riesgo: Volatilidad de corto plazo y posible freno temporal en la monetización de IA. Confianza: media",
+   "radarTexto": "RADAR: MSFT a US$ 15,60 MEP (+4,7%). Confirmado: Morgan Stanley la eligió como top pick de software para 2027 con fuerte potencial alcista y Barron's destaca su resiliencia frente a la venta de IA. Probable: freno en el crecimiento de asientos pagos ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-18T14:15:25.202Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rompe_resistencia_3m",
+    "sube_fuerte"
+   ],
+   "precio": 10.36,
+   "rsi14": 64.31,
+   "message_id": 798,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió resistencia con fuerza impulsada por expectativas de competir con Nvidia y proyecciones ambiciosas pese a la volatilidad previa. Plan: Mantener lo que ya tiene en cartera sin sumar, evaluando venta total si pierde soporte de 9.10 dólares. Riesgo: Alta volatilidad por correcciones tras fuertes subas recientes y toma de ganancias del mercado. Confianza: media",
+   "radarTexto": "RADAR reportando. El movimiento alcista es probable que responda al optimismo sobre su competencia con Nvidia y proyecciones de llegar a los 5 billones de dólares hacia 2029, aunque los titulares también mencionan caídas previas por toma de ganancias",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-18T14:15:25.432Z",
+   "ticker": "TSLA",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 26.33,
+   "rsi14": 48.63,
+   "message_id": 799,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra técnica cruzando la sma200 y Radar confirma impulso por robotaxis y rally tech. Plan: entrada US$ 26,33 · stop US$ 23,79 · objetivo US$ 29,98 Riesgo: Volatilidad alta propia del sector tecnológico y sin historial previo en esta señal específica. Confianza: media",
+   "radarTexto": "RADAR: TSLA operó a US$ 26,33 MEP (+2,5% hoy). Confirmado: subió impulsada por el rally tecnológico y permisos para testear robotaxis en California. Probable: expectativa de repunte en Europa para 2027 y debate sobre la escala de su flota autónoma.",
    "debatido": true
   }
  ]
