@@ -10,49 +10,17 @@
   "NVDA:stop_ppc_30": "2026-12-03",
   "CRM:rsi_sobrevendido": "2026-12-09",
   "BABA:stop_ppc_20": "2026-12-11",
-  "MELI:stop_ppc_20": "2026-12-17",
   "ADBE:en_soporte_3m": "2026-12-17",
-  "AVGO:rompe_resistencia_3m": "2026-12-17",
   "YPFD:stop_ppc_20": "2026-12-17",
   "GOOGL:stop_ppc_20": "2026-12-17",
   "PFE:en_soporte_3m": "2026-12-17",
   "CRM:en_soporte_3m": "2026-12-17",
   "AAPL:en_soporte_3m": "2026-12-17",
-  "UBER:en_soporte_3m": "2026-12-17"
+  "UBER:en_soporte_3m": "2026-12-17",
+  "AVGO:en_resistencia_3m": "2026-12-18",
+  "PANW:rompe_resistencia_3m": "2026-12-18"
  },
  "log": [
-  {
-   "ts": "2026-11-13T17:00:30.597Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 3.93,
-   "rsi14": 23.76,
-   "message_id": 192,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta y Radar confirma derrumbe por contexto externo y ajuste local, rompiendo mínimos. Plan: Vender toda la posición en YPFD por debajo del filtro del 1% y usar los fondos para sumar tecnología; recompro si estabiliza tendencia arriba de SMA200. Riesgo: Alta exposición a volatilidad local y derrumbe del petróleo sin soporte técnico previo. Confianza: alta",
-   "radarTexto": "RADAR ALERTA. Confirmado: la caída local se debe a la racha negativa de la bolsa porteña, el retroceso general de las acciones argentinas en Wall Street y la alta volatilidad financiera global con caída del petróleo. Probable: afectación por el conte",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-13T17:15:16.956Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "cruce_muerte"
-   ],
-   "precio": 13.17,
-   "rsi14": 31.75,
-   "message_id": 193,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca cruce de muerte y el papel rompió soportes tras el castigo al margen en el Q3. Plan: Vender todo ahora para simplificar la cartera y sacar el remanente de Argentina; recompraría recién si consolida arriba de 15. Riesgo: Rebote técnico violento por sobreventa extrema con RSI en 31. Confianza: alta",
-   "radarTexto": "Confirmado por titulares: caída posbalance del 11,9 por ciento tras el Q3 con presión en márgenes. Probable: arrastre por mínimos de 52 semanas, análisis técnicos bajistas y validación del sector.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-13T17:15:17.515Z",
    "ticker": "AVGO",
@@ -7958,6 +7926,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte crítico de tres meses con RSI en zona de sobreventa y posible alianza con Tesla que anula el miedo a los robotaxis. Plan: entrada US$ 30,73 · stop US$ 28,50 · objetivo US$ 37,50 Riesgo: Volatilidad alta por tendencia bajista vigente y riesgo de ruptura del soporte si el mercado general profundiza la corrección. Confianza: media",
    "radarTexto": "RADAR: Uber viene castigada por la presión de los robotaxis y cortó una mala racha récord, según confirman los medios. Es probable que alianzas autónomas y una posible sociedad con Tesla cambien la tesis de inversión para buscar un piso tras caer un ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-18T13:45:29.375Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 10.19,
+   "rsi14": 62.94,
+   "message_id": 794,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Vuela veintiuno por ciento semanal y toca resistencia de tres meses, pero el boom de chips a medida sostiene la tendencia alcista. Plan: Mantener la posición actual de Broadcom sin sumar nuevos fondos y destinar el excedente del mes a otros activos. Riesgo: Toma de ganancias de corto plazo tras romper techos recientes. Confianza: media",
+   "radarTexto": "RADAR reportando. AVGO vuela 3,1 por ciento hoy y 21,7 en la semana operando en 10,19 dólares MEP, tocando resistencia de tres meses. Confirmado: analistas la ubican entre sus favoritas por el boom de chips a medida y debate mano a mano con Nvidia. P",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-18T13:45:29.880Z",
+   "ticker": "PANW",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 9.97,
+   "rsi14": 67.44,
+   "message_id": 795,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió resistencia trimestral por fundamentals sólidos en ciberseguridad, pero el RSI en 67 y la falta de historial exigen prudencia. Plan: No tiene posición previa, se asigna parte de los US$ 152,25 restantes del aporte mensual recién al superar consolidación. Riesgo: Corrección de corto plazo tras una suba mensual de casi 50% y sobrecompra técnica. Confianza: media",
+   "radarTexto": "RADAR: PANW vuela a US$ 9,97 MEP (+3,5% hoy, +49,7% mensual) rompiendo su resistencia trimestral. Confirmado: subas de precio objetivo por Wells Fargo y Stifel, y optimismo general de Wedbush y Barron's sobre ciberseguridad e inteligencia artificial.",
    "debatido": true
   }
  ]

@@ -18137,6 +18137,34 @@
      "acierto": false
     }
    }
+  },
+  {
+   "ts": "2026-12-18T13:45:29.375Z",
+   "fecha": "2026-12-18",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "sombra": false,
+   "analista": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 10.19,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-18T13:45:29.880Z",
+   "fecha": "2026-12-18",
+   "ticker": "PANW",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "sombra": false,
+   "analista": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 9.97,
+   "resultado": {}
   }
  ],
  "precios": {
@@ -19175,45 +19203,45 @@
   },
   "2026-12-18": {
    "SPY": 12.43,
-   "BBAR": 3.34,
-   "ORCL": 41.41,
-   "PANW": 9.88,
-   "MU": 167.23,
-   "NVDA": 5.89,
-   "AMD": 52.11,
-   "BMA": 6.18,
-   "COST": 22.33,
-   "MA": 20.33,
-   "ABNB": 12.61,
-   "MELI": 12.51,
-   "META": 30.46,
-   "YPFD": 3.78,
+   "BBAR": 3.36,
+   "ORCL": 41.03,
+   "PANW": 9.97,
+   "MU": 167.69,
+   "NVDA": 5.9,
+   "AMD": 51.85,
+   "BMA": 6.22,
+   "COST": 22.17,
+   "MA": 20.55,
+   "ABNB": 12.78,
+   "MELI": 12.58,
+   "META": 30.68,
+   "YPFD": 3.84,
    "CEPU": 1.19,
-   "VIST": 18.37,
-   "GGAL": 3.22,
-   "AVGO": 10.26,
+   "VIST": 18,
+   "GGAL": 3.2,
+   "AVGO": 10.19,
    "QQQ": 34.55,
-   "TSM": 40.6,
+   "TSM": 40.59,
    "AMZN": 1.87,
-   "LLY": 24.63,
-   "TSLA": 25.83,
-   "AAPL": 17.16,
-   "BABA": 9.59,
+   "LLY": 24.61,
+   "TSLA": 25.96,
+   "AAPL": 17.15,
+   "BABA": 9.62,
    "NFLX": 1.32,
-   "GOOGL": 4.97,
+   "GOOGL": 5,
    "SNOW": 9.92,
-   "CRM": 9.19,
-   "ADBE": 4.75,
-   "UBER": 30.56,
-   "PFE": 6.79,
+   "CRM": 9.23,
+   "ADBE": 4.79,
+   "UBER": 30.61,
+   "PFE": 6.78,
    "MSFT": 15.36,
-   "V": 24.41
+   "V": 24.55
   }
  },
  "ultimoResumen": "2026-12-11",
  "resumen": {
-  "actualizado": "2026-12-18T13:30:46.577Z",
-  "senales": 617,
+  "actualizado": "2026-12-18T13:46:09.743Z",
+  "senales": 619,
   "porVeredicto": {
    "SEÑAL DE COMPRA": {
     "1": {
