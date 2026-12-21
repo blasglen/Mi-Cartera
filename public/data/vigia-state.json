@@ -12,30 +12,14 @@
   "BABA:stop_ppc_20": "2026-12-11",
   "YPFD:stop_ppc_20": "2026-12-17",
   "PFE:en_soporte_3m": "2026-12-18",
-  "PANW:rsi_sobrecomprado": "2026-12-18",
   "AMZN:en_resistencia_3m": "2026-12-21",
   "QQQ:cruza_arriba_sma200": "2026-12-21",
   "PANW:rompe_resistencia_3m": "2026-12-21",
   "CRM:en_soporte_3m": "2026-12-21",
-  "AVGO:rompe_resistencia_3m": "2026-12-21"
+  "AVGO:rompe_resistencia_3m": "2026-12-21",
+  "AVGO:en_resistencia_3m": "2026-12-21"
  },
  "log": [
-  {
-   "ts": "2026-11-16T14:00:37.527Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 13.04,
-   "rsi14": 31.34,
-   "message_id": 212,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta tras quebrar mínimos y tocar soporte en 13,04 sin noticias bajistas claras que lo justifiquen. Plan: Vender toda la posición de MELI ahora mismo por debajo del 1 por ciento para simplificar y mandar los 150 dólares libres más los 100 de SPY a este último. Riesgo: Vender en mínimo exacto de seis meses perdiendo la eventual recuperación del soporte. Confianza: baja",
-   "radarTexto": "RADAR reportando. MELI cayó a mínimos de 52 semanas y toca soporte de 6 meses en 13,04 dólares MEP. Los titulares no explican las causas del movimiento actual de precios, aunque confirman compras de fondos y visión positiva a largo plazo en Wall Stre",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T14:15:19.333Z",
    "ticker": "BBAR",
@@ -7966,6 +7950,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió la resistencia de tres meses con impulso alcista y confirmó el acuerdo con OpenAI para chips personalizados. Plan: Mantener la posición actual, fijando stop loss dinámico si perfora la media de 50 ruedas en 9,14 dólares. Riesgo: Alta volatilidad por la concentración en semiconductores y dudas financieras sobre el acuerdo. Confianza: alta",
    "radarTexto": "RADAR reporta: Confirmado, Broadcom acuerda garantizar el despliegue de chips personalizados para OpenAI. Probable, la vinculación financiera más profunda genera dudas bursátiles pero la posiciona como top pick de analistas en semiconductores para 20",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-21T15:00:32.297Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 10.64,
+   "rsi14": 66.58,
+   "message_id": 818,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sigue la racha alcista apoyada en su rol financiero con OpenAI, aunque opera técnicamente testeando su resistencia de tres meses. Plan: Mantener lo que ya tiene en cartera sin sumar nuevo capital por ahora, evaluando salida si pierde los 9.8 dólares de la media de 200. Riesgo: Corrección de corto plazo por sobrecompra técnica y alta concentración en semiconductores. Confianza: media",
+   "radarTexto": "RADAR: El movimiento alcista se explica por el respaldo financiero de Broadcom al despliegue de chips de OpenAI. Confirmado: Broadcom respalda financieramente a OpenAI y figura entre las principales recomendaciones de analistas para semiconductores. ",
    "debatido": true
   }
  ]
