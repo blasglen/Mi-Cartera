@@ -16,25 +16,10 @@
   "PANW:rompe_resistencia_3m": "2026-12-21",
   "CRM:en_soporte_3m": "2026-12-21",
   "AVGO:rompe_resistencia_3m": "2026-12-21",
-  "AVGO:en_resistencia_3m": "2026-12-21"
+  "AVGO:en_resistencia_3m": "2026-12-21",
+  "PFE:en_soporte_3m": "2026-12-21"
  },
  "log": [
-  {
-   "ts": "2026-11-16T14:15:19.333Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.7,
-   "rsi14": 31.88,
-   "message_id": 213,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte de tres meses con RSI en zona de sobreventa, mientras la baja responde a ruido electoral sin fundamentos directos en contra. Plan: Mantener la posición actual, colocar stop loss estricto si perfora los 3 dólares con 60 centavos y vender si rompe ese piso. Riesgo: Volatilidad política local y profundización de la tendencia bajista general del mercado argentino. Confianza: baja",
-   "radarTexto": "Titulares: Las noticias hablan de elecciones, recompra global en euros y recomendaciones de compra, pero no explican la baja puntual de BBAR. Probable: ruido electoral y volatilidad general. Confirmado: nada directo sobre la caída del papel.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T14:30:24.953Z",
    "ticker": "LLY",
@@ -7965,6 +7950,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Sigue la racha alcista apoyada en su rol financiero con OpenAI, aunque opera técnicamente testeando su resistencia de tres meses. Plan: Mantener lo que ya tiene en cartera sin sumar nuevo capital por ahora, evaluando salida si pierde los 9.8 dólares de la media de 200. Riesgo: Corrección de corto plazo por sobrecompra técnica y alta concentración en semiconductores. Confianza: media",
    "radarTexto": "RADAR: El movimiento alcista se explica por el respaldo financiero de Broadcom al despliegue de chips de OpenAI. Confirmado: Broadcom respalda financieramente a OpenAI y figura entre las principales recomendaciones de analistas para semiconductores. ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-21T16:30:29.350Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 6.85,
+   "rsi14": 34.75,
+   "message_id": 819,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebote técnico desde el soporte trimestral con RSI en zona de sobreventa, respaldado por el pago del jugoso dividendo del 6,6%. Plan: entrada US$ 6,85 · stop US$ 6,00 · objetivo US$ 7,50 Riesgo: Tendencia bajista de fondo y presión vendedora que podría quebrar el soporte. Confianza: media",
+   "radarTexto": "RADAR informa: Los titulares confirman el pago del dividendo con rendimiento de 6,6% y compras netas en ETFs por 742 millones de dólares, junto con el pronóstico para 2027. Es probable que las malas noticias recientes y el contraste entre el cobro de",
    "debatido": true
   }
  ]
