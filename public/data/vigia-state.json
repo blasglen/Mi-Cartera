@@ -12,54 +12,13 @@
   "BABA:stop_ppc_20": "2026-12-11",
   "YPFD:stop_ppc_20": "2026-12-17",
   "AVGO:en_resistencia_3m": "2026-12-18",
-  "CRM:en_soporte_3m": "2026-12-18",
   "PFE:en_soporte_3m": "2026-12-18",
-  "PANW:rsi_sobrecomprado": "2026-12-18"
+  "PANW:rsi_sobrecomprado": "2026-12-18",
+  "AMZN:en_resistencia_3m": "2026-12-21",
+  "QQQ:cruza_arriba_sma200": "2026-12-21",
+  "PANW:rompe_resistencia_3m": "2026-12-21"
  },
  "log": [
-  {
-   "ts": "2026-11-16T13:45:19.719Z",
-   "ticker": "LLY",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rsi_sobrecomprado"
-   ],
-   "precio": 27.53,
-   "rsi14": 71.43,
-   "message_id": 207,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sigue en fuerte tendencia alcista apoyada por ventas récord de Mounjaro y Zepbound, a pesar del RSI sobrecomprado. Plan: Mantener lo que ya tiene en LLY sin agregar más capital y liquidar si pierde los US$ 20.74. Riesgo: Volatilidad alta por sobrecompra técnica y dependencia del éxito continuo en fármacos de obesidad. Confianza: media",
-   "radarTexto": "RADAR Informa. Confirmado: Los ingresos salieron 48 por ciento arriba por ventas récord de Mounjaro y Zepbound a 14 mil 900 millones. Probable: El rally se alimenta del furor por sus fármacos para bajar de peso y proyecciones optimistas de analistas ",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-16T13:45:20.010Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rsi_sobrevendido",
-    "minimo_6m"
-   ],
-   "precio": 19.51,
-   "rsi14": 29.29,
-   "message_id": 208,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-16T13:45:26.537Z",
-   "ticker": "BABA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 10.78,
-   "rsi14": 35.75,
-   "message_id": 209,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-16T13:45:27.159Z",
    "ticker": "GGAL",
@@ -7953,6 +7912,54 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cruza la SMA200 con RSI en 55 y el rebalanceo del Nasdaq por Anthropic garantiza alta demanda de fondos. Plan: entrada US$ 35.68 · stop US$ 31.50 · objetivo US$ 39.70 Riesgo: Volatilidad alta por ajuste de índices y ruptura fallida de la media de 50. Confianza: media",
    "radarTexto": "RADAR. El movimiento del QQQ se explica por la entrada confirmada de Anthropic al Nasdaq 100 y la salida de CoreWeave. Es probable que esto genere alta demanda y volumen operativo por el rebalanceo de los fondos índice antes del 21 de diciembre.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-21T13:45:38.545Z",
+   "ticker": "AMZN",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 1.96,
+   "rsi14": 59.58,
+   "message_id": 811,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Cotiza testeando resistencia de tres meses sin drivers propios recientes que justifiquen forzar salida ni compra. Plan: Mantener la posición actual de Amazon intacta esperando ruptura o corrección técnica lógica. Riesgo: Rechazo en la zona de resistencia actual que provoque un retroceso hacia las medias móviles. Confianza: media",
+   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-21T13:45:39.159Z",
+   "ticker": "QQQ",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 35.85,
+   "rsi14": 55.93,
+   "message_id": 812,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra técnica tras cruzar al alza la media de 200 ruedas sin ruido bajista relevante en el radar. Plan: entrada US$ 35.85 · stop US$ 31.52 · objetivo US$ 39.70 Riesgo: Volatilidad del sector tecnológico y resistencia cercana en 39.70 dólares. Confianza: media",
+   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-21T13:45:39.458Z",
+   "ticker": "PANW",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 10.5,
+   "rsi14": 71.62,
+   "message_id": 813,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca esperar tras romper resistencia en 10.3 con RSI en 71.6 y sin noticias recientes que justifiquen el salto. Plan: Mantener lo existente y no sumar por ahora dado el fuerte rally mensual de 47 por ciento. Riesgo: Corrección técnica inminente por sobrecompra y falta de catalizadores propios a corto plazo. Confianza: baja",
+   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
    "debatido": true
   }
  ]
