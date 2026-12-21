@@ -16,22 +16,10 @@
   "PANW:rsi_sobrecomprado": "2026-12-18",
   "AMZN:en_resistencia_3m": "2026-12-21",
   "QQQ:cruza_arriba_sma200": "2026-12-21",
-  "PANW:rompe_resistencia_3m": "2026-12-21"
+  "PANW:rompe_resistencia_3m": "2026-12-21",
+  "CRM:en_soporte_3m": "2026-12-21"
  },
  "log": [
-  {
-   "ts": "2026-11-16T13:45:27.159Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.11,
-   "rsi14": 31.05,
-   "message_id": 210,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-16T13:45:27.441Z",
    "ticker": "COST",
@@ -7960,6 +7948,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca esperar tras romper resistencia en 10.3 con RSI en 71.6 y sin noticias recientes que justifiquen el salto. Plan: Mantener lo existente y no sumar por ahora dado el fuerte rally mensual de 47 por ciento. Riesgo: Corrección técnica inminente por sobrecompra y falta de catalizadores propios a corto plazo. Confianza: baja",
    "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-21T14:30:29.802Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 9.36,
+   "rsi14": 26.36,
+   "message_id": 814,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema tocando soporte clave, a pesar del castigo del mercado por guidance flojo y dudas en el sector SaaS. Plan: entrada US$ 9.36 · stop US$ 8.50 · objetivo US$ 12.00 Riesgo: Alta volatilidad estructural por crisis SaaS y deterioro de fundamentales a mediano plazo. Confianza: baja",
+   "radarTexto": "RADAR: La caída de Salesforce responde, confirmado, a una baja del 10% post-rueda por pronósticos débiles y un recorte a vender por analistas ante un 2027 duro. Es probable que también influya el posible acuerdo de 2.000 millones para comprar Listen ",
    "debatido": true
   }
  ]
