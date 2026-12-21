@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-18",
- "apertura": true,
+ "fecha": "2026-12-21",
+ "apertura": false,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -12,24 +12,9 @@
   "BABA:stop_ppc_20": "2026-12-11",
   "YPFD:stop_ppc_20": "2026-12-17",
   "AVGO:en_resistencia_3m": "2026-12-18",
-  "PANW:rompe_resistencia_3m": "2026-12-18",
-  "MELI:stop_ppc_20": "2026-12-18",
-  "MSFT:cruza_arriba_sma200": "2026-12-18",
-  "MSFT:sube_fuerte": "2026-12-18",
-  "AVGO:rompe_resistencia_3m": "2026-12-18",
-  "AVGO:sube_fuerte": "2026-12-18",
-  "TSLA:cruza_arriba_sma200": "2026-12-18",
   "CRM:en_soporte_3m": "2026-12-18",
   "PFE:en_soporte_3m": "2026-12-18",
-  "AAPL:en_soporte_3m": "2026-12-18",
-  "PANW:rsi_sobrecomprado": "2026-12-18",
-  "PANW:sube_fuerte": "2026-12-18",
-  "MU:cruza_abajo_sma200": "2026-12-18",
-  "PFE:rsi_sobrevendido": "2026-12-18",
-  "AMZN:en_resistencia_3m": "2026-12-18",
-  "AMZN:sube_fuerte": "2026-12-18",
-  "SPY:cruza_arriba_sma200": "2026-12-18",
-  "QQQ:cruza_arriba_sma200": "2026-12-18"
+  "PANW:rsi_sobrecomprado": "2026-12-18"
  },
  "log": [
   {
