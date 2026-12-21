@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-21",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -11,29 +11,15 @@
   "CRM:rsi_sobrevendido": "2026-12-09",
   "BABA:stop_ppc_20": "2026-12-11",
   "YPFD:stop_ppc_20": "2026-12-17",
-  "AVGO:en_resistencia_3m": "2026-12-18",
   "PFE:en_soporte_3m": "2026-12-18",
   "PANW:rsi_sobrecomprado": "2026-12-18",
   "AMZN:en_resistencia_3m": "2026-12-21",
   "QQQ:cruza_arriba_sma200": "2026-12-21",
   "PANW:rompe_resistencia_3m": "2026-12-21",
-  "CRM:en_soporte_3m": "2026-12-21"
+  "CRM:en_soporte_3m": "2026-12-21",
+  "AVGO:rompe_resistencia_3m": "2026-12-21"
  },
  "log": [
-  {
-   "ts": "2026-11-16T13:45:27.441Z",
-   "ticker": "COST",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_resistencia_3m",
-    "cruce_dorado"
-   ],
-   "precio": 24.56,
-   "rsi14": 78.12,
-   "message_id": 211,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-16T14:00:37.527Z",
    "ticker": "MELI",
@@ -7964,6 +7950,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema tocando soporte clave, a pesar del castigo del mercado por guidance flojo y dudas en el sector SaaS. Plan: entrada US$ 9.36 · stop US$ 8.50 · objetivo US$ 12.00 Riesgo: Alta volatilidad estructural por crisis SaaS y deterioro de fundamentales a mediano plazo. Confianza: baja",
    "radarTexto": "RADAR: La caída de Salesforce responde, confirmado, a una baja del 10% post-rueda por pronósticos débiles y un recorte a vender por analistas ante un 2027 duro. Es probable que también influya el posible acuerdo de 2.000 millones para comprar Listen ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-21T14:45:26.073Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 10.74,
+   "rsi14": 67.36,
+   "message_id": 816,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió la resistencia de tres meses con impulso alcista y confirmó el acuerdo con OpenAI para chips personalizados. Plan: Mantener la posición actual, fijando stop loss dinámico si perfora la media de 50 ruedas en 9,14 dólares. Riesgo: Alta volatilidad por la concentración en semiconductores y dudas financieras sobre el acuerdo. Confianza: alta",
+   "radarTexto": "RADAR reporta: Confirmado, Broadcom acuerda garantizar el despliegue de chips personalizados para OpenAI. Probable, la vinculación financiera más profunda genera dudas bursátiles pero la posiciona como top pick de analistas en semiconductores para 20",
    "debatido": true
   }
  ]
