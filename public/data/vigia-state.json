@@ -18,25 +18,10 @@
   "AVGO:rompe_resistencia_3m": "2026-12-21",
   "AVGO:en_resistencia_3m": "2026-12-21",
   "PFE:en_soporte_3m": "2026-12-21",
-  "CRM:rompe_soporte_3m": "2026-12-21"
+  "CRM:rompe_soporte_3m": "2026-12-21",
+  "PANW:rsi_sobrecomprado": "2026-12-21"
  },
  "log": [
-  {
-   "ts": "2026-11-16T14:45:26.309Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 3.9,
-   "rsi14": 25.79,
-   "message_id": 216,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Venta técnica por ruptura de mínimos con RSI sobrevendido en 25 y fundamental por caída del petróleo y juicio pendiente. Plan: Vender todo ahora, liberar los dólares y usar el flujo mensual para rotar a tecnología global. Riesgo: Rebote técnico violento de corto plazo por sobreventa extrema antes de seguir cayendo. Confianza: media",
-   "radarTexto": "RADAR reportando. Confirmado: la caída responde al desplome del petróleo internacional y a la pérdida masiva de valor de mercado de la petrolera. Probable: también influyen la apelación en el juicio por las acciones y la fuerte volatilidad financiera",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T14:45:26.519Z",
    "ticker": "VIST",
@@ -7967,6 +7952,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Rompió soporte de tres meses con fuerte caída y dudas sobre inteligencia artificial, operando en tendencia bajista total. Plan: entrada US$ 9.10 · stop US$ 8.50 · objetivo US$ 12.00 Riesgo: Alta volatilidad y tendencia bajista sin piso claro confirmado. Confianza: baja",
    "radarTexto": "RADAR: La baja se explica por recortes de recomendación a vender y dudas por IA segun KeyBanc y Yahoo Finance (confirmado), ademas de un desplome post mercado por proyecciones debiles y ruido de juicio segun CNBC y scanx.trade (probable). No hay repo",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-21T20:15:36.071Z",
+   "ticker": "PANW",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rsi_sobrecomprado"
+   ],
+   "precio": 10.43,
+   "rsi14": 71.08,
+   "message_id": 821,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: RSI en 71 sobrecomprado y rozando resistencia tras rally de 45% mensual, aunque fundado en suba de guías. Plan: Mantener lo existente y no sumar capital fresco todavía. Riesgo: Corrección de corto plazo por vértigo alcista tras la suba vertical. Confianza: media",
+   "radarTexto": "RADAR reporta: Confirmado, el alza se debe a la suba de guias, la propuesta de acuerdo de Applied Compute y precios objetivos más altos. Probable, toma de ganancias y cobertura de medios por el rally masivo.",
    "debatido": true
   }
  ]
