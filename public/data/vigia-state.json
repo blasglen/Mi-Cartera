@@ -19,24 +19,10 @@
   "PANW:rompe_resistencia_3m": "2026-12-22",
   "CRM:rompe_soporte_3m": "2026-12-22",
   "AMZN:rompe_resistencia_3m": "2026-12-22",
-  "AMZN:en_resistencia_3m": "2026-12-22"
+  "AMZN:en_resistencia_3m": "2026-12-22",
+  "SPY:cruza_abajo_sma200": "2026-12-22"
  },
  "log": [
-  {
-   "ts": "2026-11-16T16:30:22.462Z",
-   "ticker": "AMZN",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_resistencia_3m"
-   ],
-   "precio": 1.93,
-   "rsi14": 55.13,
-   "message_id": 224,
-   "analistaTexto": "Hoy no pude pensar: la IA gratuita no respondió (cupo agotado o error). Vuelvo en la próxima corrida.",
-   "radarTexto": "RADAR reporta: AMZN cotiza a US$ 1,93 (-2,0% hoy) tras tocar resistencia de 3 meses. Confirmado por titulares: acuerdo de AWS por US$ 5 mil millones con Blackstone para centros de datos y pérdida de 40 satélites por un fallo en el cohete Vulcan. Prob",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T17:45:17.894Z",
    "ticker": "GGAL",
@@ -7972,6 +7958,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Sube por apuestas en IA y optimismo hacia 2027 pese a toparse con la resistencia de corto plazo. Plan: Mantener la posición actual sin sumar, con venta total si rompe a la baja el soporte relevante. Riesgo: Volatilidad por tomas de ganancias institucionales tras tocar techos técnicos. Confianza: media",
    "radarTexto": "RADAR al habla. Lo que explica el movimiento según los titulares es probable: optimismo generalizado sobre Amazon como opción favorita para 2027 y apuestas en IA (como el acuerdo con Instinct), contrarrestado por ventas puntuales de fondos como ARK. ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-22T17:30:28.045Z",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "cruza_abajo_sma200"
+   ],
+   "precio": 12.76,
+   "rsi14": 50.11,
+   "message_id": 831,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca cruza abajo de SMA200 y castigo técnico por restricciones a chips de IA y aranceles. Plan: Vender el SPY actual a US$ 12,76, meter los US$ 253,75 netos de este mes y recomprar todo si cae un 25% hacia la zona de soporte de 9,60. Riesgo: Volatilidad regulatoria y extensión de la baja en tecnológicas por clima festivo. Confianza: media",
+   "radarTexto": "RADAR REPORTE SPY Movimiento explicado por caídas en tecnológicas de IA ante restricciones a exportación de chips y nuevos aranceles a carbón anunciados por Trump. Confirmado: castigo a semiconductores y baja general por vientos regulatorios. Probabl",
    "debatido": true
   }
  ]
