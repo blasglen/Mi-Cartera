@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-22",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -17,25 +17,10 @@
   "MU:cae_fuerte": "2026-12-22",
   "AVGO:en_resistencia_3m": "2026-12-22",
   "CRM:en_soporte_3m": "2026-12-22",
-  "PANW:rompe_resistencia_3m": "2026-12-22"
+  "PANW:rompe_resistencia_3m": "2026-12-22",
+  "CRM:rompe_soporte_3m": "2026-12-22"
  },
  "log": [
-  {
-   "ts": "2026-11-16T15:00:24.139Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 3.89,
-   "rsi14": 25.65,
-   "message_id": 221,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió el soporte de 3,89 dólares por castigo local y caída del crudo, confirmando tendencia bajista. Plan: Vender toda la posición en YPFD hoy para simplificar la cartera y bajar exposición a Argentina. Riesgo: Rebote técnico violento por sobreventa extrema con el RSI en 25,65. Confianza: media",
-   "radarTexto": "Acá RADAR. YPFD cayó 3,4% a US$ 3,89 y rompió soporte por un castigo general a las acciones argentinas y la caída internacional del petróleo, a pesar de novedades en Vaca Muerta. Confirmado: castigo al mercado local y baja del crudo; probable: impact",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T15:45:22.242Z",
    "ticker": "SPY",
@@ -7970,6 +7955,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Viga marca pausa tras romper resistencia y el RSI en 71 anticipa sobrecompra, a pesar de los anuncios alcistas de Wedbush e inteligencia artificial. Plan: Mantener posicion actual, stop loss dinamico en 8.92 bajo la media simple de 20 ruedas. Riesgo: Volatilidad alta de corto plazo por extension tecnica y toma de ganancias tras suba de 46 por ciento mensual. Confianza: media",
    "radarTexto": "RADAR ALERTA PANW. Confirmado: Wedbush la eligió top pick para 2027 y expandió alianza con Cognizant en seguridad de IA. Probable: sube por su racha histórica en ciberseguridad impulsada por la amenaza de la IA.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-22T14:45:50.379Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "rompe_soporte_3m"
+   ],
+   "precio": 9.09,
+   "rsi14": 22.01,
+   "message_id": 827,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca ruptura de soporte y tendencia bajista, pero el RSI en sobreventa extrema compensa la caída y frena la venta por los sólidos fundamentos. Plan: entrada US$ 8.57 · stop US$ 8.00 · objetivo US$ 12.11 Riesgo: Alta volatilidad sectorial SaaS y posible sobreprecio en la compra de Listen Labs. Confianza: baja",
+   "radarTexto": "RADAR reporta: CRM a US$ 9,09 MEP (-1,4% hoy, -38% interanual), rompiendo soporte de 3 meses por alerta VIGÍA y RSI en sobreventa extrema (22). Probable: temores sobre el sector SaaS y nueva presión impositiva sobre plataformas de IA. Confirmado: cha",
    "debatido": true
   }
  ]
