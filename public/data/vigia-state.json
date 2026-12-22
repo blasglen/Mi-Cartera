@@ -18,25 +18,10 @@
   "CRM:en_soporte_3m": "2026-12-22",
   "PANW:rompe_resistencia_3m": "2026-12-22",
   "CRM:rompe_soporte_3m": "2026-12-22",
-  "AMZN:rompe_resistencia_3m": "2026-12-22"
+  "AMZN:rompe_resistencia_3m": "2026-12-22",
+  "AMZN:en_resistencia_3m": "2026-12-22"
  },
  "log": [
-  {
-   "ts": "2026-11-16T15:45:22.910Z",
-   "ticker": "LLY",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_resistencia_3m"
-   ],
-   "precio": 27.58,
-   "rsi14": 71.66,
-   "message_id": 223,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sigue en tendencia alcista firme apoyada por Mounjaro y Zepbound, aunque el RSI alto y la resistencia piden cautela. Plan: Mantener lo que ya tiene y fijar stop loss en 23,16 dólares para proteger ganancias. Riesgo: Corrección de corto plazo por sobrecompra técnica y toma de ganancias. Confianza: media",
-   "radarTexto": "RADAR reporta LLY a $27,58 MEP (+0,7% hoy). Confirmado: la suba responde a la compra de Calytrix Bio por hasta USD 1.500 millones para expandir su cartera de cáncer hematológico y al salto del 48% en ingresos impulsado por Mounjaro y Zepbound. Probab",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T16:30:22.462Z",
    "ticker": "AMZN",
@@ -7971,6 +7956,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió la resistencia de 3 meses en 1.97 y cotiza alcista sobre sus medias impulsada por IA y proyecciones para 2027. Plan: Mantener la posición actual en Amazon y destinar los 152.25 dólares restantes del aporte a SPY. Riesgo: Volatilidad de mercado y posible impacto por toma de ganancias institucional tras el rally reciente. Confianza: media",
    "radarTexto": "RADAR REPORTA: AMZN a US$ 1,99 MEP (+2,8% hoy, rompiendo resistencia de 3m). Confirmado: El papel cotiza alcista arriba de sus medias y acumula +7,1% en la semana impulsado por proyecciones positivas como favorita para 2027 y nuevos acuerdos de compr",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-22T16:30:35.408Z",
+   "ticker": "AMZN",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 1.98,
+   "rsi14": 61.3,
+   "message_id": 830,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sube por apuestas en IA y optimismo hacia 2027 pese a toparse con la resistencia de corto plazo. Plan: Mantener la posición actual sin sumar, con venta total si rompe a la baja el soporte relevante. Riesgo: Volatilidad por tomas de ganancias institucionales tras tocar techos técnicos. Confianza: media",
+   "radarTexto": "RADAR al habla. Lo que explica el movimiento según los titulares es probable: optimismo generalizado sobre Amazon como opción favorita para 2027 y apuestas en IA (como el acuerdo con Instinct), contrarrestado por ventas puntuales de fondos como ARK. ",
    "debatido": true
   }
  ]
