@@ -12,42 +12,14 @@
   "BABA:stop_ppc_20": "2026-12-11",
   "YPFD:stop_ppc_20": "2026-12-17",
   "AMZN:en_resistencia_3m": "2026-12-21",
-  "CRM:rompe_soporte_3m": "2026-12-21",
   "PANW:rsi_sobrecomprado": "2026-12-21",
   "MU:cruza_abajo_sma200": "2026-12-22",
   "MU:cae_fuerte": "2026-12-22",
-  "AVGO:en_resistencia_3m": "2026-12-22"
+  "AVGO:en_resistencia_3m": "2026-12-22",
+  "CRM:en_soporte_3m": "2026-12-22",
+  "PANW:rompe_resistencia_3m": "2026-12-22"
  },
  "log": [
-  {
-   "ts": "2026-11-16T14:45:26.943Z",
-   "ticker": "NFLX",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 1.37,
-   "rsi14": 39.56,
-   "message_id": 219,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca compra en soporte de 3 meses a 1.35 dólares MEP, absorbiendo el recorte publicitario para 2026. Plan: entrada US$ 1.37 · stop US$ 1.30 · objetivo US$ 1.70 Riesgo: Tendencia bajista de corto plazo y castigo operativo por menores ingresos proyectados. Confianza: baja",
-   "radarTexto": "RADAR reportando. NFLX a US$ 1,37 MEP, bajista (-0,6% hoy). Confirmado: recortó pronóstico de ingresos por publicidad para 2026 y las acciones cayeron a la mitad desde su pico de 2025. Probable: dudas sobre si la caída puede profundizarse hasta el 50",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-16T14:45:33.403Z",
-   "ticker": "PANW",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 6.7,
-   "rsi14": 37.62,
-   "message_id": 220,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-16T15:00:24.139Z",
    "ticker": "YPFD",
@@ -7966,6 +7938,38 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: VIGÍA indica mantener tras bajar 1,8% en zona de resistencia, equilibrado con fuertes catalizadores de IA y Nvidia. Plan: Mantener la posición actual en Broadcom sin sumar, con stop loss técnico en US$ 7,90. Riesgo: Toma de ganancias de corto plazo tras el rally semanal y volatilidad por cotizar cerca del techo técnico. Confianza: media",
    "radarTexto": "RADAR: AVGO bajó 1,8% operando en zona de resistencia de 3 meses. Confirmado por titulares: cruces comerciales con Nvidia y OpenAI, además de fuertes inversiones en IA de gigantes tecnológicos y un catalizador de Morgan Stanley. Probable: toma de gan",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-22T14:15:26.845Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 9.11,
+   "rsi14": 22.14,
+   "message_id": 824,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema rompió soporte de tres meses sin fundamentals negativos sólidos que justifiquen el castigo. Plan: entrada US$ 9,11 · stop US$ 8,50 · objetivo US$ 12,00 Riesgo: Muerte del modelo SaaS y presión fiscal al sector tecnológico profundicen la tendencia bajista actual. Confianza: media",
+   "radarTexto": "Titulares: Presión fiscal a líderes de IA y debate sobre el futuro del modelo SaaS. Probable: Ruido por posibles adquisiciones (Listen Labs por US$ 2B) y comparativas sectoriales con Adobe y Arista. Confirmado: No surge un hecho concreto reciente que",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-22T14:15:27.355Z",
+   "ticker": "PANW",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 10.44,
+   "rsi14": 71.14,
+   "message_id": 825,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Viga marca pausa tras romper resistencia y el RSI en 71 anticipa sobrecompra, a pesar de los anuncios alcistas de Wedbush e inteligencia artificial. Plan: Mantener posicion actual, stop loss dinamico en 8.92 bajo la media simple de 20 ruedas. Riesgo: Volatilidad alta de corto plazo por extension tecnica y toma de ganancias tras suba de 46 por ciento mensual. Confianza: media",
+   "radarTexto": "RADAR ALERTA PANW. Confirmado: Wedbush la eligió top pick para 2027 y expandió alianza con Cognizant en seguridad de IA. Probable: sube por su racha histórica en ciberseguridad impulsada por la amenaza de la IA.",
    "debatido": true
   }
  ]
