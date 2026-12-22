@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-21",
- "apertura": true,
+ "fecha": "2026-12-22",
+ "apertura": false,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -12,11 +12,7 @@
   "BABA:stop_ppc_20": "2026-12-11",
   "YPFD:stop_ppc_20": "2026-12-17",
   "AMZN:en_resistencia_3m": "2026-12-21",
-  "QQQ:cruza_arriba_sma200": "2026-12-21",
-  "PANW:rompe_resistencia_3m": "2026-12-21",
-  "CRM:en_soporte_3m": "2026-12-21",
   "AVGO:rompe_resistencia_3m": "2026-12-21",
-  "AVGO:en_resistencia_3m": "2026-12-21",
   "PFE:en_soporte_3m": "2026-12-21",
   "CRM:rompe_soporte_3m": "2026-12-21",
   "PANW:rsi_sobrecomprado": "2026-12-21"
