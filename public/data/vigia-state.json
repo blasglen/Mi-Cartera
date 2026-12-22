@@ -20,25 +20,10 @@
   "CRM:rompe_soporte_3m": "2026-12-22",
   "AMZN:rompe_resistencia_3m": "2026-12-22",
   "AMZN:en_resistencia_3m": "2026-12-22",
-  "SPY:cruza_abajo_sma200": "2026-12-22"
+  "SPY:cruza_abajo_sma200": "2026-12-22",
+  "PFE:en_soporte_3m": "2026-12-22"
  },
  "log": [
-  {
-   "ts": "2026-11-16T17:45:17.894Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 3.07,
-   "rsi14": 30.02,
-   "message_id": 225,
-   "analista": "VENTA PARCIAL",
-   "analistaTexto": "VEREDICTO: VENTA PARCIAL Por qué: Vigía marca venta por tendencia bajista y perforación de mínimos de seis meses, sin noticias que respalden a Galicia. Plan: Vender toda la posición de GGAL para simplificar cartera a menos del 1% y redirigir a tecnología. Riesgo: Volatilidad local y costo de oportunidad frente al crecimiento global de largo plazo. Confianza: media",
-   "radarTexto": "RADAR reportando. Los titulares no explican el movimiento bajista de GGAL. Probable contexto según los medios: el Merval venía de cortar bajas y registrar rebotes en una semana atravesada por la tensión electoral y el riesgo país en 830 puntos. Confi",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T17:45:18.297Z",
    "ticker": "BBAR",
@@ -7974,6 +7959,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca cruza abajo de SMA200 y castigo técnico por restricciones a chips de IA y aranceles. Plan: Vender el SPY actual a US$ 12,76, meter los US$ 253,75 netos de este mes y recomprar todo si cae un 25% hacia la zona de soporte de 9,60. Riesgo: Volatilidad regulatoria y extensión de la baja en tecnológicas por clima festivo. Confianza: media",
    "radarTexto": "RADAR REPORTE SPY Movimiento explicado por caídas en tecnológicas de IA ante restricciones a exportación de chips y nuevos aranceles a carbón anunciados por Trump. Confirmado: castigo a semiconductores y baja general por vientos regulatorios. Probabl",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-22T21:00:56.337Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 6.84,
+   "rsi14": 34.37,
+   "message_id": 834,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca compra en soporte de tres meses a 6,73 dólares y RADAR confirma acuerdo de patentes aunque persiste cautela por dividendos. Plan: entrada US$ 6,84 · stop US$ 6,45 · objetivo US$ 7,54 Riesgo: tendencia bajista de fondo y ruptura del soporte clave de seis meses. Confianza: media",
+   "radarTexto": "RADAR reportando. Los titulares muestran foco en disputas de patentes resueltas y dudas sobre la sustentabilidad de su dividendo, pero no explican el movimiento actual de la acción. Probable: cautela por rendimiento de dividendos y crecimiento futuro",
    "debatido": true
   }
  ]
