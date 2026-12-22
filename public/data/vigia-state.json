@@ -15,25 +15,10 @@
   "CRM:rompe_soporte_3m": "2026-12-21",
   "PANW:rsi_sobrecomprado": "2026-12-21",
   "MU:cruza_abajo_sma200": "2026-12-22",
-  "MU:cae_fuerte": "2026-12-22"
+  "MU:cae_fuerte": "2026-12-22",
+  "AVGO:en_resistencia_3m": "2026-12-22"
  },
  "log": [
-  {
-   "ts": "2026-11-16T14:45:26.731Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 3.65,
-   "rsi14": 30.86,
-   "message_id": 218,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca mínimo de 6 meses y tendencia bajista dura, sin noticias macro que justifiquen retener. Plan: Vender toda la posición en BBAR al precio actual de mercado para simplificar cartera y salir de Argentina. Riesgo: Rebote técnico por sobreventa extrema en RSI que no afecte la tendencia bajista de fondo. Confianza: media",
-   "radarTexto": "RADAR informando. Los titulares no explican el movimiento bajista de BBAR. Probable: contexto electoral y tasas locales. Confirmado: recompra global de acciones del BBVA en Europa y menciones genéricas de recomendación en la City.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T14:45:26.943Z",
    "ticker": "NFLX",
@@ -7965,6 +7950,22 @@
    "analista": "SEÑAL DE VENTA",
    "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta por quiebre de media de 200 y caída fuerte, y aunque RADAR habla de toma de ganancias sin fundamentos, el precio ya rompió soportes técnicos clave. Plan: Vender toda la posición en MU para simplificar cartera y no mantener activos bajo presión técnica. Riesgo: Vender en mínimo local si el rebote desde la zona de 150 dólares resulta ser un piso definitivo. Confianza: baja",
    "radarTexto": "RADAR: Los titulares confirman ventas masivas injustificadas y dudas sobre si su crecimiento es suficiente, a pesar de noticias positivas para 2027. Es probable que la baja responda a toma de ganancias, sin un detonante fundamental claro.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-22T13:45:28.902Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 10.39,
+   "rsi14": 63.16,
+   "message_id": 823,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: VIGÍA indica mantener tras bajar 1,8% en zona de resistencia, equilibrado con fuertes catalizadores de IA y Nvidia. Plan: Mantener la posición actual en Broadcom sin sumar, con stop loss técnico en US$ 7,90. Riesgo: Toma de ganancias de corto plazo tras el rally semanal y volatilidad por cotizar cerca del techo técnico. Confianza: media",
+   "radarTexto": "RADAR: AVGO bajó 1,8% operando en zona de resistencia de 3 meses. Confirmado por titulares: cruces comerciales con Nvidia y OpenAI, además de fuertes inversiones en IA de gigantes tecnológicos y un catalizador de Morgan Stanley. Probable: toma de gan",
    "debatido": true
   }
  ]
