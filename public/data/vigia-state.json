@@ -11,32 +11,16 @@
   "CRM:rsi_sobrevendido": "2026-12-09",
   "BABA:stop_ppc_20": "2026-12-11",
   "YPFD:stop_ppc_20": "2026-12-17",
-  "AMZN:en_resistencia_3m": "2026-12-21",
   "PANW:rsi_sobrecomprado": "2026-12-21",
   "MU:cruza_abajo_sma200": "2026-12-22",
   "MU:cae_fuerte": "2026-12-22",
   "AVGO:en_resistencia_3m": "2026-12-22",
   "CRM:en_soporte_3m": "2026-12-22",
   "PANW:rompe_resistencia_3m": "2026-12-22",
-  "CRM:rompe_soporte_3m": "2026-12-22"
+  "CRM:rompe_soporte_3m": "2026-12-22",
+  "AMZN:rompe_resistencia_3m": "2026-12-22"
  },
  "log": [
-  {
-   "ts": "2026-11-16T15:45:22.242Z",
-   "ticker": "SPY",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 13.17,
-   "rsi14": 45.54,
-   "message_id": 222,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel toca el soporte de 3 meses en 12.92 con RSI neutral de 45.54, absorbiendo la baja por la presión sobre Nvidia y los futuros. Plan: entrada US$ 13.17 · stop US$ 12.50 · objetivo US$ 13.72 Riesgo: Volatilidad de corto plazo por el contexto tecnológico y tensiones políticas en EE.UU. Confianza: media",
-   "radarTexto": "RADAR reportando. Confirmado por titulares: caída previa a los resultados de Nvidia, la presión de Scott Bessent sobre la compañía y la baja general de futuros. Probable: cautela por el inminente IPO de Anthropic y temores de una corrección mayor seg",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T15:45:22.910Z",
    "ticker": "LLY",
@@ -7971,6 +7955,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca ruptura de soporte y tendencia bajista, pero el RSI en sobreventa extrema compensa la caída y frena la venta por los sólidos fundamentos. Plan: entrada US$ 8.57 · stop US$ 8.00 · objetivo US$ 12.11 Riesgo: Alta volatilidad sectorial SaaS y posible sobreprecio en la compra de Listen Labs. Confianza: baja",
    "radarTexto": "RADAR reporta: CRM a US$ 9,09 MEP (-1,4% hoy, -38% interanual), rompiendo soporte de 3 meses por alerta VIGÍA y RSI en sobreventa extrema (22). Probable: temores sobre el sector SaaS y nueva presión impositiva sobre plataformas de IA. Confirmado: cha",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-22T15:15:29.000Z",
+   "ticker": "AMZN",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 1.99,
+   "rsi14": 61.53,
+   "message_id": 829,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió la resistencia de 3 meses en 1.97 y cotiza alcista sobre sus medias impulsada por IA y proyecciones para 2027. Plan: Mantener la posición actual en Amazon y destinar los 152.25 dólares restantes del aporte a SPY. Riesgo: Volatilidad de mercado y posible impacto por toma de ganancias institucional tras el rally reciente. Confianza: media",
+   "radarTexto": "RADAR REPORTA: AMZN a US$ 1,99 MEP (+2,8% hoy, rompiendo resistencia de 3m). Confirmado: El papel cotiza alcista arriba de sus medias y acumula +7,1% en la semana impulsado por proyecciones positivas como favorita para 2027 y nuevos acuerdos de compr",
    "debatido": true
   }
  ]
