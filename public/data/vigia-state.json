@@ -16,26 +16,10 @@
   "V:rompe_resistencia_3m": "2026-12-23",
   "AMZN:rompe_resistencia_3m": "2026-12-23",
   "CRM:en_soporte_3m": "2026-12-23",
-  "PANW:rompe_resistencia_3m": "2026-12-23"
+  "PANW:rompe_resistencia_3m": "2026-12-23",
+  "AMZN:en_resistencia_3m": "2026-12-23"
  },
  "log": [
-  {
-   "ts": "2026-11-16T18:45:21.101Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m",
-    "cae_fuerte"
-   ],
-   "precio": 3.03,
-   "rsi14": 29.12,
-   "message_id": 230,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de tres meses operando a 3,03 dólares en un contexto electoral adverso y tendencia bajista general. Plan: Vender toda la posición en GGAL para simplificar la cartera y bajar la exposición a Argentina; no hay precio de recompra previsto. Riesgo: Contagio bajista del panel líder argentino y volatilidad política local. Confianza: media",
-   "radarTexto": "RADAR reportando. Los titulares recientes no explican la caída de GGAL; solo mencionan un Merval mixto tras semanas difíciles, riesgo país en 830 puntos y elecciones sacudiendo activos. Lo confirmado: contexto electoral y tasas cediendo. Lo probable:",
-   "debatido": true
-  },
   {
    "ts": "2026-11-17T14:00:36.603Z",
    "ticker": "MELI",
@@ -7968,6 +7952,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Viga marca pausa tras romper resistencia y el RSI en 71.43 muestra sobrecompra, aunque el motor de inteligencia artificial y alianzas como Cognizant sostienen el impulso alcista a largo plazo. Plan: Mantener sin cambios la estructura actual y evaluar entrada con los dolares disponibles solo si consolida el quiebre. Riesgo: Correccion tecnica de corto plazo por la fuerte suba mensual del 48.5 por ciento y sobreextension",
    "radarTexto": "RADAR reportando. Confirmado: la suba se debe al impulso de la inteligencia artificial en ciberseguridad, nuevas alianzas estratégicas como la con Cognizant y su récord anual en bolsa. Probable: que el próximo catalizador sea el gasto federal en cibe",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-23T14:30:34.633Z",
+   "ticker": "AMZN",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 1.98,
+   "rsi14": 61.39,
+   "message_id": 839,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Cotiza testeando resistencia con tendencia alcista sólida y proyecciones de analistas a largo plazo. Plan: Mantener la posición actual en AMZN sin agregar hasta ver ruptura firme o corrección. Riesgo: Volatilidad de mercado y posible rechazo temporal en la zona de resistencia actual. Confianza: media",
+   "radarTexto": "RADAR informa: El movimiento alcista es probable por proyecciones positivas de analistas y medios para 2027 y compras a largo plazo, sin confirmación de nuevos factores operativos propios.",
    "debatido": true
   }
  ]
