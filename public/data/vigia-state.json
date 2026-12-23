@@ -16,27 +16,10 @@
   "CRM:rompe_soporte_3m": "2026-12-22",
   "AMZN:en_resistencia_3m": "2026-12-22",
   "SPY:cruza_abajo_sma200": "2026-12-22",
-  "PFE:en_soporte_3m": "2026-12-22"
+  "PFE:en_soporte_3m": "2026-12-22",
+  "V:rompe_resistencia_3m": "2026-12-23"
  },
  "log": [
-  {
-   "ts": "2026-11-16T17:45:18.297Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m",
-    "rsi_sobrevendido",
-    "cae_fuerte"
-   ],
-   "precio": 3.6,
-   "rsi14": 29.64,
-   "message_id": 226,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de 3,65 operando a 3,60 con riesgo país arriba de 840 puntos y tendencia bajista dura. Plan: Vender toda la posición en BBAR hoy mismo para simplificar y sacar exposición a Argentina. Riesgo: Volatilidad local y ruido electoral que sigan deprimiendo al sector financiero argentino. Confianza: baja",
-   "radarTexto": "RADAR reportando. Confirmado: la suba del riesgo país por encima de 840 puntos sacude a las acciones argentinas que caen fuerte, incluyendo a los bancos. Probable: el ruido electoral también presiona al mercado local, mientras en España BBVA anunció ",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T18:15:20.940Z",
    "ticker": "MELI",
@@ -7970,6 +7953,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca compra en soporte de tres meses a 6,73 dólares y RADAR confirma acuerdo de patentes aunque persiste cautela por dividendos. Plan: entrada US$ 6,84 · stop US$ 6,45 · objetivo US$ 7,54 Riesgo: tendencia bajista de fondo y ruptura del soporte clave de seis meses. Confianza: media",
    "radarTexto": "RADAR reportando. Los titulares muestran foco en disputas de patentes resueltas y dudas sobre la sustentabilidad de su dividendo, pero no explican el movimiento actual de la acción. Probable: cautela por rendimiento de dividendos y crecimiento futuro",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-23T13:30:33.395Z",
+   "ticker": "V",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 25.86,
+   "rsi14": 61.74,
+   "message_id": 835,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Viga marca pausa técnica tras romper resistencia y Radar confirma consumo navideño fuerte pero el precio está en máximos de seis meses. Plan: Mantener lo existente; stop loss si pierde la media de 20 ruedas en 25.08 dólares. Riesgo: Corrección de corto plazo por sobrecompra tras la suba reciente de la mano del RSI en 61. Confianza: media",
+   "radarTexto": "RADAR reportando. Confirmado: la suba la impulsaron el fuerte consumo navideño en EE.UU. con salto online y su buen desempeño frente a competidores. Probable: ayudaron reportes sólidos recientes y su liderazgo en crecimiento de dividendos dentro del ",
    "debatido": true
   }
  ]
