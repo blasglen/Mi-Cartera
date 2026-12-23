@@ -20,25 +20,10 @@
   "AVGO:en_resistencia_3m": "2026-12-23",
   "CEPU:rsi_sobrecomprado": "2026-12-23",
   "CEPU:sube_fuerte": "2026-12-23",
-  "SPY:cruza_arriba_sma200": "2026-12-23"
+  "SPY:cruza_arriba_sma200": "2026-12-23",
+  "QQQ:cruza_arriba_sma200": "2026-12-23"
  },
  "log": [
-  {
-   "ts": "2026-11-17T14:30:22.493Z",
-   "ticker": "LLY",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_resistencia_3m"
-   ],
-   "precio": 26.86,
-   "rsi14": 65.09,
-   "message_id": 234,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Cotiza en resistencia técnica tras un rally impulsado por obesidad, generando una toma de ganancias lógica. Plan: Mantener lo que ya tiene en cartera sin sumar nuevos nominales. Riesgo: Volatilidad de corto plazo y posible corrección si no rompe máximos. Confianza: media",
-   "radarTexto": "RADAR reporta: LLY cotiza a US$ 26,86 MEP y baja 1,9% hoy, tocando resistencia de 3 meses en zona de máximos. Confirmado por titulares: El movimiento responde a la euforia por su negocio de drogas para la obesidad que supera a la inteligencia artific",
-   "debatido": true
-  },
   {
    "ts": "2026-11-17T14:30:22.964Z",
    "ticker": "COST",
@@ -7971,6 +7956,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA da compra técnica por cruzar arriba la SMA200 a pesar de la baja temporal en tecnológicas por chips. Plan: entrada US$ 12,88 · stop US$ 11,89 · objetivo US$ 13,64 Riesgo: Volatilidad sectorial por restricciones a semiconductores y ajuste de calificación en Nvidia. Confianza: media",
    "radarTexto": "Confirmado por titulares: la baja del S&P 500 responde a restricciones a la exportación de chips y a la baja de calificación de Nvidia que arrastraron al sector tecnológico y frenaron el rally navideño. Probable: que esta presión en las tecnológicas ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-23T20:15:29.256Z",
+   "ticker": "QQQ",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 35.73,
+   "rsi14": 54.99,
+   "message_id": 846,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra por cruce al alza de la SMA200 respaldado por la entrada de Anthropic al índice. Plan: entrada US$ 35,73 · stop US$ 31,50 · objetivo US$ 39,70 Riesgo: Volatilidad de corto plazo por datos de inflación pendientes y rebalanceo del Nasdaq. Confianza: media",
+   "radarTexto": "RADAR: El movimiento del QQQ se explica por la entrada de Anthropic al Nasdaq 100 y el rebalanceo del índice, confirmado por Reuters e Invesco. Es probable que esto haya generado el reciente sell-off y la volatilidad en el corto plazo, a la espera de",
    "debatido": true
   }
  ]
