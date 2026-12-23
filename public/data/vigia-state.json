@@ -13,61 +13,12 @@
   "YPFD:stop_ppc_20": "2026-12-17",
   "PANW:rsi_sobrecomprado": "2026-12-21",
   "MU:cruza_abajo_sma200": "2026-12-22",
-  "CRM:rompe_soporte_3m": "2026-12-22",
-  "AMZN:en_resistencia_3m": "2026-12-22",
-  "SPY:cruza_abajo_sma200": "2026-12-22",
-  "PFE:en_soporte_3m": "2026-12-22",
-  "V:rompe_resistencia_3m": "2026-12-23"
+  "V:rompe_resistencia_3m": "2026-12-23",
+  "AMZN:rompe_resistencia_3m": "2026-12-23",
+  "CRM:en_soporte_3m": "2026-12-23",
+  "PANW:rompe_resistencia_3m": "2026-12-23"
  },
  "log": [
-  {
-   "ts": "2026-11-16T18:15:20.940Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 12.9,
-   "rsi14": 30.46,
-   "message_id": 227,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGIA marca rotura de soporte a 12,90 con tendencia bajista y sin noticias que justifiquen la caída. Plan: Vender todo MELI para simplificar cartera y salir de Argentina, redirigiendo esos fondos a crecimiento global. Riesgo: Vender en el mínimo del rango de 6 meses justo con RSI en zona de sobreventa rozando 30. Confianza: media",
-   "radarTexto": "RADAR reporta MELI a US$ 12,90 MEP (-2,6% hoy), rompiendo soporte de 3 meses y en tendencia bajista clara. Los titulares de los últimos días no explican el movimiento actual de precios; solo mencionan análisis generales de largo plazo y cobertura de ",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-16T18:15:21.567Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rsi_sobrevendido"
-   ],
-   "precio": 3.06,
-   "rsi14": 29.63,
-   "message_id": 228,
-   "analista": "VENTA PARCIAL",
-   "analistaTexto": "VEREDICTO: VENTA PARCIAL Por qué: RSI sobrevendido pero tendencia bajista profunda sin catalizador claro y con mandato de reducir exposición a Argentina. Plan: Vender el total de GGAL ya que representa menos del 1% de la cartera y no cumple la tesis de crecimiento global. Riesgo: Materializar pérdida en soporte clave de US$ 3,06 ante persistencia del sesgo político local. Confianza: Media",
-   "radarTexto": "RADAR informando. Los titulares no explican el movimiento específico de GGAL de hoy. Es probable que la baja esté vinculada a la volatilidad general por elecciones y al clima financiero reciente, aunque los medios solo destacan un rebote general del ",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-16T18:30:21.863Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 12.91,
-   "rsi14": 30.5,
-   "message_id": 229,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en zona de sobreventa a 30.5 tocando soporte de 3 meses en 13.04 sin noticias negativas fundamentales que justifiquen la baja. Plan: entrada US$ 12,91 · stop US$ 12,20 · objetivo US$ 16,00 Riesgo: Alta volatilidad por tendencia bajista de corto plazo y ruptura del piso de los 13 dólares. Confianza: media",
-   "radarTexto": "RADAR acá. Los titulares no explican la caída de hoy; son análisis generales, comparativas y menciones de largo plazo. Probable que baje por la tendencia bajista del papel, pero no hay un hecho puntual confirmado en las noticias.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-16T18:45:21.101Z",
    "ticker": "GGAL",
@@ -7969,6 +7920,54 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Viga marca pausa técnica tras romper resistencia y Radar confirma consumo navideño fuerte pero el precio está en máximos de seis meses. Plan: Mantener lo existente; stop loss si pierde la media de 20 ruedas en 25.08 dólares. Riesgo: Corrección de corto plazo por sobrecompra tras la suba reciente de la mano del RSI en 61. Confianza: media",
    "radarTexto": "RADAR reportando. Confirmado: la suba la impulsaron el fuerte consumo navideño en EE.UU. con salto online y su buen desempeño frente a competidores. Probable: ayudaron reportes sólidos recientes y su liderazgo en crecimiento de dividendos dentro del ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-23T13:45:25.678Z",
+   "ticker": "AMZN",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 2,
+   "rsi14": 62.43,
+   "message_id": 836,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió la resistencia de 3 meses en 1.97 y cotiza a 2.00 acompañado por fuerte optimismo de medios y analistas sobre su crecimiento. Plan: Mantener la posición actual en AMZN sin agregar capital, con stop loss técnico en el soporte de 1.76. Riesgo: Volatilidad del sector tecnológico y posible freno del mercado si se profundiza la baja del Nasdaq. Confianza: media",
+   "radarTexto": "RADAR reporta AMZN en US$ 2,00 MEP con suba de 1,6% diario y señal VIGÍA por ruptura de resistencia de 3 meses. Confirmado: los titulares muestran optimismo general de medios y analistas (Citi, Motley Fool) destacando a Amazon como gran acción de cre",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-23T13:45:26.093Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 9.05,
+   "rsi14": 21.7,
+   "message_id": 837,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en 21 sobre soporte técnico clave mientras el mercado castiga el año de la acción por ruido sectorial e inteligencia artificial. Plan: entrada US$ 9,05 · stop US$ 8,50 · objetivo US$ 12,00 Riesgo: Tendencia bajista profunda con medias móviles presionando a la baja. Confianza: baja",
+   "radarTexto": "RADAR al habla. Los titulares explican que CRM sufre su peor año desde 2022 y acumula caídas, con analistas divididos entre rebajas de calificación y la defensa de ejecutivos que ven una oportunidad histórica por la inteligencia artificial. Es probab",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-23T13:45:26.348Z",
+   "ticker": "PANW",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 10.47,
+   "rsi14": 71.43,
+   "message_id": 838,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Viga marca pausa tras romper resistencia y el RSI en 71.43 muestra sobrecompra, aunque el motor de inteligencia artificial y alianzas como Cognizant sostienen el impulso alcista a largo plazo. Plan: Mantener sin cambios la estructura actual y evaluar entrada con los dolares disponibles solo si consolida el quiebre. Riesgo: Correccion tecnica de corto plazo por la fuerte suba mensual del 48.5 por ciento y sobreextension",
+   "radarTexto": "RADAR reportando. Confirmado: la suba se debe al impulso de la inteligencia artificial en ciberseguridad, nuevas alianzas estratégicas como la con Cognizant y su récord anual en bolsa. Probable: que el próximo catalizador sea el gasto federal en cibe",
    "debatido": true
   }
  ]
