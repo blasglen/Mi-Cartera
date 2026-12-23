@@ -12,7 +12,6 @@
   "BABA:stop_ppc_20": "2026-12-11",
   "YPFD:stop_ppc_20": "2026-12-17",
   "PANW:rsi_sobrecomprado": "2026-12-21",
-  "MU:cruza_abajo_sma200": "2026-12-22",
   "V:rompe_resistencia_3m": "2026-12-23",
   "AMZN:rompe_resistencia_3m": "2026-12-23",
   "CRM:en_soporte_3m": "2026-12-23",
@@ -20,25 +19,10 @@
   "AMZN:en_resistencia_3m": "2026-12-23",
   "AVGO:en_resistencia_3m": "2026-12-23",
   "CEPU:rsi_sobrecomprado": "2026-12-23",
-  "CEPU:sube_fuerte": "2026-12-23"
+  "CEPU:sube_fuerte": "2026-12-23",
+  "SPY:cruza_arriba_sma200": "2026-12-23"
  },
  "log": [
-  {
-   "ts": "2026-11-17T14:00:37.524Z",
-   "ticker": "NFLX",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 1.34,
-   "rsi14": 36.49,
-   "message_id": 233,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte crítico de 1.34 perforando los 1.35 por ruido de ingresos publicitarios y recortes de Evercore. Plan: entrada US$ 1,34 · stop US$ 1,25 · objetivo US$ 1,75 Riesgo: Alta volatilidad por ruptura de medias móviles y castigo sectorial a mediano plazo. Confianza: baja",
-   "radarTexto": "Titulares: La baja al mínimo anual y a zona de soporte se explica por la revisión a la baja en la previsión de ingresos por publicidad para 2026 y la salida del papel de la lista de favoritos de Evercore. Probable: el desplome frente a máximos y la f",
-   "debatido": true
-  },
   {
    "ts": "2026-11-17T14:30:22.493Z",
    "ticker": "LLY",
@@ -7971,6 +7955,22 @@
    "analista": "VENTA PARCIAL",
    "analistaTexto": "VEREDICTO: VENTA PARCIAL Por qué: RSI en sobrecompra extrema (70) y rebote alcista puro en tendencia bajista de fondo, mientras el riesgo país amaga con repuntar. Plan: Vender CEPU entera para salir de Argentina, ya que pesa menos del 1% y no cumple la tesis de crecimiento global. Riesgo: Volatilidad local y riesgo regulatorio argentino. Confianza: baja",
    "radarTexto": "RADAR reportando. Confirmado: los titulares muestran que las acciones argentinas extienden su racha alcista y el riesgo país se ubica en torno a los 793-800 puntos. Probable: el avance de CEPU acompaña esta suba general del mercado local a pesar del ",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-23T16:45:25.185Z",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 12.88,
+   "rsi14": 52.59,
+   "message_id": 845,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA da compra técnica por cruzar arriba la SMA200 a pesar de la baja temporal en tecnológicas por chips. Plan: entrada US$ 12,88 · stop US$ 11,89 · objetivo US$ 13,64 Riesgo: Volatilidad sectorial por restricciones a semiconductores y ajuste de calificación en Nvidia. Confianza: media",
+   "radarTexto": "Confirmado por titulares: la baja del S&P 500 responde a restricciones a la exportación de chips y a la baja de calificación de Nvidia que arrastraron al sector tecnológico y frenaron el rally navideño. Probable: que esta presión en las tecnológicas ",
    "debatido": true
   }
  ]
