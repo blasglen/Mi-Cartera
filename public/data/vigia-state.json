@@ -21,22 +21,10 @@
   "CEPU:rsi_sobrecomprado": "2026-12-23",
   "CEPU:sube_fuerte": "2026-12-23",
   "SPY:cruza_arriba_sma200": "2026-12-23",
-  "QQQ:cruza_arriba_sma200": "2026-12-23"
+  "QQQ:cruza_arriba_sma200": "2026-12-23",
+  "AVGO:rompe_resistencia_3m": "2026-12-23"
  },
  "log": [
-  {
-   "ts": "2026-11-17T14:30:22.964Z",
-   "ticker": "COST",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "cruce_dorado"
-   ],
-   "precio": 24.47,
-   "rsi14": 77.63,
-   "message_id": 235,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-17T14:45:18.976Z",
    "ticker": "MELI",
@@ -7972,6 +7960,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Vigía da compra por cruce al alza de la SMA200 respaldado por la entrada de Anthropic al índice. Plan: entrada US$ 35,73 · stop US$ 31,50 · objetivo US$ 39,70 Riesgo: Volatilidad de corto plazo por datos de inflación pendientes y rebalanceo del Nasdaq. Confianza: media",
    "radarTexto": "RADAR: El movimiento del QQQ se explica por la entrada de Anthropic al Nasdaq 100 y el rebalanceo del índice, confirmado por Reuters e Invesco. Es probable que esto haya generado el reciente sell-off y la volatilidad en el corto plazo, a la espera de",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-23T20:45:25.873Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 10.81,
+   "rsi14": 66.01,
+   "message_id": 847,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió resistencia de tres meses con impulso alcista tras mejora de recomendación de Morgan Stanley. Plan: Mantener la posición actual en AVGO; vender si perfora la media de 50 ruedas en 9.16 dólares. Riesgo: RSI en zona exigida de 66 y volatilidad de corto plazo por subas recientes. Confianza: media",
+   "radarTexto": "RADAR ALERTA AVGO. Confirmado: suba impulsada por mejora a Compra de Morgan Stanley y fuerte apuesta de financiamiento. Probable: optimismo por su rol en semiconductores para 2027 a pesar de restricciones de exportación previas.",
    "debatido": true
   }
  ]
