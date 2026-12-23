@@ -2,7 +2,7 @@
  "mes": "2026-12",
  "spy": null,
  "libre": null,
- "resumenDia": "2026-12-22",
+ "resumenDia": "2026-12-23",
  "offset": 108194055,
  "cerrado": false,
  "sugeridoLibre": "PFE+AAPL",
@@ -89,7 +89,7 @@
  ],
  "regla": "Aporte base US$ 250 en 2026-11, +1.5% por mes compuesto; 40% a SPY, el resto solo ante una oportunidad excelente.",
  "verde": {
-  "spy": true,
+  "spy": false,
   "libre": false
  },
  "ultimoAviso": {},

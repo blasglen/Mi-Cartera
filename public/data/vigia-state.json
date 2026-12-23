@@ -18,26 +18,11 @@
   "CRM:en_soporte_3m": "2026-12-23",
   "PANW:rompe_resistencia_3m": "2026-12-23",
   "AMZN:en_resistencia_3m": "2026-12-23",
-  "AVGO:en_resistencia_3m": "2026-12-23"
+  "AVGO:en_resistencia_3m": "2026-12-23",
+  "CEPU:rsi_sobrecomprado": "2026-12-23",
+  "CEPU:sube_fuerte": "2026-12-23"
  },
  "log": [
-  {
-   "ts": "2026-11-17T14:00:37.228Z",
-   "ticker": "BABA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "stop_ppc_20",
-    "cae_fuerte"
-   ],
-   "precio": 10.32,
-   "rsi14": 32.48,
-   "message_id": 232,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta y el precio perforó soportes clave por controles de EE.UU. a tecnológicas chinas. Plan: Vender todo ahora mismo para simplificar y recomprar si rompe la resistencia de 15. Riesgo: Caída adicional por tensiones geopolíticas y desarme técnico profundo. Confianza: baja",
-   "radarTexto": "RADAR: BABA cae fuerte por nuevos controles de EE.UU. a chips y restricciones a tecnológicas chinas, además de una tormenta perfecta previa a su balance. Es probable que esto presione la acción, aunque los titulares no confirman el impacto exacto en ",
-   "debatido": true
-  },
   {
    "ts": "2026-11-17T14:00:37.524Z",
    "ticker": "NFLX",
@@ -7969,6 +7954,23 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Sube por OpenAI pero frena en resistencia por restricciones a China y litigio, aunque la tendencia de fondo sigue firme. Plan: Mantener lo que ya tiene de Broadcom sin sumar nuevos fondos este mes. Riesgo: Volatilidad alta por tensiones geopolíticas con China y posibles fallos judiciales adversos. Confianza: media",
    "radarTexto": "RADAR ALERTA CEDEARS: AVGO OPERA A US$ 10,71 MEP (+0,2% HOY, +33,7% EN EL MES) Y ESTÁ EN RESISTENCIA DE 3 MESES. CONFIRMADO POR TITULARES: EL PAPEL CAYÓ POR NUEVAS RESTRICCIONES A EXPORTACIONES DE CHIPS A CHINA (VOTO EN EL CONGRESO) Y UN LITIGIO DE P",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-23T15:15:26.984Z",
+   "ticker": "CEPU",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rsi_sobrecomprado",
+    "sube_fuerte"
+   ],
+   "precio": 1.32,
+   "rsi14": 70.48,
+   "message_id": 843,
+   "analista": "VENTA PARCIAL",
+   "analistaTexto": "VEREDICTO: VENTA PARCIAL Por qué: RSI en sobrecompra extrema (70) y rebote alcista puro en tendencia bajista de fondo, mientras el riesgo país amaga con repuntar. Plan: Vender CEPU entera para salir de Argentina, ya que pesa menos del 1% y no cumple la tesis de crecimiento global. Riesgo: Volatilidad local y riesgo regulatorio argentino. Confianza: baja",
+   "radarTexto": "RADAR reportando. Confirmado: los titulares muestran que las acciones argentinas extienden su racha alcista y el riesgo país se ubica en torno a los 793-800 puntos. Probable: el avance de CEPU acompaña esta suba general del mercado local a pesar del ",
    "debatido": true
   }
  ]
