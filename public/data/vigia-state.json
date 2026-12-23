@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-23",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -17,25 +17,10 @@
   "AMZN:rompe_resistencia_3m": "2026-12-23",
   "CRM:en_soporte_3m": "2026-12-23",
   "PANW:rompe_resistencia_3m": "2026-12-23",
-  "AMZN:en_resistencia_3m": "2026-12-23"
+  "AMZN:en_resistencia_3m": "2026-12-23",
+  "AVGO:en_resistencia_3m": "2026-12-23"
  },
  "log": [
-  {
-   "ts": "2026-11-17T14:00:36.603Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 12.91,
-   "rsi14": 30.53,
-   "message_id": 231,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte de seis meses con RSI en zona de sobreventa extrema, absorbiendo ventas de fondos mientras entra soporte institucional. Plan: entrada US$ 12,93 · stop US$ 12,00 · objetivo US$ 15,50 Riesgo: Alta volatilidad técnica con tendencia bajista de corto plazo y presión vendedora institucional. Confianza: media",
-   "radarTexto": "RADAR: MELI bajó 2,4% y toca mínimos de 6 meses (USD 12,93 MEP). Confirmado por titulares: caídas a nuevos pisos de 52 semanas y ventas de ciertos fondos (Spear Holdings). Probable: impacto de noticias mixtas donde conviven compras institucionales (M",
-   "debatido": true
-  },
   {
    "ts": "2026-11-17T14:00:37.228Z",
    "ticker": "BABA",
@@ -7968,6 +7953,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Cotiza testeando resistencia con tendencia alcista sólida y proyecciones de analistas a largo plazo. Plan: Mantener la posición actual en AMZN sin agregar hasta ver ruptura firme o corrección. Riesgo: Volatilidad de mercado y posible rechazo temporal en la zona de resistencia actual. Confianza: media",
    "radarTexto": "RADAR informa: El movimiento alcista es probable por proyecciones positivas de analistas y medios para 2027 y compras a largo plazo, sin confirmación de nuevos factores operativos propios.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-23T15:00:38.656Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 10.71,
+   "rsi14": 67.13,
+   "message_id": 842,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sube por OpenAI pero frena en resistencia por restricciones a China y litigio, aunque la tendencia de fondo sigue firme. Plan: Mantener lo que ya tiene de Broadcom sin sumar nuevos fondos este mes. Riesgo: Volatilidad alta por tensiones geopolíticas con China y posibles fallos judiciales adversos. Confianza: media",
+   "radarTexto": "RADAR ALERTA CEDEARS: AVGO OPERA A US$ 10,71 MEP (+0,2% HOY, +33,7% EN EL MES) Y ESTÁ EN RESISTENCIA DE 3 MESES. CONFIRMADO POR TITULARES: EL PAPEL CAYÓ POR NUEVAS RESTRICCIONES A EXPORTACIONES DE CHIPS A CHINA (VOTO EN EL CONGRESO) Y UN LITIGIO DE P",
    "debatido": true
   }
  ]
