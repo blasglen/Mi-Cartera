@@ -20280,6 +20280,327 @@
    ],
    "precio": 1.32,
    "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:32.769Z",
+   "fecha": "2026-12-24",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": "MANTENER",
+   "eventos": [
+    "rompe_soporte_3m",
+    "cruza_abajo_sma200",
+    "cae_fuerte"
+   ],
+   "precio": 14.15,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:33.354Z",
+   "fecha": "2026-12-24",
+   "ticker": "MELI",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": "SEÑAL DE VENTA",
+   "eventos": [
+    "en_soporte_3m",
+    "stop_ppc_20",
+    "minimo_6m",
+    "cae_fuerte"
+   ],
+   "precio": 11.62,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:33.905Z",
+   "fecha": "2026-12-24",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": "SEÑAL DE VENTA",
+   "eventos": [
+    "rompe_soporte_3m",
+    "cruza_abajo_sma200",
+    "minimo_6m",
+    "cae_fuerte"
+   ],
+   "precio": 11.24,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:34.493Z",
+   "fecha": "2026-12-24",
+   "ticker": "TSM",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": "MANTENER",
+   "eventos": [
+    "rompe_soporte_3m",
+    "stop_ppc_20",
+    "minimo_6m",
+    "cae_fuerte"
+   ],
+   "precio": 35.22,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:34.776Z",
+   "fecha": "2026-12-24",
+   "ticker": "YPFD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "stop_ppc_30",
+    "cae_fuerte"
+   ],
+   "precio": 3.45,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:38.447Z",
+   "fecha": "2026-12-24",
+   "ticker": "GOOGL",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rompe_soporte_3m",
+    "stop_ppc_20",
+    "minimo_6m",
+    "cae_fuerte"
+   ],
+   "precio": 4.61,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:38.719Z",
+   "fecha": "2026-12-24",
+   "ticker": "CEPU",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "stop_ppc_20",
+    "cae_fuerte"
+   ],
+   "precio": 1.13,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:39.259Z",
+   "fecha": "2026-12-24",
+   "ticker": "AMZN",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rompe_soporte_3m",
+    "cruza_abajo_sma200",
+    "cae_fuerte"
+   ],
+   "precio": 1.73,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:39.531Z",
+   "fecha": "2026-12-24",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "cruza_abajo_sma200",
+    "cae_fuerte"
+   ],
+   "precio": 9.28,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:39.803Z",
+   "fecha": "2026-12-24",
+   "ticker": "LLY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rsi_sobrevendido",
+    "cae_fuerte"
+   ],
+   "precio": 21.93,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:44.204Z",
+   "fecha": "2026-12-24",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rompe_soporte_3m",
+    "rsi_sobrevendido",
+    "cae_fuerte"
+   ],
+   "precio": 6.1,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:45.060Z",
+   "fecha": "2026-12-24",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rompe_soporte_3m",
+    "minimo_6m",
+    "cae_fuerte"
+   ],
+   "precio": 15.78,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:45.333Z",
+   "fecha": "2026-12-24",
+   "ticker": "AMD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "cruza_abajo_sma200",
+    "cae_fuerte"
+   ],
+   "precio": 43.67,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:45.894Z",
+   "fecha": "2026-12-24",
+   "ticker": "BABA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rompe_soporte_3m",
+    "rsi_sobrevendido",
+    "stop_ppc_30",
+    "minimo_6m",
+    "cae_fuerte"
+   ],
+   "precio": 8.63,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:46.226Z",
+   "fecha": "2026-12-24",
+   "ticker": "AAPL",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rompe_soporte_3m",
+    "rsi_sobrevendido",
+    "cruza_abajo_sma200",
+    "cae_fuerte"
+   ],
+   "precio": 15.72,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:49.625Z",
+   "fecha": "2026-12-24",
+   "ticker": "TSLA",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "en_soporte_3m",
+    "cruza_abajo_sma200",
+    "cae_fuerte"
+   ],
+   "precio": 23.9,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:49.909Z",
+   "fecha": "2026-12-24",
+   "ticker": "UBER",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rompe_soporte_3m",
+    "rsi_sobrevendido",
+    "cae_fuerte"
+   ],
+   "precio": 28.1,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:50.353Z",
+   "fecha": "2026-12-24",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rompe_soporte_3m",
+    "cae_fuerte"
+   ],
+   "precio": 7.91,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:50.628Z",
+   "fecha": "2026-12-24",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rompe_soporte_3m",
+    "rsi_sobrevendido",
+    "cae_fuerte"
+   ],
+   "precio": 4.32,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-24T18:45:50.903Z",
+   "fecha": "2026-12-24",
+   "ticker": "COST",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "rsi_sobrevendido",
+    "cruza_abajo_sma200",
+    "cae_fuerte"
+   ],
+   "precio": 20,
+   "resultado": {}
   }
  ],
  "precios": {
@@ -21461,46 +21782,46 @@
    "V": 25.84
   },
   "2026-12-24": {
-   "SPY": 12.96,
-   "BBAR": 3.52,
-   "ORCL": 41.94,
-   "PANW": 10.52,
-   "MU": 159.71,
-   "NVDA": 6.2,
-   "AMD": 50.34,
-   "BMA": 6.28,
-   "COST": 23.06,
-   "MA": 21.72,
-   "ABNB": 12.93,
-   "MELI": 13.39,
-   "META": 32.21,
-   "YPFD": 3.97,
-   "CEPU": 1.3,
-   "VIST": 18.19,
-   "GGAL": 3.35,
-   "AVGO": 10.7,
-   "QQQ": 35.71,
-   "TSM": 40.6,
-   "AMZN": 1.99,
-   "LLY": 25.28,
-   "TSLA": 27.55,
-   "AAPL": 18.12,
-   "BABA": 9.95,
-   "NFLX": 1.44,
-   "GOOGL": 5.32,
-   "SNOW": 10.44,
-   "CRM": 9.12,
-   "ADBE": 4.98,
-   "UBER": 32.39,
-   "PFE": 7.03,
-   "MSFT": 16.32,
-   "V": 26.06
+   "SPY": 11.24,
+   "BBAR": 3.06,
+   "ORCL": 36.38,
+   "PANW": 9.13,
+   "MU": 138.54,
+   "NVDA": 5.38,
+   "AMD": 43.67,
+   "BMA": 5.44,
+   "COST": 20,
+   "MA": 18.84,
+   "ABNB": 11.21,
+   "MELI": 11.62,
+   "META": 27.94,
+   "YPFD": 3.45,
+   "CEPU": 1.13,
+   "VIST": 15.78,
+   "GGAL": 2.91,
+   "AVGO": 9.28,
+   "QQQ": 30.98,
+   "TSM": 35.22,
+   "AMZN": 1.73,
+   "LLY": 21.93,
+   "TSLA": 23.9,
+   "AAPL": 15.72,
+   "BABA": 8.63,
+   "NFLX": 1.25,
+   "GOOGL": 4.61,
+   "SNOW": 9.05,
+   "CRM": 7.91,
+   "ADBE": 4.32,
+   "UBER": 28.1,
+   "PFE": 6.1,
+   "MSFT": 14.15,
+   "V": 22.6
   }
  },
  "ultimoResumen": "2026-12-18",
  "resumen": {
-  "actualizado": "2026-12-24T18:30:32.408Z",
-  "senales": 671,
+  "actualizado": "2026-12-24T18:46:20.520Z",
+  "senales": 691,
   "porVeredicto": {
    "SEÑAL DE COMPRA": {
     "1": {

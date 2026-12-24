@@ -5,7 +5,7 @@
  "resumenDia": "2026-12-24",
  "offset": 108194055,
  "cerrado": false,
- "sugeridoLibre": "PFE+AAPL",
+ "sugeridoLibre": "LLY+COST",
  "privado": -5575931272,
  "plan": [
   {
@@ -89,18 +89,17 @@
  ],
  "regla": "Aporte base US$ 250 en 2026-11, +1.5% por mes compuesto; 40% a SPY, el resto solo ante una oportunidad excelente.",
  "verde": {
-  "spy": false,
-  "libre": false
+  "spy": true,
+  "libre": true
  },
  "ultimoAviso": {},
  "elegido": {
-  "ticker": "PFE+AAPL",
+  "ticker": "LLY+COST",
   "partes": [
-   "PFE",
-   "AAPL"
+   "LLY",
+   "COST"
   ],
-  "nombre": "PFE + AAPL (US$ 76,13 c/u)",
-  "desde": "2026-12-17",
-  "sumado": "2026-12-17"
+  "nombre": "LLY + COST (US$ 76,13 c/u)",
+  "desde": "2026-12-24"
  }
 }
