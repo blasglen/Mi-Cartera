@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-24",
- "apertura": false,
+ "apertura": true,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -20,25 +20,10 @@
   "AVGO:rompe_resistencia_3m": "2026-12-23",
   "QQQ:cruza_arriba_sma200": "2026-12-24",
   "PFE:cruza_arriba_sma200": "2026-12-24",
-  "MA:rompe_resistencia_3m": "2026-12-24"
+  "MA:rompe_resistencia_3m": "2026-12-24",
+  "META:rsi_sobrecomprado": "2026-12-24"
  },
  "log": [
-  {
-   "ts": "2026-11-17T14:45:19.904Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 19.61,
-   "rsi14": 29.66,
-   "message_id": 240,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de tres meses con RSI en zona de sobreventa, castigada por el ruido local y externo sin problemas operativos propios. Plan: Mantener la posición actual de VIST y destinar los US$ 150 restantes del aporte a tecnología global. Riesgo: Profundización del riesgo país argentino y arrastre bajista generalizado en Wall Street. Confianza: media",
-   "radarTexto": "RADAR informando. Confirmado por titulares: caída generalizada de acciones argentinas, suba del dólar y riesgo país arriba de 850 puntos. Probable: el derrumbe de VIST responde a este contexto local adverso y de caída en Wall Street, sin menciones es",
-   "debatido": true
-  },
   {
    "ts": "2026-11-17T14:45:26.434Z",
    "ticker": "PANW",
@@ -7974,6 +7959,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca pausa técnica tras romper resistencia por consumo navideño récord, sugiriendo esperar un retroceso menor. Plan: Mantener posición actual; activar venta total si pierde soporte clave de SMA50 en US$ 20,53 por regla de simplificación. Riesgo: Volatilidad de corto plazo por sobrecompra leve tras el rally minorista. Confianza: media",
    "radarTexto": "RADAR: El alza se explica por el buen rendimiento frente al mercado y el consumo navideño en EE.UU. Confirmado: suba por encima de competidores y ventas minoristas con fuerte gasto tecnológico (SpendingPulse). Probable: optimismo por crecimiento de d",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-24T14:45:27.724Z",
+   "ticker": "META",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rsi_sobrecomprado"
+   ],
+   "precio": 32.86,
+   "rsi14": 70.28,
+   "message_id": 852,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sigue la tendencia alcista apoyada por monetización en IA, aunque el RSI sobrecomprado y la cercanía a resistencia exigen prudencia. Plan: Mantener lo que tiene en META, con stop loss dinámico en US$ 27.31 alineado a la media de 200 ruedas. Riesgo: Corrección técnica de corto plazo por sobrecompra y posibles multas regulatorias en Europa. Confianza: media",
+   "radarTexto": "RADAR al habla. Confirmado: Meta vive su mejor diciembre desde 2013 y avanza hacia el techo de su rango impulsada por movidas de monetización en IA. Probable: El mercado de opciones y las multas de la UE en TikTok influyen, mientras los analistas deb",
    "debatido": true
   }
  ]
