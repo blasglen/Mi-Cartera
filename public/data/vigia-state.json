@@ -14,47 +14,15 @@
   "PANW:rsi_sobrecomprado": "2026-12-21",
   "V:rompe_resistencia_3m": "2026-12-23",
   "AMZN:rompe_resistencia_3m": "2026-12-23",
-  "CRM:en_soporte_3m": "2026-12-23",
   "PANW:rompe_resistencia_3m": "2026-12-23",
   "CEPU:rsi_sobrecomprado": "2026-12-23",
   "SPY:cruza_arriba_sma200": "2026-12-23",
   "AVGO:rompe_resistencia_3m": "2026-12-23",
-  "QQQ:cruza_arriba_sma200": "2026-12-24"
+  "QQQ:cruza_arriba_sma200": "2026-12-24",
+  "PFE:cruza_arriba_sma200": "2026-12-24",
+  "MA:rompe_resistencia_3m": "2026-12-24"
  },
  "log": [
-  {
-   "ts": "2026-11-17T14:45:19.299Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.9,
-   "rsi14": 25.77,
-   "message_id": 238,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte crítico de 3,90 USD con RSI sobrevendido, aguantando pese al ruido político y el riesgo país en 840 puntos. Plan: Mantener la posición actual, vender si pierde el soporte de 3,90 USD para simplificar y sacar Argentina. Riesgo: Alto por volatilidad local, juicios adversos y tendencia bajista general de activos argentinos. Confianza: baja",
-   "radarTexto": "RADAR reporta: YPFD cae a US$ 3,90 MEP (-3,1% hoy) por desplome general de activos argentinos y suba del riesgo país sobre 840 puntos, con impacto por un juicio adverso. Es probable que también pese la pérdida de valor de mercado y el ruido político ",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-17T14:45:19.595Z",
-   "ticker": "GOOGL",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m",
-    "cae_fuerte"
-   ],
-   "precio": 5.17,
-   "rsi14": 35.42,
-   "message_id": 239,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte de tres meses con RSI en zona de sobreventa y ruido externo sin fundamento real. Plan: entrada US$ 5,17 · stop US$ 4,80 · objetivo US$ 6,40 Riesgo: Alta volatilidad técnica de corto plazo y ruptura del soporte crítico. Confianza: media",
-   "radarTexto": "RADAR: Los titulares no explican la caída de hoy. Es probable que se hable de dudas sobre su financiamiento, la transición de fundadores y una calificación neutral de UBS, pero no hay un gatillo confirmado para el desplome.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-17T14:45:19.904Z",
    "ticker": "VIST",
@@ -7974,6 +7942,38 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca compra técnica tras cruzar la SMA200 y el rebote por la entrada de Anthropic al índice. Plan: entrada US$ 35,99 · stop US$ 31,52 · objetivo US$ 39,70 Riesgo: volatilidad del sector tecnológico y posibles ajustes de portafolio por el rebalanceo. Confianza: media",
    "radarTexto": "RADAR reportando. Confirmado por titulares: Anthropic entró al Nasdaq 100 reemplazando a CoreWeave, lo que generó alta volatilidad, una caída inicial y un posterior rebote del 10 por ciento. Probable: el desarme y posterior desbloqueo de acciones y s",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-24T14:15:23.278Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 7.07,
+   "rsi14": 43.75,
+   "message_id": 849,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: rebota tras compra del CEO Bourla y cruza al alza la media de 200 ruedas. Plan: entrada US$ 7,07 · stop US$ 6,70 · objetivo US$ 8,10 Riesgo: volatilidad sectorial y baja de corto plazo si rompe soportes. Confianza: media",
+   "radarTexto": "RADAR: PFE sube 3,4% a US$ 7,07 MEP, apoyada en la compra de acciones por parte de su CEO Bourla por US$ 1M y cobertura por dividendos. Probable: impulso por expectativa en el mercado de GLP-1 hacia 2027 y resolución de litigios de patentes con Enant",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-24T14:15:23.726Z",
+   "ticker": "MA",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 21.86,
+   "rsi14": 62.39,
+   "message_id": 850,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGÍA marca pausa técnica tras romper resistencia por consumo navideño récord, sugiriendo esperar un retroceso menor. Plan: Mantener posición actual; activar venta total si pierde soporte clave de SMA50 en US$ 20,53 por regla de simplificación. Riesgo: Volatilidad de corto plazo por sobrecompra leve tras el rally minorista. Confianza: media",
+   "radarTexto": "RADAR: El alza se explica por el buen rendimiento frente al mercado y el consumo navideño en EE.UU. Confirmado: suba por encima de competidores y ventas minoristas con fuerte gasto tecnológico (SpendingPulse). Probable: optimismo por crecimiento de d",
    "debatido": true
   }
  ]
