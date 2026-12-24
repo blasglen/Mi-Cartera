@@ -17,39 +17,14 @@
   "PANW:rompe_resistencia_3m": "2026-12-23",
   "CEPU:rsi_sobrecomprado": "2026-12-23",
   "SPY:cruza_arriba_sma200": "2026-12-23",
-  "AVGO:rompe_resistencia_3m": "2026-12-23",
   "QQQ:cruza_arriba_sma200": "2026-12-24",
   "PFE:cruza_arriba_sma200": "2026-12-24",
   "MA:rompe_resistencia_3m": "2026-12-24",
-  "META:rsi_sobrecomprado": "2026-12-24"
+  "META:rsi_sobrecomprado": "2026-12-24",
+  "AVGO:en_resistencia_3m": "2026-12-24",
+  "CRM:en_soporte_3m": "2026-12-24"
  },
  "log": [
-  {
-   "ts": "2026-11-17T14:45:26.434Z",
-   "ticker": "PANW",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 6.59,
-   "rsi14": 36.42,
-   "message_id": 241,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-17T14:45:27.024Z",
-   "ticker": "COST",
-   "enCartera": false,
-   "veredicto": "ESPERAR",
-   "eventos": [
-    "rompe_resistencia_3m"
-   ],
-   "precio": 24.76,
-   "rsi14": 79.17,
-   "message_id": 242,
-   "debatido": "salteado (límite por corrida)"
-  },
   {
    "ts": "2026-11-17T15:00:24.265Z",
    "ticker": "YPFD",
@@ -7975,6 +7950,38 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Sigue la tendencia alcista apoyada por monetización en IA, aunque el RSI sobrecomprado y la cercanía a resistencia exigen prudencia. Plan: Mantener lo que tiene en META, con stop loss dinámico en US$ 27.31 alineado a la media de 200 ruedas. Riesgo: Corrección técnica de corto plazo por sobrecompra y posibles multas regulatorias en Europa. Confianza: media",
    "radarTexto": "RADAR al habla. Confirmado: Meta vive su mejor diciembre desde 2013 y avanza hacia el techo de su rango impulsada por movidas de monetización en IA. Probable: El mercado de opciones y las multas de la UE en TikTok influyen, mientras los analistas deb",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-24T15:15:45.104Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 10.79,
+   "rsi14": 65.91,
+   "message_id": 854,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sube por el chip Jalapeño y Morgan Stanley aunque está en resistencia técnica. Plan: Mantener lo que ya tiene en Broadcom sin sumar ahora. Riesgo: Toma de ganancias tras romper máximos de corto plazo y venta de insiders. Confianza: media",
+   "radarTexto": "RADAR reporta: AVGO sube a US$ 10,79 MEP (+34,7% mensual) por el impulso del chip Jalapeño y el respaldo alcista de Morgan Stanley. Confirmado: Michael Burry la ve como ganadora y el CEO Hock E Tan vendió US$ 17 millones; es probable que compita fuer",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-24T15:15:45.744Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 9.09,
+   "rsi14": 24.39,
+   "message_id": 855,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en 24 y apoyo en soporte de tres meses con castigo anual del cuarenta por ciento, a pesar de dudas sobre IA frente a competidores. Plan: entrada US$ 9,09 · stop US$ 8,50 · objetivo US$ 14,00 Riesgo: Tendencia bajista consolidada bajo todas las medias móviles con fuerte castigo sectorial. Confianza: media",
+   "radarTexto": "RADAR informando. Los titulares confirman que CRM sufre su peor año desde 2022 y bajo rendimiento frente a competidores, mientras analistas debaten si está barata y la comparan con Adobe en IA. Es probable que la baja genere oportunidades a largo pla",
    "debatido": true
   }
  ]
