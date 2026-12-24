@@ -23,26 +23,10 @@
   "AVGO:rompe_resistencia_3m": "2026-12-24",
   "MU:cruce_muerte": "2026-12-24",
   "AMZN:en_resistencia_3m": "2026-12-24",
-  "QQQ:cruce_muerte": "2026-12-24"
+  "QQQ:cruce_muerte": "2026-12-24",
+  "CEPU:rsi_sobrecomprado": "2026-12-24"
  },
  "log": [
-  {
-   "ts": "2026-11-17T15:15:18.874Z",
-   "ticker": "ORCL",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m",
-    "cae_fuerte"
-   ],
-   "precio": 41.19,
-   "rsi14": 41.29,
-   "message_id": 247,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Cotiza cerca del soporte de tres meses tras una baja injustificada por ruido de mercado sobre su deuda de IA. Plan: entrada US$ 41,19 · stop US$ 38,50 · objetivo US$ 52,00 Riesgo: Alta volatilidad sectorial y posible persistencia de la tendencia bajista de corto plazo. Confianza: baja",
-   "radarTexto": "RADAR: ORCL cayó 7,4% hoy. Confirmado por titulares: stress del mercado por su infraestructura de IA financiada con deuda y dudas sobre su balance. Probable: movimientos del fondo Apaloosa (Burry salió de puts pero sigue bajista en el sector y apunta",
-   "debatido": true
-  },
   {
    "ts": "2026-11-17T15:15:19.135Z",
    "ticker": "SNOW",
@@ -7983,6 +7967,22 @@
    "analista": "ESPERAR",
    "analistaTexto": "VEREDICTO: ESPERAR Por qué: Viga marca cruce de muerte y sin noticias recientes que avalen suba, el tecnico manda cautela. Plan: entrada US$ 34,64 · stop US$ 31,52 · objetivo US$ 39,70 Riesgo: Volatilidad alta del sector tech y senales tecnicas bajistas cruzadas sin historial previo. Confianza: baja",
    "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-24T17:00:33.787Z",
+   "ticker": "CEPU",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rsi_sobrecomprado"
+   ],
+   "precio": 1.32,
+   "rsi14": 70.44,
+   "message_id": 860,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: RSI sobrecomprado en 70 y rebote alcista vigente aunque la tendencia de fondo sigue siendo bajista. Plan: Mantener CEPU evaluando salida total si perfora el soporte operativo para simplificar la cartera local. Riesgo: Volatilidad local y riesgo país elevado que pueden revertir el reciente impulso alcista. Confianza: media",
+   "radarTexto": "Acá RADAR. Lo confirmado por los titulares es la suba del riesgo país cerca de los 800 puntos y la extensión de la racha alcista de las acciones argentinas. Lo probable es que este impulso local traccione al Merval. No hay datos en las noticias que e",
    "debatido": true
   }
  ]
