@@ -13,67 +13,19 @@
   "YPFD:stop_ppc_20": "2026-12-17",
   "PANW:rsi_sobrecomprado": "2026-12-21",
   "V:rompe_resistencia_3m": "2026-12-23",
-  "AMZN:rompe_resistencia_3m": "2026-12-23",
   "PANW:rompe_resistencia_3m": "2026-12-23",
-  "CEPU:rsi_sobrecomprado": "2026-12-23",
-  "SPY:cruza_arriba_sma200": "2026-12-23",
   "QQQ:cruza_arriba_sma200": "2026-12-24",
   "PFE:cruza_arriba_sma200": "2026-12-24",
   "MA:rompe_resistencia_3m": "2026-12-24",
   "META:rsi_sobrecomprado": "2026-12-24",
   "AVGO:en_resistencia_3m": "2026-12-24",
   "CRM:en_soporte_3m": "2026-12-24",
-  "AVGO:rompe_resistencia_3m": "2026-12-24"
+  "AVGO:rompe_resistencia_3m": "2026-12-24",
+  "MU:cruce_muerte": "2026-12-24",
+  "AMZN:en_resistencia_3m": "2026-12-24",
+  "QQQ:cruce_muerte": "2026-12-24"
  },
  "log": [
-  {
-   "ts": "2026-11-17T15:00:24.781Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 19.45,
-   "rsi14": 29.08,
-   "message_id": 244,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta y RSI en 29.08 confirma debilidad extrema, sin noticias recientes que justifiquen el desplome. Plan: Vender toda la posición en VIST por debajo del 1% y rotar esos dólares al remanente de US$ 150 del aporte mensual a tecnología global. Riesgo: Mala ejecución en la salida y perder un rebote técnico de corto plazo desde el mínimo de 6 meses. Confianza: media",
-   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-17T15:00:25.030Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.05,
-   "rsi14": 29.42,
-   "message_id": 245,
-   "analista": "VENTA PARCIAL",
-   "analistaTexto": "VEREDICTO: VENTA PARCIAL Por qué: GGAL rompió soporte técnico en 3,05 con tendencia bajista y riesgo país arriba de 850, contradiciendo el mantenimiento de Vigía. Plan: Vender toda la posición actual de GGAL para limpiar riesgo argentino y simplificar la cartera a menos del 1%. Riesgo: Volatilidad local y caída sostenida del sector financiero argentino. Confianza: media",
-   "radarTexto": "RADAR reportando. Los titulares confirman mercados locales en rojo, suba del dólar y riesgo país arriba de 850 puntos por un contexto externo bajista. Es probable que esto golpee al Merval, aunque los medios también destacan optimismo de brokers y Wa",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-17T15:15:18.392Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 3.02,
-   "rsi14": 28.74,
-   "message_id": 246,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió el soporte de 3,08 con un RSI de 28,74 en sobreventa, en sintonía con el salto del riesgo país por encima de 850 puntos. Plan: Vender toda la posición actual de GGAL para simplificar cartera y bajar exposición a Argentina, sin recompra prevista. Riesgo: Profundización de la caída por compresión de múltiplos locales y arrastre regional bajista. Confianza: media",
-   "radarTexto": "RADAR reportando. GGAL perforó soporte a US$ 3,02 en MEP (-5,1% hoy, -19,2% en el mes) con RSI de 28,74 en zona de sobreventa. Confirmado por titulares: mercados en rojo, caída general de acciones y bonos argentinos, y suba del riesgo país por encima",
-   "debatido": true
-  },
   {
    "ts": "2026-11-17T15:15:18.874Z",
    "ticker": "ORCL",
@@ -7983,6 +7935,54 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió resistencia de 10,69 dólares impulsada por el respaldo de Burry y Morgan Stanley al chip Jalapeño, pese a estar cerca de sobrecompra con RSI en 66. Plan: Mantener la posición actual en Broadcom sin agregar capital y vender si perfora el soporte de 9,82 dólares. Riesgo: Exposición al sector tecnológico, volatilidad alta y posibles restricciones a exportaciones que frenen el rally de IA. Confianza: media",
    "radarTexto": "RADAR reportando. AVGO salta impulsada por respaldos de Morgan Stanley y Michael Burry, quienes la ven como ganadora frente a Nvidia y elogian su chip Jalapeño (confirmado). Es probable que este optimismo por IA haya gatillado la ruptura de resistenc",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-24T16:30:46.815Z",
+   "ticker": "MU",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "cruce_muerte"
+   ],
+   "precio": 162.91,
+   "rsi14": 51.06,
+   "message_id": 857,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca cruce de muerte y el papel está en tendencia bajista con dudas sobre la ciclicidad de las memorias. Plan: Vender toda la posición en MU, destinar los 101,5 dólares obligatorios a SPY y el resto a otro activo tecnológico global; recomprarías si rompe al alza la media de 200 o cerca del soporte de 122. Riesgo: Alta volatilidad y caídas adicionales si se confirma el colapso de ganancias del sector. Conf",
+   "radarTexto": "RADAR: MU opera a US$ 162,91 con leve suba diaria pero baja semanal, en tendencia bajista con cruce de muerte y soporte clave lejos. Confirmado por titulares: temor a colapso de ganancias, dudas por la ciclicidad de memorias y contratos a 7 años. Pro",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-24T16:30:47.455Z",
+   "ticker": "AMZN",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_resistencia_3m"
+   ],
+   "precio": 2,
+   "rsi14": 63.3,
+   "message_id": 858,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Sube con fuerza apoyada en medias móviles pero topó con resistencia de tres meses sin noticias frescas que justifiquen romperla ya. Plan: Mantener lo que tiene en Amazon y usar el nuevo aporte para comprar SPY y diversificar crecimiento. Riesgo: Corrección técnica de corto plazo por estar cerca de zona de resistencia y con RSI exigido. Confianza: media",
+   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-24T16:30:47.763Z",
+   "ticker": "QQQ",
+   "enCartera": false,
+   "veredicto": "NO COMPRAR",
+   "eventos": [
+    "cruce_muerte"
+   ],
+   "precio": 36.1,
+   "rsi14": 56.93,
+   "message_id": 859,
+   "analista": "ESPERAR",
+   "analistaTexto": "VEREDICTO: ESPERAR Por qué: Viga marca cruce de muerte y sin noticias recientes que avalen suba, el tecnico manda cautela. Plan: entrada US$ 34,64 · stop US$ 31,52 · objetivo US$ 39,70 Riesgo: Volatilidad alta del sector tech y senales tecnicas bajistas cruzadas sin historial previo. Confianza: baja",
+   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
    "debatido": true
   }
  ]
