@@ -20126,6 +20126,20 @@
      "acierto": null
     }
    }
+  },
+  {
+   "ts": "2026-12-24T13:30:35.070Z",
+   "fecha": "2026-12-24",
+   "ticker": "QQQ",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 35.99,
+   "resultado": {}
   }
  ],
  "precios": {
@@ -21307,13 +21321,13 @@
    "V": 25.84
   },
   "2026-12-24": {
-   "SPY": 12.94,
+   "SPY": 12.93,
    "BBAR": 3.58,
    "ORCL": 41.52,
-   "PANW": 10.46,
-   "MU": 162.68,
+   "PANW": 10.51,
+   "MU": 162.35,
    "NVDA": 6.18,
-   "AMD": 51.05,
+   "AMD": 51.09,
    "BMA": 6.28,
    "COST": 22.99,
    "MA": 21.5,
@@ -21323,30 +21337,30 @@
    "YPFD": 3.97,
    "CEPU": 1.32,
    "VIST": 18.1,
-   "GGAL": 3.39,
+   "GGAL": 3.4,
    "AVGO": 10.8,
-   "QQQ": 35.7,
+   "QQQ": 35.99,
    "TSM": 40.89,
-   "AMZN": 1.99,
+   "AMZN": 2,
    "LLY": 25.05,
    "TSLA": 27.7,
    "AAPL": 18.09,
    "BABA": 9.98,
-   "NFLX": 1.42,
-   "GOOGL": 5.28,
+   "NFLX": 1.43,
+   "GOOGL": 5.29,
    "SNOW": 10.3,
    "CRM": 9.03,
    "ADBE": 4.91,
    "UBER": 32.3,
    "PFE": 6.96,
-   "MSFT": 16.15,
+   "MSFT": 16.46,
    "V": 25.84
   }
  },
  "ultimoResumen": "2026-12-18",
  "resumen": {
-  "actualizado": "2026-12-24T13:15:28.991Z",
-  "senales": 660,
+  "actualizado": "2026-12-24T13:30:46.373Z",
+  "senales": 661,
   "porVeredicto": {
    "SEÑAL DE COMPRA": {
     "1": {

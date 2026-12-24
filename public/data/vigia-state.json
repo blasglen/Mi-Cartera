@@ -18,24 +18,10 @@
   "PANW:rompe_resistencia_3m": "2026-12-23",
   "CEPU:rsi_sobrecomprado": "2026-12-23",
   "SPY:cruza_arriba_sma200": "2026-12-23",
-  "AVGO:rompe_resistencia_3m": "2026-12-23"
+  "AVGO:rompe_resistencia_3m": "2026-12-23",
+  "QQQ:cruza_arriba_sma200": "2026-12-24"
  },
  "log": [
-  {
-   "ts": "2026-11-17T14:45:18.976Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 12.89,
-   "rsi14": 30.39,
-   "message_id": 237,
-   "analistaTexto": "Hoy no pude pensar: la IA gratuita no respondió (cupo agotado o error). Vuelvo en la próxima corrida.",
-   "radarTexto": "RADAR alerta: MELI perforó soporte y toca mínimos por presión vendedora institucional (confirmado: venta de Spear Holdings). Como probable, el mercado ignora temporalmente compras de Michael Burry y la visión positiva de analistas.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-17T14:45:19.299Z",
    "ticker": "YPFD",
@@ -7972,6 +7958,22 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió resistencia de tres meses con impulso alcista tras mejora de recomendación de Morgan Stanley. Plan: Mantener la posición actual en AVGO; vender si perfora la media de 50 ruedas en 9.16 dólares. Riesgo: RSI en zona exigida de 66 y volatilidad de corto plazo por subas recientes. Confianza: media",
    "radarTexto": "RADAR ALERTA AVGO. Confirmado: suba impulsada por mejora a Compra de Morgan Stanley y fuerte apuesta de financiamiento. Probable: optimismo por su rol en semiconductores para 2027 a pesar de restricciones de exportación previas.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-24T13:30:35.070Z",
+   "ticker": "QQQ",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200"
+   ],
+   "precio": 35.99,
+   "rsi14": 56.24,
+   "message_id": 848,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: VIGÍA marca compra técnica tras cruzar la SMA200 y el rebote por la entrada de Anthropic al índice. Plan: entrada US$ 35,99 · stop US$ 31,52 · objetivo US$ 39,70 Riesgo: volatilidad del sector tecnológico y posibles ajustes de portafolio por el rebalanceo. Confianza: media",
+   "radarTexto": "RADAR reportando. Confirmado por titulares: Anthropic entró al Nasdaq 100 reemplazando a CoreWeave, lo que generó alta volatilidad, una caída inicial y un posterior rebote del 10 por ciento. Probable: el desarme y posterior desbloqueo de acciones y s",
    "debatido": true
   }
  ]
