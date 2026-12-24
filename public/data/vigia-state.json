@@ -22,25 +22,10 @@
   "MA:rompe_resistencia_3m": "2026-12-24",
   "META:rsi_sobrecomprado": "2026-12-24",
   "AVGO:en_resistencia_3m": "2026-12-24",
-  "CRM:en_soporte_3m": "2026-12-24"
+  "CRM:en_soporte_3m": "2026-12-24",
+  "AVGO:rompe_resistencia_3m": "2026-12-24"
  },
  "log": [
-  {
-   "ts": "2026-11-17T15:00:24.265Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 3.88,
-   "rsi14": 25.55,
-   "message_id": 243,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de tres meses con el papel en mínimos de seis meses a 3,88 dólares por la suba del riesgo país y ruidos legales, marcando tendencia bajista total. Plan: Vender toda la posición de YPFD hoy para simplificar cartera y salir de Argentina, y reasignar esos fondos a crecimiento global; no hay precio de recompra previsto. Riesgo: Volatilidad local extrema y persistencia de juicios internacionales que si",
-   "radarTexto": "RADAR al habla. El desplome responde a la caída general de activos argentinos con riesgo país arriba de 840 puntos y a la pérdida de US$ 8.000 millones de valor de mercado (confirmado); como probable, influyen la apelación por el juicio con Burford y",
-   "debatido": true
-  },
   {
    "ts": "2026-11-17T15:00:24.781Z",
    "ticker": "VIST",
@@ -7982,6 +7967,22 @@
    "analista": "SEÑAL DE COMPRA",
    "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en 24 y apoyo en soporte de tres meses con castigo anual del cuarenta por ciento, a pesar de dudas sobre IA frente a competidores. Plan: entrada US$ 9,09 · stop US$ 8,50 · objetivo US$ 14,00 Riesgo: Tendencia bajista consolidada bajo todas las medias móviles con fuerte castigo sectorial. Confianza: media",
    "radarTexto": "RADAR informando. Los titulares confirman que CRM sufre su peor año desde 2022 y bajo rendimiento frente a competidores, mientras analistas debaten si está barata y la comparan con Adobe en IA. Es probable que la baja genere oportunidades a largo pla",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-24T16:15:27.273Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 10.82,
+   "rsi14": 66.11,
+   "message_id": 856,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió resistencia de 10,69 dólares impulsada por el respaldo de Burry y Morgan Stanley al chip Jalapeño, pese a estar cerca de sobrecompra con RSI en 66. Plan: Mantener la posición actual en Broadcom sin agregar capital y vender si perfora el soporte de 9,82 dólares. Riesgo: Exposición al sector tecnológico, volatilidad alta y posibles restricciones a exportaciones que frenen el rally de IA. Confianza: media",
+   "radarTexto": "RADAR reportando. AVGO salta impulsada por respaldos de Morgan Stanley y Michael Burry, quienes la ven como ganadora frente a Nvidia y elogian su chip Jalapeño (confirmado). Es probable que este optimismo por IA haya gatillado la ruptura de resistenc",
    "debatido": true
   }
  ]
