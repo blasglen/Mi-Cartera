@@ -20962,6 +20962,188 @@
      "acierto": false
     }
    }
+  },
+  {
+   "ts": "2026-12-25T16:30:26.166Z",
+   "fecha": "2026-12-25",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 14.15,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-25T16:30:26.571Z",
+   "fecha": "2026-12-25",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 11.24,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-25T16:30:26.833Z",
+   "fecha": "2026-12-25",
+   "ticker": "TSM",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 35.22,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-25T16:30:27.051Z",
+   "fecha": "2026-12-25",
+   "ticker": "GOOGL",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.61,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-25T16:30:27.273Z",
+   "fecha": "2026-12-25",
+   "ticker": "AMZN",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 1.73,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-25T16:30:31.642Z",
+   "fecha": "2026-12-25",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 6.1,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-25T16:30:32.046Z",
+   "fecha": "2026-12-25",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 15.78,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-25T16:30:32.267Z",
+   "fecha": "2026-12-25",
+   "ticker": "BABA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 8.63,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-25T16:30:32.486Z",
+   "fecha": "2026-12-25",
+   "ticker": "QQQ",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 30.98,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-25T16:30:32.719Z",
+   "fecha": "2026-12-25",
+   "ticker": "AAPL",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 15.72,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-25T16:30:37.066Z",
+   "fecha": "2026-12-25",
+   "ticker": "UBER",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 28.1,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-25T16:30:37.475Z",
+   "fecha": "2026-12-25",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 7.91,
+   "resultado": {}
+  },
+  {
+   "ts": "2026-12-25T16:30:37.747Z",
+   "fecha": "2026-12-25",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "sombra": false,
+   "analista": null,
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.32,
+   "resultado": {}
   }
  ],
  "precios": {
@@ -22217,8 +22399,8 @@
  },
  "ultimoResumen": "2026-12-18",
  "resumen": {
-  "actualizado": "2026-12-25T16:15:25.983Z",
-  "senales": 691,
+  "actualizado": "2026-12-25T16:31:16.874Z",
+  "senales": 704,
   "porVeredicto": {
    "SEÑAL DE COMPRA": {
     "1": {

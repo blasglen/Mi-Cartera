@@ -9,260 +9,36 @@
   "BMA:en_soporte_3m": "2026-11-11",
   "NVDA:stop_ppc_30": "2026-12-03",
   "CRM:rsi_sobrevendido": "2026-12-09",
-  "MU:cruce_muerte": "2026-12-24",
-  "QQQ:cruce_muerte": "2026-12-24",
-  "MSFT:rompe_soporte_3m": "2026-12-24",
-  "MSFT:cruza_abajo_sma200": "2026-12-24",
-  "MSFT:cae_fuerte": "2026-12-24",
   "MELI:en_soporte_3m": "2026-12-24",
   "MELI:stop_ppc_20": "2026-12-24",
-  "MELI:minimo_6m": "2026-12-24",
-  "MELI:cae_fuerte": "2026-12-24",
-  "SPY:rompe_soporte_3m": "2026-12-24",
-  "SPY:cruza_abajo_sma200": "2026-12-24",
-  "SPY:minimo_6m": "2026-12-24",
-  "SPY:cae_fuerte": "2026-12-24",
-  "TSM:rompe_soporte_3m": "2026-12-24",
   "TSM:stop_ppc_20": "2026-12-24",
-  "TSM:minimo_6m": "2026-12-24",
-  "TSM:cae_fuerte": "2026-12-24",
   "YPFD:stop_ppc_30": "2026-12-24",
-  "YPFD:cae_fuerte": "2026-12-24",
-  "GOOGL:rompe_soporte_3m": "2026-12-24",
   "GOOGL:stop_ppc_20": "2026-12-24",
-  "GOOGL:minimo_6m": "2026-12-24",
-  "GOOGL:cae_fuerte": "2026-12-24",
   "CEPU:stop_ppc_20": "2026-12-24",
-  "CEPU:cae_fuerte": "2026-12-24",
-  "AMZN:rompe_soporte_3m": "2026-12-24",
-  "AMZN:cruza_abajo_sma200": "2026-12-24",
-  "AMZN:cae_fuerte": "2026-12-24",
-  "AVGO:cruza_abajo_sma200": "2026-12-24",
-  "AVGO:cae_fuerte": "2026-12-24",
   "LLY:rsi_sobrevendido": "2026-12-24",
-  "LLY:cae_fuerte": "2026-12-24",
-  "PFE:rompe_soporte_3m": "2026-12-24",
   "PFE:rsi_sobrevendido": "2026-12-24",
-  "PFE:cae_fuerte": "2026-12-24",
-  "VIST:rompe_soporte_3m": "2026-12-24",
-  "VIST:minimo_6m": "2026-12-24",
-  "VIST:cae_fuerte": "2026-12-24",
-  "AMD:cruza_abajo_sma200": "2026-12-24",
-  "AMD:cae_fuerte": "2026-12-24",
-  "BABA:rompe_soporte_3m": "2026-12-24",
   "BABA:rsi_sobrevendido": "2026-12-24",
   "BABA:stop_ppc_30": "2026-12-24",
-  "BABA:minimo_6m": "2026-12-24",
-  "BABA:cae_fuerte": "2026-12-24",
-  "AAPL:rompe_soporte_3m": "2026-12-24",
   "AAPL:rsi_sobrevendido": "2026-12-24",
-  "AAPL:cruza_abajo_sma200": "2026-12-24",
-  "AAPL:cae_fuerte": "2026-12-24",
   "TSLA:en_soporte_3m": "2026-12-24",
-  "TSLA:cruza_abajo_sma200": "2026-12-24",
-  "TSLA:cae_fuerte": "2026-12-24",
-  "UBER:rompe_soporte_3m": "2026-12-24",
   "UBER:rsi_sobrevendido": "2026-12-24",
-  "UBER:cae_fuerte": "2026-12-24",
-  "CRM:rompe_soporte_3m": "2026-12-24",
-  "CRM:cae_fuerte": "2026-12-24",
-  "ADBE:rompe_soporte_3m": "2026-12-24",
   "ADBE:rsi_sobrevendido": "2026-12-24",
-  "ADBE:cae_fuerte": "2026-12-24",
   "COST:rsi_sobrevendido": "2026-12-24",
-  "COST:cruza_abajo_sma200": "2026-12-24",
-  "COST:cae_fuerte": "2026-12-24"
+  "MSFT:en_soporte_3m": "2026-12-25",
+  "SPY:en_soporte_3m": "2026-12-25",
+  "TSM:en_soporte_3m": "2026-12-25",
+  "GOOGL:en_soporte_3m": "2026-12-25",
+  "AMZN:en_soporte_3m": "2026-12-25",
+  "PFE:en_soporte_3m": "2026-12-25",
+  "VIST:en_soporte_3m": "2026-12-25",
+  "BABA:en_soporte_3m": "2026-12-25",
+  "QQQ:en_soporte_3m": "2026-12-25",
+  "AAPL:en_soporte_3m": "2026-12-25",
+  "UBER:en_soporte_3m": "2026-12-25",
+  "CRM:en_soporte_3m": "2026-12-25",
+  "ADBE:en_soporte_3m": "2026-12-25"
  },
  "log": [
-  {
-   "ts": "2026-11-18T14:45:24.404Z",
-   "ticker": "LLY",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_resistencia_3m"
-   ],
-   "precio": 26.88,
-   "rsi14": 65.15,
-   "message_id": 269,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-18T14:45:24.844Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 18.9,
-   "rsi14": 27.31,
-   "message_id": 270,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-18T14:45:25.100Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rsi_sobrevendido"
-   ],
-   "precio": 3,
-   "rsi14": 28.83,
-   "message_id": 271,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-18T14:45:25.350Z",
-   "ticker": "QQQ",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 34.93,
-   "rsi14": 38.93,
-   "message_id": 272,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-18T14:45:25.580Z",
-   "ticker": "NFLX",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 1.33,
-   "rsi14": 36,
-   "message_id": 273,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-18T14:45:29.949Z",
-   "ticker": "ORCL",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 40.5,
-   "rsi14": 40.02,
-   "message_id": 274,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-18T14:45:30.368Z",
-   "ticker": "CRM",
-   "enCartera": false,
-   "veredicto": "NO COMPRAR",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 11.11,
-   "rsi14": 28.6,
-   "message_id": 275,
-   "debatido": "salteado (límite por corrida)"
-  },
-  {
-   "ts": "2026-11-18T15:00:23.962Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 12.84,
-   "rsi14": 29.99,
-   "message_id": 276,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte de tres meses con RSI en zona de sobreventa y castigo por rotación sectorial sin noticias bajistas propias. Plan: entrada US$ 12,84 · stop US$ 11,50 · objetivo US$ 17,33 Riesgo: Volatilidad del sector tecnológico y ruptura del soporte local que invalide el rebote técnico. Confianza: media",
-   "radarTexto": "RADAR informa: La baja responde a la tendencia general del mercado sin un gatillo bajista directo en los titulares. Es probable que el castigo mensual refleje rotación de cartera o corrección sectorial, mientras que está confirmado el interés alcista",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T15:00:24.565Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.54,
-   "rsi14": 30.21,
-   "message_id": 277,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Está tocando el soporte de 3,48 dólares con un RSI en sobreventa de 30, aguantando en un mercado local volátil con riesgo país en 855 puntos. Plan: Mantener lo que ya tiene en BBAR; vender toda la posición si pierde el soporte de 3,48 dólares para cumplir tu regla de simplificar y bajar exposición a Argentina. Riesgo: Alto, tendencia totalmente bajista debajo de todas las medias móviles y exposición a la inestabilidad",
-   "radarTexto": "RADAR INFORMANDO Confirmado por titulares: La Bolsa porteña registró altibajos con caídas fuertes y una posterior recuperación superior al 2%, en un contexto de riesgo país en 855 puntos y dólar en alza. Probable: La volatilidad local y recompras int",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T15:15:17.765Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 12.69,
-   "rsi14": 29.03,
-   "message_id": 278,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de 3 meses con tendencia bajista y malos comparativos, pese a la compra de Burry. Plan: Vender todo MELI para simplificar cartera y no retener posiciones chicas con tesis rota. Riesgo: Vender en sobreventa (RSI 29) si el mercado reacciona rápido al respaldo institucional. Confianza: baja",
-   "radarTexto": "RADAR reportando. MELI cayó 1,8% hoy y rompió su soporte de 3 meses en USD 12,69 con tendencia bajista y RSI en sobreventa. Probable: ajuste de precio tras recortes de targets y comparativas con Shopify y Booking. Confirmado por titulares: Michael Bu",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T15:15:18.173Z",
-   "ticker": "NVDA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 6.82,
-   "rsi14": 20.12,
-   "message_id": 279,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca quiebre de soporte técnico y el rumor de salida del CEO genera incertidumbre directiva pese a buenos balances. Plan: Vender toda la posición en NVDA para simplificar cartera y reasignar capital a tecnología global sin riesgo local. Riesgo: Volatilidad extrema por rumores de liderazgo y pérdida de tendencia de mediano plazo. Confianza: media",
-   "radarTexto": "RADAR al habla. Confirmado por titulares: reportó buenos resultados (earnings beat) que impulsaron alzas en el sector, pero hay turbulencias por un escándalo y rumores sobre la salida de Jensen Huang como CEO. Probable: la fuerte caída mensual respon",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T15:15:18.395Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rsi_sobrevendido"
-   ],
-   "precio": 3.5,
-   "rsi14": 28.46,
-   "message_id": 280,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: RSI sobrevendido en 28 respalda rebote técnico, pese a la presión bajista del mercado local y el riesgo país en 855. Plan: Mantener la posición actual de BBAR sin agregar capital; vender toda la posición si perfora el soporte de 3,48 dólares. Riesgo: Alto por volatilidad cambiaria local y tendencia bajista general debajo de las medias móviles. Confianza: baja",
-   "radarTexto": "RADAR reportando. Los titulares confirman una fuerte caída reciente de la Bolsa (-4,9%) y suba del riesgo país a 855 puntos por tensión cambiaria. Es probable que la baja arrastre al sector financiero, aunque el contexto local se cruza con fuertes ap",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T15:15:18.614Z",
-   "ticker": "ADBE",
-   "enCartera": false,
-   "veredicto": "NO COMPRAR",
-   "eventos": [
-    "en_soporte_3m",
-    "cruza_abajo_sma200",
-    "cae_fuerte"
-   ],
-   "precio": 5.55,
-   "rsi14": 42.28,
-   "message_id": 281,
-   "analista": "ESPERAR",
-   "analistaTexto": "VEREDICTO: ESPERAR Por qué: VIGIA marca no comprar por tendencia bajista y quiebre de medias, aunque la baja de hoy es por mercado y Burry acumuló. Plan: entrada US$ 5.46 · stop US$ 5.20 · objetivo US$ 6.90 Riesgo: Volatilidad alta en soporte con tendencia de fondo bajista. Confianza: baja",
-   "radarTexto": "RADAR: ADBE se hunde 6,8% hoy por ventas generales. Probable: pesa la baja previa a pesar de la compra reportada de Michael Burry. Confirmado: no hay otros factores en las noticias.",
-   "debatido": true
-  },
   {
    "ts": "2026-11-18T15:30:20.101Z",
    "ticker": "META",
@@ -8017,6 +7793,187 @@
    "precio": 20,
    "rsi14": 27.51,
    "message_id": 888,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-25T16:30:26.166Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 14.15,
+   "rsi14": 30.59,
+   "message_id": 892,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Toca soporte de tres meses con RSI en zona de sobreventa extrema, mientras afuera hay rebote técnico tras toma de ganancias. Plan: entrada US$ 14,15 · stop US$ 12,00 · objetivo US$ 17,30 Riesgo: Volatilidad alta y tendencia bajista de corto plazo que puede perforar mínimos. Confianza: media",
+   "radarTexto": "Acá RADAR. Los titulares internacionales muestran rebotes recientes y análisis sobre su desempeño anual, pero no explican la caída mensual del CEDEAR ni la baja del 7,1% en la semana. Confirmado por noticias: rebote internacional de corto plazo; prob",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-25T16:30:26.571Z",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 11.24,
+   "rsi14": 31.25,
+   "message_id": 893,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel toca soporte estricto de tres meses en 11.24 con RSI sobrevendido cerca de 31, absorbiendo el ruido geopolítico de chips entre EE.UU. y China. Plan: entrada US$ 101.50 · stop US$ 10.50 · objetivo US$ 13.00 Riesgo: Volatilidad bajista de corto plazo si las tecnológicas grandes profundizan las pérdidas por tensiones comerciales. Confianza: media",
+   "radarTexto": "RADAR Informa. Confirmado por titulares: Cierre al alza en Nochebuena por optimismo comercial y suba de megacaps, aunque persiste la presión bajista de las grandes tecnológicas y la tensión de chips EE.UU.-China que nubla el rally navideño. Probable:",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-25T16:30:26.833Z",
+   "ticker": "TSM",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 35.22,
+   "rsi14": 34.99,
+   "message_id": 894,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: TSM está tocando soporte crítico de tres meses con RSI en zona de sobreventa y el respaldo fuerte de las compras de Cathie Wood. Plan: entrada US$ 35,22 · stop US$ 32,50 · objetivo US$ 46,00 Riesgo: Caída adicional del sector tecnológico o tensiones geopolíticas en Taiwán que fuercen un corte de pérdidas. Confianza: media",
+   "radarTexto": "Radar al habla. Confirmado: Cathie Wood compró millones en TSM y ARK aumentó su posición un 20 por ciento. Probable: el desplome semanal refleja presión general de mercado y márgenes, pese a las sólidas ventas récord y la apuesta fuerte al chip de 2n",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-25T16:30:27.051Z",
+   "ticker": "GOOGL",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.61,
+   "rsi14": 36.3,
+   "message_id": 895,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rebote técnico exacto en soporte de 3 meses con RSI sobrevendido y validación fundamental de valor en IA. Plan: entrada US$ 4.61 · stop US$ 4.30 · objetivo US$ 6.40 Riesgo: Tendencia bajista macro y posible ruptura de mínimos si profundiza la corrección tecnológica. Confianza: media",
+   "radarTexto": "RADAR informando. Rebote desde mínimos anuales impulsado por valoraciones baratas tras fuertes caídas y apuestas alcistas en IA. Confirmado: la baja acumulada y el rebote en soporte. Probable: oportunidades de compra por valor implícito en SpaceX y A",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-25T16:30:27.273Z",
+   "ticker": "AMZN",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 1.73,
+   "rsi14": 38.32,
+   "message_id": 896,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-25T16:30:31.642Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 6.1,
+   "rsi14": 24.38,
+   "message_id": 897,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-25T16:30:32.046Z",
+   "ticker": "VIST",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 15.78,
+   "rsi14": 30.2,
+   "message_id": 898,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-25T16:30:32.267Z",
+   "ticker": "BABA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 8.63,
+   "rsi14": 29.28,
+   "message_id": 899,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-25T16:30:32.486Z",
+   "ticker": "QQQ",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 30.98,
+   "rsi14": 34.87,
+   "message_id": 900,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-25T16:30:32.719Z",
+   "ticker": "AAPL",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 15.72,
+   "rsi14": 29.6,
+   "message_id": 901,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-25T16:30:37.066Z",
+   "ticker": "UBER",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 28.1,
+   "rsi14": 28.19,
+   "message_id": 902,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-25T16:30:37.475Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 7.91,
+   "rsi14": 15.89,
+   "message_id": 903,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-25T16:30:37.747Z",
+   "ticker": "ADBE",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m"
+   ],
+   "precio": 4.32,
+   "rsi14": 29.11,
+   "message_id": 904,
    "debatido": "salteado (límite por corrida)"
   }
  ]
