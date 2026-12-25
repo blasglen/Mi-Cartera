@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T00:03:48.818Z",
+ "updatedAt": "2026-12-25T13:00:32.078Z",
  "modo": "en vivo (horario de mercado)",
  "moneda": "USD",
  "nota": "Precios en DÓLARES MEP: precio BYMA en pesos / dólar MEP de cada día (mismo criterio que Balanz). Bonos por 1 VN. Cripto en USD. RSI de Wilder 14 ruedas. Rango 6m = últimas 126 ruedas.",
@@ -51,9 +51,9 @@
    "dia": {
     "maximo": 3.47,
     "minimo": 3.42,
-    "cierre_anterior": 3.43,
+    "cierre_anterior": 3.45,
     "volumen_ars": 1290265350,
-    "actualizado": "2026-12-24T15:14:02.4232283-03:00"
+    "actualizado": "2026-12-24T15:14:02.423"
    }
   },
   "AMD": {
@@ -91,9 +91,9 @@
    "dia": {
     "maximo": 44.75,
     "minimo": 43.58,
-    "cierre_anterior": 44.02,
+    "cierre_anterior": 43.67,
     "volumen_ars": 365594000,
-    "actualizado": "2026-12-24T15:00:02.3056034-03:00"
+    "actualizado": "2026-12-24T15:00:02.307"
    }
   },
   "CEPU": {
@@ -131,9 +131,9 @@
    "dia": {
     "maximo": 1.18,
     "minimo": 1.13,
-    "cierre_anterior": 1.14,
+    "cierre_anterior": 1.13,
     "volumen_ars": 325198167,
-    "actualizado": "2026-12-24T15:00:04.2005172-03:00"
+    "actualizado": "2026-12-24T15:00:04.2"
    }
   },
   "TSM": {
@@ -171,9 +171,9 @@
    "dia": {
     "maximo": 35.71,
     "minimo": 35.12,
-    "cierre_anterior": 35.26,
+    "cierre_anterior": 35.22,
     "volumen_ars": 275485925,
-    "actualizado": "2026-12-24T15:00:01.939341-03:00"
+    "actualizado": "2026-12-24T15:00:01.94"
    }
   },
   "BABA": {
@@ -211,9 +211,9 @@
    "dia": {
     "maximo": 8.72,
     "minimo": 8.61,
-    "cierre_anterior": 8.61,
+    "cierre_anterior": 8.63,
     "volumen_ars": 31524310,
-    "actualizado": "2026-12-24T15:00:02.281224-03:00"
+    "actualizado": "2026-12-24T15:00:02.28"
    }
   },
   "GOOGL": {
@@ -251,9 +251,9 @@
    "dia": {
     "maximo": 4.61,
     "minimo": 4.55,
-    "cierre_anterior": 4.55,
+    "cierre_anterior": 4.61,
     "volumen_ars": 3059119145,
-    "actualizado": "2026-12-24T15:00:00.5775037-03:00"
+    "actualizado": "2026-12-24T15:00:00.577"
    }
   },
   "MSFT": {
@@ -291,9 +291,9 @@
    "dia": {
     "maximo": 14.19,
     "minimo": 14.04,
-    "cierre_anterior": 13.92,
+    "cierre_anterior": 14.15,
     "volumen_ars": 614675260,
-    "actualizado": "2026-12-24T15:09:38.341293-03:00"
+    "actualizado": "2026-12-24T15:09:38.34"
    }
   },
   "PFE": {
@@ -331,9 +331,9 @@
    "dia": {
     "maximo": 6.11,
     "minimo": 6,
-    "cierre_anterior": 6,
+    "cierre_anterior": 6.1,
     "volumen_ars": 31808350,
-    "actualizado": "2026-12-24T15:00:01.7036251-03:00"
+    "actualizado": "2026-12-24T15:00:01.703"
    }
   },
   "MELI": {
@@ -371,9 +371,9 @@
    "dia": {
     "maximo": 11.69,
     "minimo": 11.46,
-    "cierre_anterior": 11.47,
+    "cierre_anterior": 11.62,
     "volumen_ars": 706912290,
-    "actualizado": "2026-12-24T15:00:01.2639699-03:00"
+    "actualizado": "2026-12-24T15:00:01.263"
    }
   },
   "META": {
@@ -411,9 +411,9 @@
    "dia": {
     "maximo": 28.19,
     "minimo": 27.6,
-    "cierre_anterior": 27.67,
+    "cierre_anterior": 27.94,
     "volumen_ars": 622571500,
-    "actualizado": "2026-12-24T15:00:02.9922464-03:00"
+    "actualizado": "2026-12-24T15:00:02.993"
    }
   },
   "SPY": {
@@ -457,9 +457,9 @@
    "dia": {
     "maximo": 11.27,
     "minimo": 11.13,
-    "cierre_anterior": 11.16,
+    "cierre_anterior": 11.24,
     "volumen_ars": 1653999320,
-    "actualizado": "2026-12-24T15:00:02.8104398-03:00"
+    "actualizado": "2026-12-24T15:00:02.81"
    }
   },
   "VIST": {
@@ -497,9 +497,9 @@
    "dia": {
     "maximo": 15.9,
     "minimo": 15.6,
-    "cierre_anterior": 15.6,
+    "cierre_anterior": 15.78,
     "volumen_ars": 537104040,
-    "actualizado": "2026-12-24T15:00:02.1424627-03:00"
+    "actualizado": "2026-12-24T15:00:02.143"
    }
   },
   "GGAL": {
@@ -537,9 +537,9 @@
    "dia": {
     "maximo": 2.95,
     "minimo": 2.91,
-    "cierre_anterior": 2.93,
+    "cierre_anterior": 2.91,
     "volumen_ars": 378001925,
-    "actualizado": "2026-12-24T15:00:04.228421-03:00"
+    "actualizado": "2026-12-24T15:00:04.23"
    }
   },
   "MU": {
@@ -577,9 +577,9 @@
    "dia": {
     "maximo": 142.27,
     "minimo": 137.79,
-    "cierre_anterior": 140.26,
+    "cierre_anterior": 138.54,
     "volumen_ars": 2627305750,
-    "actualizado": "2026-12-24T15:00:03.0267147-03:00"
+    "actualizado": "2026-12-24T15:00:03.027"
    }
   },
   "AMZN": {
@@ -617,9 +617,9 @@
    "dia": {
     "maximo": 1.74,
     "minimo": 1.72,
-    "cierre_anterior": 1.72,
+    "cierre_anterior": 1.73,
     "volumen_ars": 643159942.5,
-    "actualizado": "2026-12-24T15:00:02.1213746-03:00"
+    "actualizado": "2026-12-24T15:00:02.12"
    }
   },
   "BBAR": {
@@ -657,9 +657,9 @@
    "dia": {
     "maximo": 3.16,
     "minimo": 3.06,
-    "cierre_anterior": 3.09,
+    "cierre_anterior": 3.06,
     "volumen_ars": 129679235,
-    "actualizado": "2026-12-24T15:00:02.0939923-03:00"
+    "actualizado": "2026-12-24T15:00:02.093"
    }
   },
   "BMA": {
@@ -697,9 +697,9 @@
    "dia": {
     "maximo": 5.53,
     "minimo": 5.36,
-    "cierre_anterior": 5.41,
+    "cierre_anterior": 5.44,
     "volumen_ars": 51413780,
-    "actualizado": "2026-12-24T15:00:04.1746846-03:00"
+    "actualizado": "2026-12-24T15:00:04.173"
    }
   },
   "GD35": {
@@ -836,9 +836,9 @@
    "dia": {
     "maximo": 15.76,
     "minimo": 15.57,
-    "cierre_anterior": 15.6,
+    "cierre_anterior": 15.72,
     "volumen_ars": 132118220,
-    "actualizado": "2026-12-24T15:00:03.9849147-03:00"
+    "actualizado": "2026-12-24T15:00:03.983"
    }
   },
   "QQQ": {
@@ -876,9 +876,9 @@
    "dia": {
     "maximo": 31.19,
     "minimo": 30.86,
-    "cierre_anterior": 30.79,
+    "cierre_anterior": 30.98,
     "volumen_ars": 545150975,
-    "actualizado": "2026-12-24T15:00:02.821992-03:00"
+    "actualizado": "2026-12-24T15:00:02.823"
    }
   },
   "NVDA": {
@@ -916,9 +916,9 @@
    "dia": {
     "maximo": 5.46,
     "minimo": 5.3,
-    "cierre_anterior": 5.33,
+    "cierre_anterior": 5.38,
     "volumen_ars": 4123177740,
-    "actualizado": "2026-12-24T15:00:02.7997509-03:00"
+    "actualizado": "2026-12-24T15:00:02.8"
    }
   },
   "KO": {
@@ -1121,9 +1121,9 @@
    "dia": {
     "maximo": 22.01,
     "minimo": 21.61,
-    "cierre_anterior": 21.6,
+    "cierre_anterior": 21.93,
     "volumen_ars": 47583740,
-    "actualizado": "2026-12-24T15:00:01.1360479-03:00"
+    "actualizado": "2026-12-24T15:00:01.137"
    }
   },
   "PBR": {
@@ -1458,9 +1458,9 @@
    "dia": {
     "maximo": 24.22,
     "minimo": 23.88,
-    "cierre_anterior": 23.88,
+    "cierre_anterior": 23.9,
     "volumen_ars": 224950980,
-    "actualizado": "2026-12-24T15:00:02.2305852-03:00"
+    "actualizado": "2026-12-24T15:00:02.23"
    }
   },
   "DIA": {
@@ -1597,9 +1597,9 @@
    "dia": {
     "maximo": 22.67,
     "minimo": 22.29,
-    "cierre_anterior": 22.28,
+    "cierre_anterior": 22.6,
     "volumen_ars": 125093620,
-    "actualizado": "2026-12-24T15:00:02.2639963-03:00"
+    "actualizado": "2026-12-24T15:00:02.263"
    }
   },
   "MA": {
@@ -1637,9 +1637,9 @@
    "dia": {
     "maximo": 18.91,
     "minimo": 18.56,
-    "cierre_anterior": 18.54,
+    "cierre_anterior": 18.84,
     "volumen_ars": 197794240,
-    "actualizado": "2026-12-24T15:00:02.3845016-03:00"
+    "actualizado": "2026-12-24T15:00:02.383"
    }
   },
   "JNJ": {
@@ -1947,9 +1947,9 @@
    "dia": {
     "maximo": 1.25,
     "minimo": 1.24,
-    "cierre_anterior": 1.23,
+    "cierre_anterior": 1.25,
     "volumen_ars": 100579748,
-    "actualizado": "2026-12-24T15:00:02.0646228-03:00"
+    "actualizado": "2026-12-24T15:00:02.063"
    }
   },
   "UBER": {
@@ -1987,9 +1987,9 @@
    "dia": {
     "maximo": 28.15,
     "minimo": 27.91,
-    "cierre_anterior": 27.85,
+    "cierre_anterior": 28.1,
     "volumen_ars": 89444925,
-    "actualizado": "2026-12-24T15:00:03.0328772-03:00"
+    "actualizado": "2026-12-24T15:00:03.033"
    }
   },
   "SBUX": {
@@ -2060,9 +2060,9 @@
    "dia": {
     "maximo": 36.6,
     "minimo": 36.16,
-    "cierre_anterior": 35.8,
+    "cierre_anterior": 36.38,
     "volumen_ars": 87585675,
-    "actualizado": "2026-12-24T15:00:01.6205859-03:00"
+    "actualizado": "2026-12-24T15:00:01.62"
    }
   },
   "CRM": {
@@ -2100,9 +2100,9 @@
    "dia": {
     "maximo": 7.95,
     "minimo": 7.85,
-    "cierre_anterior": 7.78,
+    "cierre_anterior": 7.91,
     "volumen_ars": 67855800,
-    "actualizado": "2026-12-24T15:00:02.6914192-03:00"
+    "actualizado": "2026-12-24T15:00:02.69"
    }
   },
   "ADBE": {
@@ -2140,9 +2140,9 @@
    "dia": {
     "maximo": 4.35,
     "minimo": 4.25,
-    "cierre_anterior": 4.23,
+    "cierre_anterior": 4.32,
     "volumen_ars": 102666615,
-    "actualizado": "2026-12-24T15:00:03.1866436-03:00"
+    "actualizado": "2026-12-24T15:00:03.187"
    }
   },
   "INTC": {
@@ -2378,9 +2378,9 @@
    "dia": {
     "maximo": 20,
     "minimo": 19.87,
-    "cierre_anterior": 19.82,
+    "cierre_anterior": 20,
     "volumen_ars": 3500620,
-    "actualizado": "2026-12-24T15:00:02.2893923-03:00"
+    "actualizado": "2026-12-24T15:00:02.29"
    }
   },
   "BA": {
@@ -2814,9 +2814,9 @@
    "dia": {
     "maximo": 9.23,
     "minimo": 9.05,
-    "cierre_anterior": 9.02,
+    "cierre_anterior": 9.13,
     "volumen_ars": 30408720,
-    "actualizado": "2026-12-24T15:00:03.0568921-03:00"
+    "actualizado": "2026-12-24T15:00:03.057"
    }
   },
   "AVGO": {
@@ -2854,9 +2854,9 @@
    "dia": {
     "maximo": 9.37,
     "minimo": 9.25,
-    "cierre_anterior": 9.31,
+    "cierre_anterior": 9.28,
     "volumen_ars": 503714540,
-    "actualizado": "2026-12-24T15:00:02.4215534-03:00"
+    "actualizado": "2026-12-24T15:00:02.42"
    }
   },
   "SNOW": {
@@ -2894,9 +2894,9 @@
    "dia": {
     "maximo": 9.06,
     "minimo": 8.88,
-    "cierre_anterior": 8.88,
+    "cierre_anterior": 9.05,
     "volumen_ars": 10110150,
-    "actualizado": "2026-12-24T15:00:02.5492741-03:00"
+    "actualizado": "2026-12-24T15:00:02.55"
    }
   },
   "ABNB": {
@@ -2934,9 +2934,9 @@
    "dia": {
     "maximo": 11.3,
     "minimo": 11.13,
-    "cierre_anterior": 11.12,
+    "cierre_anterior": 11.21,
     "volumen_ars": 9474800,
-    "actualizado": "2026-12-24T15:00:03.0475296-03:00"
+    "actualizado": "2026-12-24T15:00:03.047"
    }
   },
   "DIS": {
@@ -3474,24 +3474,24 @@
    }
   },
   "BTC": {
-   "precio": 49144,
+   "precio": 50253,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista con rebote de corto plazo",
-   "sma20": 46862.66,
-   "sma50": 56604.31,
-   "sma200": 68442.94,
-   "rsi14": 47.35,
+   "sma20": 46918.11,
+   "sma50": 56626.49,
+   "sma200": 68448.48,
+   "rsi14": 50.02,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -1.3,
-   "var_1s_pct": 9.77,
-   "var_1m_pct": -17.74,
-   "var_3m_pct": -41.76,
-   "var_12m_pct": -43.91,
+   "var_1d_pct": 0.93,
+   "var_1s_pct": 12.24,
+   "var_1m_pct": -15.88,
+   "var_3m_pct": -40.45,
+   "var_12m_pct": -42.64,
    "rango_6m": {
     "min": 43021.46,
     "max": 86594.94
    },
-   "dist_max_6m_pct": -43.25,
+   "dist_max_6m_pct": -41.97,
    "soporte_1m": 43021.46,
    "resistencia_1m": 50438.99,
    "soporte_3m": 43021.46,
@@ -3507,26 +3507,26 @@
    }
   },
   "ETH": {
-   "precio": 1558.25,
+   "precio": 1608.01,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista con rebote de corto plazo",
-   "sma20": 1475.35,
-   "sma50": 1662.64,
-   "sma200": 2035.16,
-   "rsi14": 50.59,
+   "sma20": 1477.83,
+   "sma50": 1663.63,
+   "sma200": 2035.41,
+   "rsi14": 54.7,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -1.62,
-   "var_1s_pct": 8.54,
-   "var_1m_pct": -7.11,
-   "var_3m_pct": -42.01,
-   "var_12m_pct": -47.09,
+   "var_1d_pct": 1.53,
+   "var_1s_pct": 12.01,
+   "var_1m_pct": -4.15,
+   "var_3m_pct": -40.16,
+   "var_12m_pct": -45.4,
    "rango_6m": {
     "min": 1328.01,
     "max": 2775.58
    },
-   "dist_max_6m_pct": -43.86,
+   "dist_max_6m_pct": -42.07,
    "soporte_1m": 1328.01,
-   "resistencia_1m": 1583.84,
+   "resistencia_1m": 1608.01,
    "soporte_3m": 1328.01,
    "resistencia_3m": 2422.27,
    "previo": {
@@ -3540,24 +3540,24 @@
    }
   },
   "SOL": {
-   "precio": 61.11,
+   "precio": 62.25,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista con rebote de corto plazo",
-   "sma20": 58.53,
-   "sma50": 67.79,
+   "sma20": 58.58,
+   "sma50": 67.81,
    "sma200": 84.96,
-   "rsi14": 47.79,
+   "rsi14": 50.16,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -0.88,
-   "var_1s_pct": 9.07,
-   "var_1m_pct": -12.16,
-   "var_3m_pct": -47.78,
-   "var_12m_pct": -50.09,
+   "var_1d_pct": 0.97,
+   "var_1s_pct": 11.1,
+   "var_1m_pct": -10.52,
+   "var_3m_pct": -46.8,
+   "var_12m_pct": -49.16,
    "rango_6m": {
     "min": 54.15,
     "max": 122.12
    },
-   "dist_max_6m_pct": -49.96,
+   "dist_max_6m_pct": -49.03,
    "soporte_1m": 54.15,
    "resistencia_1m": 62.36,
    "soporte_3m": 54.15,
@@ -3606,24 +3606,24 @@
    }
   },
   "NEXO": {
-   "precio": 0.52,
+   "precio": 0.54,
    "fuente": "en vivo (data912)",
-   "tendencia": "bajista (abajo de todas las medias)",
+   "tendencia": "bajista con rebote de corto plazo",
    "sma20": 0.52,
    "sma50": 0.6,
    "sma200": 0.74,
-   "rsi14": 42.8,
+   "rsi14": 48.04,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -1.74,
-   "var_1s_pct": -1.06,
-   "var_1m_pct": -17.73,
-   "var_3m_pct": -40.18,
-   "var_12m_pct": -43.05,
+   "var_1d_pct": 2.25,
+   "var_1s_pct": 2.95,
+   "var_1m_pct": -14.4,
+   "var_3m_pct": -37.75,
+   "var_12m_pct": -40.74,
    "rango_6m": {
     "min": 0.47,
     "max": 0.89
    },
-   "dist_max_6m_pct": -41.61,
+   "dist_max_6m_pct": -39.24,
    "soporte_1m": 0.47,
    "resistencia_1m": 0.55,
    "soporte_3m": 0.47,
@@ -3645,18 +3645,18 @@
    "sma20": 0.06,
    "sma50": 0.07,
    "sma200": 0.08,
-   "rsi14": 35.19,
+   "rsi14": 35.75,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -1.39,
-   "var_1s_pct": -3.45,
-   "var_1m_pct": -24.51,
-   "var_3m_pct": -47.4,
-   "var_12m_pct": -46.22,
+   "var_1d_pct": -0.83,
+   "var_1s_pct": -2.9,
+   "var_1m_pct": -24.09,
+   "var_3m_pct": -47.1,
+   "var_12m_pct": -45.92,
    "rango_6m": {
     "min": 0.06,
     "max": 0.12
    },
-   "dist_max_6m_pct": -53.37,
+   "dist_max_6m_pct": -53.11,
    "soporte_1m": 0.06,
    "resistencia_1m": 0.06,
    "soporte_3m": 0.06,
@@ -3672,24 +3672,24 @@
    }
   },
   "DOT": {
-   "precio": 0.56,
+   "precio": 0.58,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista con rebote de corto plazo",
    "sma20": 0.55,
    "sma50": 0.65,
    "sma200": 0.88,
-   "rsi14": 42.27,
+   "rsi14": 45.84,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -3.08,
-   "var_1s_pct": -2.11,
-   "var_1m_pct": -14.37,
-   "var_3m_pct": -51.7,
-   "var_12m_pct": -67.87,
+   "var_1d_pct": -0.1,
+   "var_1s_pct": 0.9,
+   "var_1m_pct": -11.73,
+   "var_3m_pct": -50.21,
+   "var_12m_pct": -66.88,
    "rango_6m": {
     "min": 0.51,
     "max": 1.27
    },
-   "dist_max_6m_pct": -55.99,
+   "dist_max_6m_pct": -54.64,
    "soporte_1m": 0.51,
    "resistencia_1m": 0.6,
    "soporte_3m": 0.51,
@@ -3711,18 +3711,18 @@
    "sma20": 0.05,
    "sma50": 0.05,
    "sma200": 0.07,
-   "rsi14": 48.32,
+   "rsi14": 50.15,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -1.69,
-   "var_1s_pct": 9.95,
-   "var_1m_pct": -9.22,
-   "var_3m_pct": -47.66,
-   "var_12m_pct": -60.99,
+   "var_1d_pct": -0.11,
+   "var_1s_pct": 11.73,
+   "var_1m_pct": -7.76,
+   "var_3m_pct": -46.81,
+   "var_12m_pct": -60.36,
    "rango_6m": {
     "min": 0.04,
     "max": 0.1
    },
-   "dist_max_6m_pct": -50.09,
+   "dist_max_6m_pct": -49.29,
    "soporte_1m": 0.04,
    "resistencia_1m": 0.05,
    "soporte_3m": 0.04,
@@ -3744,18 +3744,18 @@
    "sma20": 1.05,
    "sma50": 1.24,
    "sma200": 1.5,
-   "rsi14": 43.83,
+   "rsi14": 44.46,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -1.6,
-   "var_1s_pct": 2,
-   "var_1m_pct": -17.68,
-   "var_3m_pct": -43.2,
-   "var_12m_pct": -16.34,
+   "var_1d_pct": -0.94,
+   "var_1s_pct": 2.68,
+   "var_1m_pct": -17.13,
+   "var_3m_pct": -42.82,
+   "var_12m_pct": -15.78,
    "rango_6m": {
     "min": 0.96,
     "max": 2.14
    },
-   "dist_max_6m_pct": -50.75,
+   "dist_max_6m_pct": -50.42,
    "soporte_1m": 0.96,
    "resistencia_1m": 1.13,
    "soporte_3m": 0.96,
@@ -3771,24 +3771,24 @@
    }
   },
   "AVAX": {
-   "precio": 5.97,
+   "precio": 6.01,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista con rebote de corto plazo",
    "sma20": 5.78,
    "sma50": 6.55,
    "sma200": 7.51,
-   "rsi14": 47.58,
+   "rsi14": 48.5,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -1.44,
-   "var_1s_pct": 1,
-   "var_1m_pct": -9.06,
-   "var_3m_pct": -41.48,
-   "var_12m_pct": -50.62,
+   "var_1d_pct": -0.78,
+   "var_1s_pct": 1.67,
+   "var_1m_pct": -8.45,
+   "var_3m_pct": -41.09,
+   "var_12m_pct": -50.29,
    "rango_6m": {
     "min": 5.35,
     "max": 11.61
    },
-   "dist_max_6m_pct": -48.58,
+   "dist_max_6m_pct": -48.23,
    "soporte_1m": 5.35,
    "resistencia_1m": 6.14,
    "soporte_3m": 5.35,
@@ -3804,24 +3804,24 @@
    }
   },
   "LINK": {
-   "precio": 7.91,
+   "precio": 7.98,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista con rebote de corto plazo",
    "sma20": 7.48,
    "sma50": 8.55,
    "sma200": 9.86,
-   "rsi14": 49.42,
+   "rsi14": 50.64,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -1.37,
-   "var_1s_pct": 6.19,
-   "var_1m_pct": -10.54,
-   "var_3m_pct": -40.14,
-   "var_12m_pct": -35.5,
+   "var_1d_pct": -0.5,
+   "var_1s_pct": 7.13,
+   "var_1m_pct": -9.75,
+   "var_3m_pct": -39.61,
+   "var_12m_pct": -34.93,
    "rango_6m": {
     "min": 6.89,
     "max": 15.44
    },
-   "dist_max_6m_pct": -48.77,
+   "dist_max_6m_pct": -48.32,
    "soporte_1m": 6.89,
    "resistencia_1m": 8.02,
    "soporte_3m": 6.89,
@@ -3837,26 +3837,26 @@
    }
   },
   "BNB": {
-   "precio": 463.13,
+   "precio": 471.74,
    "fuente": "en vivo (data912)",
    "tendencia": "bajista con rebote de corto plazo",
-   "sma20": 448.17,
-   "sma50": 529.28,
-   "sma200": 628.62,
-   "rsi14": 45.18,
+   "sma20": 448.6,
+   "sma50": 529.46,
+   "sma200": 628.66,
+   "rsi14": 48.06,
    "rsi_lectura": "neutral",
-   "var_1d_pct": -0.98,
-   "var_1s_pct": 6.53,
-   "var_1m_pct": -15.75,
-   "var_3m_pct": -40.35,
-   "var_12m_pct": -45.29,
+   "var_1d_pct": 0.86,
+   "var_1s_pct": 8.51,
+   "var_1m_pct": -14.18,
+   "var_3m_pct": -39.24,
+   "var_12m_pct": -44.27,
    "rango_6m": {
     "min": 425,
     "max": 798.82
    },
-   "dist_max_6m_pct": -42.02,
+   "dist_max_6m_pct": -40.95,
    "soporte_1m": 425,
-   "resistencia_1m": 467.7,
+   "resistencia_1m": 471.74,
    "soporte_3m": 425,
    "resistencia_3m": 758.42,
    "previo": {
