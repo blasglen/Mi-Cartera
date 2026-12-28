@@ -40,25 +40,11 @@
   "MA:sube_fuerte": "2026-12-28",
   "COST:cruza_arriba_sma200": "2026-12-28",
   "COST:sube_fuerte": "2026-12-28",
-  "AMZN:rompe_resistencia_3m": "2026-12-28"
+  "AMZN:rompe_resistencia_3m": "2026-12-28",
+  "CRM:en_soporte_3m": "2026-12-28",
+  "CRM:rsi_sobrevendido": "2026-12-28"
  },
  "log": [
-  {
-   "ts": "2026-11-19T13:45:21.347Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 3.46,
-   "rsi14": 28.86,
-   "message_id": 298,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Toca soporte de tres meses con RSI sobrevendido, pese al clima político y económico adverso en Argentina. Plan: Mantener lo que ya tiene en BBAR; liquidar si pierde 3,40 dólares para simplificar cartera. Riesgo: Alto riesgo país y tendencia bajista estructural que puede quebrar el soporte actual. Confianza: baja",
-   "radarTexto": "RADAR al habla. Los titulares confirman un mercado presionado con riesgo país al alza, bonos y acciones a la baja, y magnates apostando a Vaca Muerta. Es probable que la caída de BBAR responda a ese clima bursátil adverso, aunque los títulos no menci",
-   "debatido": true
-  },
   {
    "ts": "2026-11-19T14:00:28.500Z",
    "ticker": "MELI",
@@ -7961,6 +7947,23 @@
    "analista": "MANTENER",
    "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompe resistencia de tres meses con impulso por IA y chips, apoyada por una fuerte tendencia alcista. Plan: Mantener lo que ya tiene en Amazon y destinar los nuevos dólares según la estrategia planificada. Riesgo: Volatilidad alta propia del sector tecnológico y posible sobrecompra a corto plazo. Confianza: media",
    "radarTexto": "RADAR: AMZN vuela hoy 16,4% a US$ 2,01 MEP y rompe resistencia de 3m. Confirmado por titulares: optimismo por fuerte gasto e inversión en IA y chips. Probable: acercamiento a zona de compra técnica y cobertura por resultados operativos sólidos.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-28T20:15:27.368Z",
+   "ticker": "CRM",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_soporte_3m",
+    "rsi_sobrevendido"
+   ],
+   "precio": 9.12,
+   "rsi14": 26.15,
+   "message_id": 923,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema y soporte de tres meses intacto, contrastando con el castigo excesivo del mercado por la transición a IA. Plan: entrada US$ 9,12 · stop US$ 8,50 · objetivo US$ 12,00 Riesgo: Volatilidad alta por tendencia bajista de fondo y ejecución de la deuda. Confianza: baja",
+   "radarTexto": "RADAR reportando. Titulares confirmados: fuerte caída anual cercana al 40 por ciento, dudas por aumento de deuda por acción y giro del modelo hacia agentes de inteligencia artificial. Probable: castigo excesivo en diciembre pese a ingresos récord y a",
    "debatido": true
   }
  ]
