@@ -39,25 +39,10 @@
   "MA:rompe_resistencia_3m": "2026-12-28",
   "MA:sube_fuerte": "2026-12-28",
   "COST:cruza_arriba_sma200": "2026-12-28",
-  "COST:sube_fuerte": "2026-12-28"
+  "COST:sube_fuerte": "2026-12-28",
+  "AMZN:rompe_resistencia_3m": "2026-12-28"
  },
  "log": [
-  {
-   "ts": "2026-11-19T13:45:21.106Z",
-   "ticker": "NVDA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "stop_ppc_20"
-   ],
-   "precio": 6.7,
-   "rsi14": 19.34,
-   "message_id": 297,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta con el precio cayendo a 6,70 dólares MEP y rompiendo soportes mientras Wall Street rota capital hacia competidores. Plan: Vender toda la posición en NVDA para simplificar cartera y recomprar en un piso confirmado o si estabiliza arriba de la media de 200. Riesgo: Volatilidad extrema con el RSI en sobreventa profunda de 19 y tendencia bajista consolidada. Confianza: baja",
-   "radarTexto": "RADAR reportando. NVDA cae fuerte a US$ 6,70 MEP (-2,3% hoy, -18,4% semanal) por una crisis que beneficia a la competencia, mientras fondos y analistas debaten si comprar la baja tras resultados mixtos. Confirmado: hay presión vendedora, resultados m",
-   "debatido": true
-  },
   {
    "ts": "2026-11-19T13:45:21.347Z",
    "ticker": "BBAR",
@@ -7961,6 +7946,22 @@
    "rsi14": 51.89,
    "message_id": 919,
    "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-28T15:30:33.482Z",
+   "ticker": "AMZN",
+   "enCartera": true,
+   "veredicto": "MANTENER",
+   "eventos": [
+    "rompe_resistencia_3m"
+   ],
+   "precio": 2.01,
+   "rsi14": 57.22,
+   "message_id": 922,
+   "analista": "MANTENER",
+   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompe resistencia de tres meses con impulso por IA y chips, apoyada por una fuerte tendencia alcista. Plan: Mantener lo que ya tiene en Amazon y destinar los nuevos dólares según la estrategia planificada. Riesgo: Volatilidad alta propia del sector tecnológico y posible sobrecompra a corto plazo. Confianza: media",
+   "radarTexto": "RADAR: AMZN vuela hoy 16,4% a US$ 2,01 MEP y rompe resistencia de 3m. Confirmado por titulares: optimismo por fuerte gasto e inversión en IA y chips. Probable: acercamiento a zona de compra técnica y cobertura por resultados operativos sólidos.",
+   "debatido": true
   }
  ]
 }
