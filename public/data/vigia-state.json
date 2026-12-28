@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-25",
- "apertura": true,
+ "fecha": "2026-12-28",
+ "apertura": false,
  "activos": {
   "GGAL:stop_ppc_30": "2026-11-07",
   "BBAR:stop_ppc_30": "2026-11-07",
@@ -8,278 +8,40 @@
   "BMA:minimo_6m": "2026-11-11",
   "BMA:en_soporte_3m": "2026-11-11",
   "NVDA:stop_ppc_30": "2026-12-03",
-  "CRM:rsi_sobrevendido": "2026-12-09",
-  "MELI:en_soporte_3m": "2026-12-24",
-  "MELI:stop_ppc_20": "2026-12-24",
-  "TSM:stop_ppc_20": "2026-12-24",
-  "YPFD:stop_ppc_30": "2026-12-24",
-  "GOOGL:stop_ppc_20": "2026-12-24",
-  "CEPU:stop_ppc_20": "2026-12-24",
-  "LLY:rsi_sobrevendido": "2026-12-24",
-  "PFE:rsi_sobrevendido": "2026-12-24",
-  "BABA:rsi_sobrevendido": "2026-12-24",
-  "BABA:stop_ppc_30": "2026-12-24",
-  "AAPL:rsi_sobrevendido": "2026-12-24",
-  "TSLA:en_soporte_3m": "2026-12-24",
-  "UBER:rsi_sobrevendido": "2026-12-24",
-  "ADBE:rsi_sobrevendido": "2026-12-24",
-  "COST:rsi_sobrevendido": "2026-12-24",
-  "MSFT:en_soporte_3m": "2026-12-25",
-  "SPY:en_soporte_3m": "2026-12-25",
-  "TSM:en_soporte_3m": "2026-12-25",
-  "GOOGL:en_soporte_3m": "2026-12-25",
-  "AMZN:en_soporte_3m": "2026-12-25",
-  "PFE:en_soporte_3m": "2026-12-25",
-  "VIST:en_soporte_3m": "2026-12-25",
-  "BABA:en_soporte_3m": "2026-12-25",
-  "QQQ:en_soporte_3m": "2026-12-25",
-  "AAPL:en_soporte_3m": "2026-12-25",
-  "UBER:en_soporte_3m": "2026-12-25",
-  "CRM:en_soporte_3m": "2026-12-25",
-  "ADBE:en_soporte_3m": "2026-12-25"
+  "MSFT:cruza_arriba_sma200": "2026-12-28",
+  "MSFT:sube_fuerte": "2026-12-28",
+  "SPY:cruza_arriba_sma200": "2026-12-28",
+  "SPY:sube_fuerte": "2026-12-28",
+  "YPFD:stop_ppc_20": "2026-12-28",
+  "YPFD:sube_fuerte": "2026-12-28",
+  "AMZN:en_resistencia_3m": "2026-12-28",
+  "AMZN:cruza_arriba_sma200": "2026-12-28",
+  "AMZN:sube_fuerte": "2026-12-28",
+  "AVGO:en_resistencia_3m": "2026-12-28",
+  "AVGO:cruza_arriba_sma200": "2026-12-28",
+  "AVGO:sube_fuerte": "2026-12-28",
+  "PFE:cruza_arriba_sma200": "2026-12-28",
+  "PFE:sube_fuerte": "2026-12-28",
+  "AMD:cruza_arriba_sma200": "2026-12-28",
+  "AMD:sube_fuerte": "2026-12-28",
+  "BABA:stop_ppc_20": "2026-12-28",
+  "BABA:sube_fuerte": "2026-12-28",
+  "QQQ:cruza_arriba_sma200": "2026-12-28",
+  "QQQ:sube_fuerte": "2026-12-28",
+  "AAPL:cruza_arriba_sma200": "2026-12-28",
+  "AAPL:sube_fuerte": "2026-12-28",
+  "TSLA:cruza_arriba_sma200": "2026-12-28",
+  "TSLA:sube_fuerte": "2026-12-28",
+  "PANW:rompe_resistencia_3m": "2026-12-28",
+  "PANW:sube_fuerte": "2026-12-28",
+  "V:rompe_resistencia_3m": "2026-12-28",
+  "V:sube_fuerte": "2026-12-28",
+  "MA:rompe_resistencia_3m": "2026-12-28",
+  "MA:sube_fuerte": "2026-12-28",
+  "COST:cruza_arriba_sma200": "2026-12-28",
+  "COST:sube_fuerte": "2026-12-28"
  },
  "log": [
-  {
-   "ts": "2026-11-18T15:30:20.101Z",
-   "ticker": "META",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "cruza_abajo_sma200"
-   ],
-   "precio": 27.29,
-   "rsi14": 42.89,
-   "message_id": 282,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marcó cruce bajista de la SMA200 y el papel cotiza a 27,29 dólares presionado por tono defensivo del mercado y venta de directivos. Plan: Vender toda la posición en Meta para simplificar la cartera y sacar el remanente de Argentina, reciclando los dólares hacia SPY o tecnología global. Riesgo: Que el precio rebote rápido desde los 23,55 dólares y te pierdas la suba por vender en el soporte técnico. Confian",
-   "radarTexto": "RADAR reporta META a US$ 27,29 (-1,5%). Probable baja por tono defensivo, caídas previas y venta de un directivo. No hay confirmación oficial de causa única en los titulares.",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T15:30:20.587Z",
-   "ticker": "GOOGL",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 5.17,
-   "rsi14": 35.38,
-   "message_id": 283,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Está tocando soporte de tres meses con RSI en zona de sobreventa y el mercado debate si ya está barata tras la fuerte caída. Plan: entrada US$ 5,17 · stop US$ 4,80 · objetivo US$ 6,40 Riesgo: Alta volatilidad tecnológica de corto plazo y posible profundización de la tendencia bajista general. Confianza: media",
-   "radarTexto": "RADAR reporta: Los titulares confirman que la caída de Alphabet genera debate sobre si está barata, con menciones a compras de Michael Burry y recomendación de compra de HSBC. Es probable que el desplome desde máximos alimente la búsqueda de piso y l",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T15:30:20.834Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 2.97,
-   "rsi14": 27.75,
-   "message_id": 284,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta con GGAL en mínimos de 6 meses a 2,97 dólares y el riesgo país presiona a la baja sin noticias propias que salven la tesis argentina. Plan: Vender toda la posición en GGAL para simplificar cartera y sumar los US$ 150 restantes a tu estrategia de crecimiento en tecnología; no hay precio de recompra previsto. Riesgo: Volatilidad local extrema y pérdida de capital si el papel profundiza la tendenc",
-   "radarTexto": "RADAR informa: Los titulares confirman suba del riesgo país y caída de bonos y acciones argentinas, con Wall Street a la baja; es probable que esto presione a GGAL. Los titulares no explican qué pasa específicamente con Galicia.",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T15:30:21.082Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 3.46,
-   "rsi14": 27.12,
-   "message_id": 285,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía da venta por baja tendencial y perforó soporte con RSI sobrevendido de 27.12, sin noticias que justifiquen el derrumbe. Plan: Vender todo por regla de simplificación de cartera y recortar exposición a Argentina, para migrar esos fondos a tecnología. Riesgo: Rebote técnico violento desde mínimos de seis meses que te haga vender en el piso exacto de la corrección local. Confianza: media",
-   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T15:45:19.482Z",
-   "ticker": "VIST",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 18.69,
-   "rsi14": 26.62,
-   "message_id": 286,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de tres meses con tendencia bajista clara y RSI en zona de sobreventa, aunque Peter Thiel mantiene compras fuertes. Plan: Vender toda la posición en VIST para simplificar cartera y girar esos 150 dólares libres más los nuevos 250 a crecimiento en EE.UU. Riesgo: Vender en el mínimo del rango de 6 meses y perder un rebote técnico abrupto por la noticia del fondo de Thiel. Confianza: media",
-   "radarTexto": "RADAR reporta: VIST cae 1,4% (USD 18,69) y rompe soporte de 3 meses, arrastrada por un recorte general de Wall Street en acciones argentinas (confirmado). Es probable que la fuerte compra de acciones por parte de Peter Thiel en Vista (casi 59% más, a",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T15:45:19.963Z",
-   "ticker": "GGAL",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 2.95,
-   "rsi14": 27.17,
-   "message_id": 287,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió soporte de tres meses a 2,99 y opera en mínimo de seis meses a 2,95 con tendencia bajista confirmada y riesgo país al alza. Plan: Vender toda la posición de GGAL por estar abajo del 1% de la cartera y no cumplir la tesis, reasignando ese capital y los US$ 150 restantes a crecimiento en tecnología (SPY y tecnología). Riesgo: Rebote técnico de corto plazo por sobreventa extrema (RSI 27) antes de continuar l",
-   "radarTexto": "RADAR reportando. Los titulares confirman un clima bursátil local bajista impulsado por la suba del riesgo país y caídas en Wall Street, mientras que el fuerte ingreso de magnates a Vaca Muerta es un dato probable que aún no frena el desplome bancari",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T15:45:20.208Z",
-   "ticker": "CRM",
-   "enCartera": false,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "en_soporte_3m"
-   ],
-   "precio": 11.16,
-   "rsi14": 28.89,
-   "message_id": 288,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rompió soporte de 11.27 con RSI en 28.89 por castigo exagerado tras despidos y alianza Copilotforce. Plan: entrada US$ 11.16 · stop US$ 10.50 · objetivo US$ 13.50 Riesgo: Volatilidad tecnológica y ruptura definitiva de mínimos de 6 meses. Confianza: baja",
-   "radarTexto": "RADAR reporta: CRM se desploma 12,1% hoy y rompe soportes. Confirmado por titulares: caídas en el S&P por nerviosismo tecnológico, nuevos despidos y la alianza con Copilotforce. Probable: búsqueda de piso tras la baja y análisis sobre si el castigo e",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T16:00:33.884Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "minimo_6m"
-   ],
-   "precio": 3.79,
-   "rsi14": 24.35,
-   "message_id": 289,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta técnica por mínimo de 6 meses en 3.79 y Radar no trae noticias que salven el desplome. Plan: Vender todo ahora y recomprar recién si rompe la resistencia de 4.72 con volumen. Riesgo: Volatilidad local extrema y pérdida de capital si el papel sigue perforando mínimos. Confianza: baja",
-   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T16:00:34.256Z",
-   "ticker": "BBAR",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 3.44,
-   "rsi14": 26.78,
-   "message_id": 290,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió el soporte de 3,48 dólares con tendencia bajista furiosa y sin noticias que lo salven. Plan: Vender todo ahora mismo, sin mirar atrás, y no recomprar. Riesgo: Quedar atrapado en un cuchillo que cae directo al fondo del pozo local. Confianza: baja",
-   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T16:15:16.408Z",
-   "ticker": "YPFD",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "rompe_soporte_3m"
-   ],
-   "precio": 3.74,
-   "rsi14": 23.73,
-   "message_id": 291,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Rompió el soporte de 3,80 cayendo a 3,74 con fuerte derrumbe local y tendencia bajista confirmada. Plan: Vender toda la posición en YPFD por debajo del límite del 1% y reasignar a tecnología de largo plazo. Riesgo: Volatilidad política argentina y profundización de la tendencia bajista actual. Confianza: media",
-   "radarTexto": "RADAR al habla. El desplome de YPFD a 3,74 dólares MEP se explica por un contexto confirmado de derrumbe de acciones argentinas y suba del riesgo país. Como probable, influyen ruidos políticos locales y cuestionamientos socioambientales en Chubut, a ",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T17:15:17.849Z",
-   "ticker": "NVDA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "stop_ppc_30"
-   ],
-   "precio": 6.64,
-   "rsi14": 19.05,
-   "message_id": 292,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca salida tras el castigo post resultados y ruido sobre el liderazgo, con RSI extremo en 19 pero precio rompiendo mínimos y abajo de todas las medias. Plan: Vender todo ahora para simplificar cartera y sacar exposición local, esperando recomprar recién si estabiliza arriba de la media de 200. Riesgo: Volatilidad alta y posible daño estructural de corto plazo en el sector tecnológico. Confianza: media",
-   "radarTexto": "RADAR reportando. Confirmado: la baja se da tras la presentación de resultados del Q3, con caídas en empresas vinculadas (CoreWeave, Nebius) y tropiezos de los nuevos líderes en la llamada de ganancias. Probable: la salida de Jensen Huang y dudas sob",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T17:30:21.946Z",
-   "ticker": "NVDA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "stop_ppc_20"
-   ],
-   "precio": 6.72,
-   "rsi14": 19.54,
-   "message_id": 293,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca salida por tendencia bajista y cruce de medias, respaldado por la fuerte caída tras las dudas de Wall Street en la última llamada. Plan: Vender todo hoy a 6,72 dólares y recomprar cuando cruce al alza la media de 50 ruedas en 9,36 dólares. Riesgo: Pierdes el rebote inicial si el mercado recupera rápido el soporte histórico. Confianza: baja",
-   "radarTexto": "RADAR al habla. Los titulares confirman que Nvidia presentó resultados sólidos pero los nuevos líderes trastabillaron en la llamada de ganancias y Wall Street quedó dividido. Es probable que la baja también refleje dudas sobre socios de infraestructu",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T20:30:19.759Z",
-   "ticker": "MELI",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE VENTA",
-   "eventos": [
-    "stop_ppc_20"
-   ],
-   "precio": 12.54,
-   "rsi14": 28.07,
-   "message_id": 294,
-   "analista": "SEÑAL DE VENTA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: VIGÍA marca venta bajo medias móviles con RSI en sobreventa y presión bajista por bajas de precios objetivo. Plan: Vender todo por regla de simplificación y tendencia bajista, recomprando solo si rompe la resistencia de 17.33 dólares. Riesgo: Caída adicional por debajo del soporte actual y volatilidad de corto plazo en tecnología. Confianza: baja",
-   "radarTexto": "RADAR alerta MELI. El movimiento responde a bajas de precios objetivo y comparativas con Booking y Shopify, sumado a rumores de que Michael Burry y Druckenmiller habrían aumentado posiciones, aunque esto último no está confirmado oficialmente en los ",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-18T20:30:20.254Z",
-   "ticker": "BABA",
-   "enCartera": true,
-   "veredicto": "SEÑAL DE COMPRA",
-   "eventos": [
-    "rsi_sobrevendido"
-   ],
-   "precio": 9.95,
-   "rsi14": 29.81,
-   "message_id": 295,
-   "analista": "SEÑAL DE COMPRA",
-   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: RSI en sobreventa extrema y soporte de seis meses perforado por ruido geopolítico con Nvidia que castigó el balance. Plan: entrada US$ 9,95 · stop US$ 9,00 · objetivo US$ 12,30 Riesgo: Alta volatilidad regulatoria china y ruido geopolítico constante. Confianza: baja",
-   "radarTexto": "RADAR al habla. Confirmado: BABA toca mínimo de 22 meses tras un reporte sobre Nvidia vinculando a Alibaba con un presunto espía chino y temores por sus chips de IA. Probable: Fuerte impacto por los informes y la previa de balances en un momento muy ",
-   "debatido": true
-  },
-  {
-   "ts": "2026-11-19T13:45:20.645Z",
-   "ticker": "AMZN",
-   "enCartera": true,
-   "veredicto": "MANTENER",
-   "eventos": [
-    "rompe_resistencia_3m",
-    "sube_fuerte"
-   ],
-   "precio": 1.99,
-   "rsi14": 60.3,
-   "message_id": 296,
-   "analista": "MANTENER",
-   "analistaTexto": "VEREDICTO: MANTENER Por qué: Rompió la resistencia de 3 meses en 1.96 impulsada por el valor de Anthropic, operando fuerte sobre todas sus medias móviles. Plan: Mantener lo que ya tiene en Amazon sin sumar capital nuevo este mes, ya que rompió máximos recientes. Riesgo: Volatilidad de corto plazo por el RSI en 60 y la baja de calificación de UBS que el mercado por ahora ignora. Confianza: media",
-   "radarTexto": "RADAR: AMZN vuela 4,8% a US$ 1,99 MEP y rompe resistencia de 3 meses. Confirmado: la suba se explica por el rebote de la acción pese a una baja de calificación de UBS y el foco puesto en la inversión millonaria en Anthropic de cara a su IPO. Probable",
-   "debatido": true
-  },
   {
    "ts": "2026-11-19T13:45:21.106Z",
    "ticker": "NVDA",
@@ -7974,6 +7736,230 @@
    "precio": 4.32,
    "rsi14": 29.11,
    "message_id": 904,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-28T13:00:37.989Z",
+   "ticker": "MSFT",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 16.4,
+   "rsi14": 51.02,
+   "message_id": 905,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El papel cruza al alza la media de 200 ruedas en 15.56 dólares impulsado por el renovado apetito institucional hacia la inteligencia artificial. Plan: entrada US$ 16.40 · stop US$ 15.50 · objetivo US$ 19.50 Riesgo: Volatilidad de corto plazo si el mercado revierte el optimismo sobre el guidance tecnológico hacia 2027. Confianza: media",
+   "radarTexto": "RADAR reporta: Los titulares explican el movimiento por el clima alcista general en tecnológicas y la atención puesta en la demanda de IA y outlook 2027. Confirmado: suba del sector tech y ajuste de carteras de ETFs. Probable: especulación sobre polí",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-28T13:00:38.490Z",
+   "ticker": "SPY",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 13.02,
+   "rsi14": 53.33,
+   "message_id": 906,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: El impulso alcista rompe resistencias técnicas con soporte en el buen momento de tecnológicas, avalado por VIGÍA. Plan: entrada US$ 13.02 · stop US$ 11.24 · objetivo US$ 13.64 Riesgo: Volatilidad de corto plazo por falta de gatillos en noticias recientes. Confianza: media",
+   "radarTexto": "RADAR reportando. El movimiento no tiene explicación confirmada en los titulares recientes, ya que solo discuten balances de fin de año, proyecciones para 2027 y cambios de reglas en el índice Value. Es probable que el fuerte impulso responda al cier",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-28T13:00:38.766Z",
+   "ticker": "YPFD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20",
+    "sube_fuerte"
+   ],
+   "precio": 3.99,
+   "rsi14": 54.15,
+   "message_id": 907,
+   "analista": "SEÑAL DE VENTA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE VENTA Por qué: Vigía marca venta y el rebote de hoy de 15,9 por ciento en YPFD choca contra la media de cincuenta ruedas sin noticias que lo sustenten. Plan: Vender el cien por ciento de YPFD para simplificar la cartera y bajar exposición a Argentina, y recomprar solo si rompe al alza la media de doscientos en cuatro dólares con setenta. Riesgo: Volatilidad local y perder un rebote técnico efímero. Confianza: baja",
+   "radarTexto": "No encontré noticias de los últimos 3 días que expliquen el movimiento: puede ser arrastre del sector o del mercado.",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-28T13:00:39.036Z",
+   "ticker": "AMZN",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_resistencia_3m",
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 2,
+   "rsi14": 56.79,
+   "message_id": 908,
+   "analista": "SEÑAL DE COMPRA",
+   "analistaTexto": "VEREDICTO: SEÑAL DE COMPRA Por qué: Rompió la resistencia de tres meses con un salto de casi dieciséis por ciento impulsado por el sector de inteligencia artificial. Plan: entrada US$ 2,00 · stop US$ 1,88 · objetivo US$ 2,15 Riesgo: La subida fuerte reciente puede generar una pausa técnica antes de continuar el rally alcista. Confianza: media",
+   "radarTexto": "RADAR: AMZN vuela 15,9% a US$ 2,00 MEP rompiendo la resistencia de 3 meses. Confirmado: análisis de Barchart remarcan que venía en rango lateral y Barron's destaca el atractivo a pesar del gasto en IA. Probable: impulso por cobertura global en IA y n",
+   "debatido": true
+  },
+  {
+   "ts": "2026-12-28T13:00:39.289Z",
+   "ticker": "AVGO",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "en_resistencia_3m",
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 10.75,
+   "rsi14": 59.48,
+   "message_id": 909,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-28T13:00:45.819Z",
+   "ticker": "PFE",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 7.06,
+   "rsi14": 48.29,
+   "message_id": 910,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-28T13:00:46.300Z",
+   "ticker": "AMD",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 50.59,
+   "rsi14": 51.83,
+   "message_id": 911,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-28T13:00:46.568Z",
+   "ticker": "BABA",
+   "enCartera": true,
+   "veredicto": "SEÑAL DE VENTA",
+   "eventos": [
+    "stop_ppc_20",
+    "sube_fuerte"
+   ],
+   "precio": 10,
+   "rsi14": 48.24,
+   "message_id": 912,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-28T13:00:46.827Z",
+   "ticker": "QQQ",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 35.89,
+   "rsi14": 53.74,
+   "message_id": 913,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-28T13:00:47.121Z",
+   "ticker": "AAPL",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 18.21,
+   "rsi14": 52.29,
+   "message_id": 914,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-28T13:00:53.635Z",
+   "ticker": "TSLA",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 27.69,
+   "rsi14": 53.43,
+   "message_id": 915,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-28T13:00:54.135Z",
+   "ticker": "PANW",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m",
+    "sube_fuerte"
+   ],
+   "precio": 10.58,
+   "rsi14": 63.21,
+   "message_id": 916,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-28T13:00:54.385Z",
+   "ticker": "V",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m",
+    "sube_fuerte"
+   ],
+   "precio": 26.19,
+   "rsi14": 57.12,
+   "message_id": 917,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-28T13:00:54.672Z",
+   "ticker": "MA",
+   "enCartera": false,
+   "veredicto": "ESPERAR",
+   "eventos": [
+    "rompe_resistencia_3m",
+    "sube_fuerte"
+   ],
+   "precio": 21.83,
+   "rsi14": 56.3,
+   "message_id": 918,
+   "debatido": "salteado (límite por corrida)"
+  },
+  {
+   "ts": "2026-12-28T13:00:54.931Z",
+   "ticker": "COST",
+   "enCartera": false,
+   "veredicto": "SEÑAL DE COMPRA",
+   "eventos": [
+    "cruza_arriba_sma200",
+    "sube_fuerte"
+   ],
+   "precio": 23.17,
+   "rsi14": 51.89,
+   "message_id": 919,
    "debatido": "salteado (límite por corrida)"
   }
  ]
