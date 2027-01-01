@@ -1,19 +1,13 @@
 {
- "mes": "2026-12",
+ "mes": "2027-01",
  "spy": null,
  "libre": null,
- "resumenDia": "2026-12-28",
+ "resumenDia": null,
  "offset": 108194055,
  "cerrado": false,
  "sugeridoLibre": "LLY+COST",
  "privado": -5575931272,
  "plan": [
-  {
-   "mes": "2026-12",
-   "total": 253.75,
-   "spy": 101.5,
-   "libre": 152.25
-  },
   {
    "mes": "2027-01",
    "total": 257.56,
@@ -85,21 +79,16 @@
    "total": 303.39,
    "spy": 121.36,
    "libre": 182.03
+  },
+  {
+   "mes": "2028-01",
+   "total": 307.94,
+   "spy": 123.18,
+   "libre": 184.76
   }
  ],
  "regla": "Aporte base US$ 250 en 2026-11, +1.5% por mes compuesto; 40% a SPY, el resto solo ante una oportunidad excelente.",
- "verde": {
-  "spy": true,
-  "libre": true
- },
+ "verde": {},
  "ultimoAviso": {},
- "elegido": {
-  "ticker": "LLY+COST",
-  "partes": [
-   "LLY",
-   "COST"
-  ],
-  "nombre": "LLY + COST (US$ 76,13 c/u)",
-  "desde": "2026-12-24"
- }
+ "elegido": null
 }
