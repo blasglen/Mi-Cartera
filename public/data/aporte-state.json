@@ -88,7 +88,9 @@
   }
  ],
  "regla": "Aporte base US$ 250 en 2026-11, +1.5% por mes compuesto; 40% a SPY, el resto solo ante una oportunidad excelente.",
- "verde": {},
+ "verde": {
+  "spy": false
+ },
  "ultimoAviso": {},
  "elegido": null
 }
